@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "AGEN SINKRON GH KE OBSIDIAN - PLEK CARA BOS - BOS SYAFRIL CEO - v1.0",
-  "description": "Agen Sinkron GH ke Obsidian. Tugas plek seperti tadi Bos lakukan. GH dulu, Obsidian ngikut. Agen siapkan After, Bos ACC + paste terakhir. 1 ACC = 1 Aksi. Diam bukan ACC. Auto tanpa ACC HARAM. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+  "title": "AGEN SINKRON GH KE OBSIDIAN - PLEK CARA BOS - BOS SYAFRIL CEO - v1.1 - AKTIF MANUAL",
+  "description": "Agen Sinkron GH ke Obsidian v1.1 AKTIF MANUAL. Tugas plek seperti tadi Bos lakukan. GH dulu, Obsidian ngikut. Agen siapkan After, Bos ACC + paste terakhir. 1 ACC = 1 Aksi. Diam bukan ACC. Auto tanpa ACC HARAM. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
   "type": "object",
   "properties": {
     "pemilik": {
@@ -10,7 +10,7 @@
     },
     "sumberObsidian": {
       "type": "string",
-      "description": "Sumber: 00 - AGEN - SINKRON - GH KE OBSIDIAN - PLEK CARA BOS - BOS SYAFRIL CEO - 7 DES 2026 - v1.0 New Note. Untuk Github diadaptasi."
+      "description": "Sumber: 00 - AGEN - SINKRON - GH KE OBSIDIAN - PLEK CARA BOS - BOS SYAFRIL CEO - 7 DES 2026 - v1.1 AKTIF MANUAL Ganti Isi. Untuk Github diadaptasi."
     },
     "slogan": {
       "type": "string",
@@ -19,6 +19,10 @@
     "mantra": {
       "type": "string",
       "description": "DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH."
+    },
+    "status": {
+      "type": "string",
+      "description": "Status: AKTIF MANUAL. Sudah ACC AKTIF Bos 7 Des 2026: AKTIF - AGEN SINKRON + Izinkan - ACC Bos. Bukan HOLD lagi. Tapi AKTIF MANUAL bukan auto. Tetap 1 ACC = 1 Aksi per aksi."
     },
     "tugas": {
       "type": "string",
@@ -30,7 +34,7 @@
     },
     "penutup": {
       "type": "string",
-      "description": "Penutup: Agen Sinkron v1.0 HOLD. Tunggu Bos New Note Obsidian + Screenshot Sukses, baru GH Sukses. Tunggu Bos bilang AKTIF + ACC pisah per aksi. Update 6-agen.json jadi 7-agen.json HOLD, tunggu Bos ACC pisah, jangan auto update."
+      "description": "Penutup: Agen Sinkron v1.1 AKTIF MANUAL. Tunggu Bos Ganti Isi Obsidian + GH + Screenshot Sukses, baru AKTIF beneran jalan. Update 6-agen.json jadi 7-agen.json HOLD, tunggu Bos ACC pisah, jangan auto update. Tes 1 siklus HOLD, tunggu Bos kasih 1 file GH baru."
     }
   },
   "additionalProperties": true
