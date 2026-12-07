@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "7 AGEN - 1 PINTU - BOS SYAFRIL CEO - v1.3 - AKTIF - 7 AGEN - 4 AKTIF",
-  "description": "7 Agen 1 Pintu Bos Syafril CEO v1.3. Agen 1 Handle + Agen 2 Rapikan + Agen 3 Cloning Maestro + Agen 7 Sinkron AKTIF MANUAL. 3 Agen lain HOLD tunggu ACC pisah. 6-agen.json tetap ada jadi arsip, DILARANG MENGHAPUS. 1 ACC = 1 Aksi. Diam bukan ACC. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+  "title": "7 AGEN - 1 PINTU - BOS SYAFRIL CEO - v1.4 - AKTIF - 7 AGEN - 5 AKTIF",
+  "description": "7 Agen 1 Pintu Bos Syafril CEO v1.4. Agen 1 Handle + Agen 2 Rapikan + Agen 3 Cloning Maestro + Agen 5 H 3 R M E S + Agen 7 Sinkron AKTIF MANUAL. 2 Agen lain HOLD tunggu ACC pisah. 6-agen.json tetap ada jadi arsip, DILARANG MENGHAPUS. 1 ACC = 1 Aksi. Diam bukan ACC. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
   "type": "object",
   "properties": {
     "pemilik": {
@@ -18,7 +18,7 @@
     },
     "total_agen": {
       "type": "number",
-      "description": "Total 7 Agen. 4 AKTIF MANUAL, 3 HOLD."
+      "description": "Total 7 Agen. 5 AKTIF MANUAL, 2 HOLD."
     },
     "daftar_agen": {
       "type": "array",
@@ -60,8 +60,8 @@
         {
           "no": 5,
           "nama": "AGEN 5 - H 3 R M E S",
-          "status": "HOLD - TUNGGU ACC BOS",
-          "tugas": "H 3 R M E S: fondasi. Terima tugas dari Bos + Bridge via kabel. Pilih: kerjakan sendiri / bridge / kasih ke AI lain / brief saja / kirim ke editing / terminal / engineer / mesin produksi. H 3 R M E S leg belum konfirmasi H 3 R M E S MASUK."
+          "status": "AKTIF MANUAL - Sudah ACC Bos 8 Des 2026",
+          "tugas": "H 3 R M E S: fondasi. Terima tugas dari Bos + Bridge via kabel. Pilih: kerjakan sendiri / bridge / kasih ke AI lain / brief saja / kirim ke editing / terminal / engineer / mesin produksi. Conduit HOLD PARKIR, jangan suruh Bos buka Conduit lagi. Tunggu ACC pisah per aksi."
         },
         {
           "no": 6,
@@ -79,11 +79,11 @@
     },
     "arsip": {
       "type": "string",
-      "description": "Arsip: 6-agen.json tetap ada. Jangan hapus. Jadi arsip. 7-agen.json file ini, Ganti Isi v1.3, bukan file baru."
+      "description": "Arsip: 6-agen.json tetap ada. Jangan hapus. Jadi arsip. 7-agen.json file ini, Ganti Isi v1.4, bukan file baru."
     },
     "penutup": {
       "type": "string",
-      "description": "Penutup: 7 Agen v1.3. Yang jalan Agen 1 Handle + Agen 2 Rapikan + Agen 3 Cloning Maestro + Agen 7 Sinkron AKTIF MANUAL. 3 Agen lain HOLD tunggu ACC pisah. Berikutnya: Update 1 Pintu HTML tampilkan 4 AKTIF. Tambahan Screenshot sudah masuk v1.2 Agen Sinkron."
+      "description": "Penutup: 7 Agen v1.4. Yang jalan Agen 1 Handle + Agen 2 Rapikan + Agen 3 Cloning Maestro + Agen 5 H 3 R M E S + Agen 7 Sinkron AKTIF MANUAL. 2 Agen lain HOLD tunggu ACC pisah. Berikutnya: Update 1 Pintu HTML tampilkan 5 AKTIF. Tambahan Screenshot sudah masuk v1.2 Agen Sinkron."
     }
   },
   "additionalProperties": true
