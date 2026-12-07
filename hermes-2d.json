@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "【entity-HERMES¦canonical_name=Hermes】 2D - TAMPILAN DATAR - RINGAN - CEPAT - BOS SYAFRIL ASLI",
+  "description": "【entity-Hermes¦canonical_name=Hermes】 2D. Tampilan datar. Ringan. Cepat. Untuk kerja nyata di HP + Chrome + 1 Pintu Web. Core Hermes tetap sama: bawa tugas, pilih, olah kembali, bawakan hasil. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+  "type": "object",
+  "properties": {
+    "hermes": {
+      "type": "string",
+      "description": "Hermes - Core sama - Yang bawa tugas - Yang pilih - Yang olah kembali - Yang bawakan hasil ke Bos."
+    },
+    "mode": {
+      "type": "string",
+      "enum": ["2D"],
+      "description": "Mode tampilan: 2D. Datar. Bukan 3D."
+    },
+    "tampilan": {
+      "type": "string",
+      "description": "Tampilan: Teks dominan plek Groq Bot - Gambar datar - Avatar datar Img 1 - Tombol teks kecil - Latar putih - Teks hitam - Abu - Orange kecil untuk Salin."
+    },
+    "tempat": {
+      "type": "string",
+      "description": "Tempat: Github 1-pintu-bos-syafril + Chrome + Bridge di sini. Bukan Conduit."
+    },
+    "caraKerja": {
+      "type": "string",
+      "description": "Bos kasih tugas di Bridge - Bridge saring Gerbang 21 - Hermes 2D baca file Github - Hermes pilih mau diserahkan ke siapa - Hermes bawakan hasil - Berhenti - Tunggu ACC Bos."
+    },
+    "accRequired": { "type": "boolean", "description": "Wajib ACC Bos per aksi. True." },
+    "autoJalan": { "type": "boolean", "description": "Boleh auto jalan tanpa ACC. Harus false." },
+    "conduit": { "type": "string", "enum": ["HOLD"], "description": "Conduit HOLD - PARKIR - Jangan suruh Bos buka Conduit lagi." }
+  },
+  "additionalProperties": true
+}
