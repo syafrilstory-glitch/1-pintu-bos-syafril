@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "7 AGEN - 1 PINTU - BOS SYAFRIL CEO - v1.2 - AKTIF - 7 AGEN - 3 AKTIF",
-  "description": "7 Agen 1 Pintu Bos Syafril CEO v1.2. Agen 1 Handle + Agen 3 Cloning Maestro + Agen 7 Sinkron AKTIF MANUAL. 4 Agen lain HOLD tunggu ACC pisah. 6-agen.json tetap ada jadi arsip, DILARANG MENGHAPUS. 1 ACC = 1 Aksi. Diam bukan ACC. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+  "title": "7 AGEN - 1 PINTU - BOS SYAFRIL CEO - v1.3 - AKTIF - 7 AGEN - 4 AKTIF",
+  "description": "7 Agen 1 Pintu Bos Syafril CEO v1.3. Agen 1 Handle + Agen 2 Rapikan + Agen 3 Cloning Maestro + Agen 7 Sinkron AKTIF MANUAL. 3 Agen lain HOLD tunggu ACC pisah. 6-agen.json tetap ada jadi arsip, DILARANG MENGHAPUS. 1 ACC = 1 Aksi. Diam bukan ACC. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
   "type": "object",
   "properties": {
     "pemilik": {
@@ -18,7 +18,7 @@
     },
     "total_agen": {
       "type": "number",
-      "description": "Total 7 Agen. 3 AKTIF MANUAL, 4 HOLD."
+      "description": "Total 7 Agen. 4 AKTIF MANUAL, 3 HOLD."
     },
     "daftar_agen": {
       "type": "array",
@@ -42,8 +42,8 @@
         {
           "no": 2,
           "nama": "AGEN 2 - RAPIKAN",
-          "status": "HOLD - TUNGGU ACC BOS",
-          "tugas": "Rapikan: rapikan folder / file Obsidian kalau salah tempat. Tunggu ACC pisah per aksi. Tidak auto pindah / hapus."
+          "status": "AKTIF MANUAL - Sudah ACC Bos 8 Des 2026",
+          "tugas": "Rapikan: rapikan folder / file Obsidian kalau salah tempat. Rapikan Name kalau tidak plek. Rapikan isi kalau berantakan. Tunggu ACC pisah per aksi. Tidak auto pindah / ganti Name / hapus. Hapus = Arsip ke 09 - ARSIP, bukan hilang. Wajib screenshot bukti per aksi."
         },
         {
           "no": 3,
@@ -79,11 +79,11 @@
     },
     "arsip": {
       "type": "string",
-      "description": "Arsip: 6-agen.json tetap ada. Jangan hapus. Jadi arsip. 7-agen.json file ini, Ganti Isi v1.2, bukan file baru."
+      "description": "Arsip: 6-agen.json tetap ada. Jangan hapus. Jadi arsip. 7-agen.json file ini, Ganti Isi v1.3, bukan file baru."
     },
     "penutup": {
       "type": "string",
-      "description": "Penutup: 7 Agen v1.2. Yang jalan Agen 1 Handle + Agen 3 Cloning Maestro + Agen 7 Sinkron AKTIF MANUAL. 4 Agen lain HOLD tunggu ACC pisah. Berikutnya: Update 1 Pintu HTML tampilkan 3 AKTIF. Tambahan Screenshot sudah masuk v1.2 Agen Sinkron."
+      "description": "Penutup: 7 Agen v1.3. Yang jalan Agen 1 Handle + Agen 2 Rapikan + Agen 3 Cloning Maestro + Agen 7 Sinkron AKTIF MANUAL. 3 Agen lain HOLD tunggu ACC pisah. Berikutnya: Update 1 Pintu HTML tampilkan 4 AKTIF. Tambahan Screenshot sudah masuk v1.2 Agen Sinkron."
     }
   },
   "additionalProperties": true
