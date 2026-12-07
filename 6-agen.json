@@ -1,0 +1,105 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "6 AGEN - 1 PINTU AGEN - BOS SYAFRIL ASLI - MAESTRO - 7 DES 2026",
+  "description": "Configuration for 6 Agen. 1 file JSON untuk 6 Agen. Plek contoh Bos. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH. 1 ACC = 1 Aksi. Diam bukan ACC. Conduit HOLD - PARKIR - Jangan suruh Bos buka Conduit lagi.",
+  "type": "object",
+  "properties": {
+    "pemilik": {
+      "type": "string",
+      "description": "Bos Syafril Asli - Real Human Nyata Yang Sedang Ngopi - Maestro Dibelakang Layar - ACC Mutlak."
+    },
+    "pengolah": {
+      "type": "string",
+      "description": "Bridge - Mitra Diluar - Siapkan BEFORE / AFTER - Bukan eksekusi di Obsidian."
+    },
+    "slogan": {
+      "type": "string",
+      "description": "1 pintu dari web, arah Bos pegang, eksekusi mengalir."
+    },
+    "mantra": {
+      "type": "string",
+      "description": "DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH."
+    },
+    "agents": {
+      "type": "array",
+      "description": "Daftar 6 Agen plek. Tidak boleh auto jalan tanpa ACC Bos.",
+      "items": {
+        "type": "object",
+        "required": ["agentName", "status", "fungsi"],
+        "properties": {
+          "agentName": { "type": "string", "description": "Nama Agen plek." },
+          "status": { "type": "string", "enum": ["HOLD", "AKTIF MANUAL"], "description": "Status Agen. HOLD = Tunggu ACC Bos. AKTIF MANUAL = Tunggu perintah Bos per aksi." },
+          "fungsi": { "type": "string", "description": "Fungsi Agen plek detile penuh." },
+          "caraKerja": { "type": "string", "description": "Cara kerja: Bos kasih input manual - Agen siapkan draft - Tunggu ACC Bos - Jalan 1 aksi saja - Berhenti - Lapor - Tunggu ACC lagi." },
+          "baku": { "type": "string", "description": "Bahan Baku: File Manager iPhone - BANK KARAKTER DIGITAL - DAPUR MACHINE - 00 - AVATAR (Bos Syafril CEO) - Img 1 Anchor Depan Setengah Badan 100 Persen." },
+          "accRequired": { "type": "boolean", "description": "Wajib ACC Bos per aksi. True = 1 ACC = 1 Aksi." },
+          "autoJalan": { "type": "boolean", "description": "Boleh auto jalan tanpa ACC. Harus false. Auto HARAM tanpa ACC." },
+          "conduit": { "type": "string", "enum": ["HOLD"], "description": "Conduit HOLD - PARKIR - Jangan suruh Bos buka Conduit lagi - Sudah dicoba Bos dan Bridge - Tidak Bisa - Bos ikuti Bridge dulu." }
+        }
+      },
+      "default": [
+        {
+          "agentName": "BOX AGEN — PLEK BAKU IMG 1 — HOLD — TUNGGU ACC BOS",
+          "status": "HOLD",
+          "fungsi": "Pegang Baku Img 1 Anchor Depan Setengah Badan 100 Persen. Tampil di 1 Pintu Web. Tidak jalan, tidak auto, tunggu ACC Bos.",
+          "caraKerja": "Bos lihat Box Agen di Web - Bos ACC - Baru jalan 1 aksi - Berhenti - Lapor - Tunggu ACC lagi.",
+          "baku": "File Manager iPhone - BANK KARAKTER DIGITAL - DAPUR MACHINE - 00 - AVATAR (Bos Syafril CEO) - Img 1 Anchor Depan Setengah Badan 100 Persen.",
+          "accRequired": true,
+          "autoJalan": false,
+          "conduit": "HOLD"
+        },
+        {
+          "agentName": "AGEN EKSEKUSI AUTO SETUP",
+          "status": "AKTIF MANUAL",
+          "fungsi": "Eksekusi Auto Setup penyesuaian titik sekarang. Aktif manual, bukan aktif auto. Tunggu ACC per aksi.",
+          "caraKerja": "Bos kasih perintah setup - Agen siapkan BEFORE - Tunggu ACC Bos - Jalan 1 aksi - Berhenti - Lapor - Tunggu ACC lagi.",
+          "baku": "File Manager iPhone - BANK KARAKTER DIGITAL - DAPUR MACHINE - 00 - AVATAR (Bos Syafril CEO) - Img 1 Anchor.",
+          "accRequired": true,
+          "autoJalan": false,
+          "conduit": "HOLD"
+        },
+        {
+          "agentName": "AGEN HANDLE",
+          "status": "AKTIF MANUAL",
+          "fungsi": "Handle / kelola / edit / forward / tulis / hapus bagian yang Bos minta saja. Hapus hanya kalau Bos ACC Hapus spesifik.",
+          "caraKerja": "Bos tulis bagian yang mau di-handle - Agen siapkan draft - Tunggu ACC Bos - Jalan 1 aksi - Berhenti - Lapor.",
+          "baku": "File Manager iPhone - BANK KARAKTER DIGITAL - DAPUR MACHINE - 00 - AVATAR (Bos Syafril CEO) - Img 1 Anchor.",
+          "accRequired": true,
+          "autoJalan": false,
+          "conduit": "HOLD"
+        },
+        {
+          "agentName": "AGEN RAPIKAN",
+          "status": "AKTIF MANUAL",
+          "fungsi": "Rapikan Folder / File Obsidian yang tidak pada tempatnya. Tandai - Usulkan - Pindah kalau Bos ACC.",
+          "caraKerja": "Bos kasih file / folder - Agen tandai yang tidak rapi - Usulkan pindah - Tunggu ACC Bos - Baru pindah 1 aksi.",
+          "baku": "File Manager iPhone - BANK KARAKTER DIGITAL - DAPUR MACHINE - 00 - AVATAR (Bos Syafril CEO) - Img 1 Anchor.",
+          "accRequired": true,
+          "autoJalan": false,
+          "conduit": "HOLD"
+        },
+        {
+          "agentName": "AGEN CLONING MAESTRO",
+          "status": "AKTIF MANUAL",
+          "fungsi": "Cloning Bos Syafril Asli Maestro + Hidupin 【entity-Hermes¦canonical_name=Hermes】 + 2 Mode. Mode A Auto Jalan Riset. Mode B Buat Plan Lalu Eksekusi Setup Sesuai Input Bos. Langsung ke 【entity-Hermes¦canonical_name=Hermes】 itu tugas dia, bukan tugas Bos.",
+          "caraKerja": "Bos pilih Mode A atau Mode B di Bridge - Agen siapkan riset / plan - Tunggu ACC Bos - Baru jalan 1 aksi - Berhenti - Lapor.",
+          "baku": "File Manager iPhone - BANK KARAKTER DIGITAL - DAPUR MACHINE - 00 - AVATAR (Bos Syafril CEO) - Img 1 Anchor.",
+          "accRequired": true,
+          "autoJalan": false,
+          "conduit": "HOLD"
+        },
+        {
+          "agentName": "AGEN INDUK - CREATOR - BISA CREATE AGEN",
+          "status": "AKTIF MANUAL",
+          "fungsi": "Bisa Create Agen. Bos kasih Nama + Fungsi + ACC - Agen Induk buatkan definisi Agen baru - 1 ACC = 1 Agen. Tidak boleh create Agen tanpa ACC.",
+          "caraKerja": "Bos tulis: CREATE AGEN BARU - Nama - Fungsi - ACC - Agen Induk buatkan definisi Agen baru - Berhenti - Tunggu ACC Bos - Baru Agen baru AKTIF MANUAL.",
+          "baku": "File Manager iPhone - BANK KARAKTER DIGITAL - DAPUR MACHINE - 00 - AVATAR (Bos Syafril CEO) - Img 1 Anchor.",
+          "accRequired": true,
+          "autoJalan": false,
+          "conduit": "HOLD"
+        }
+      ]
+    }
+  },
+  "additionalProperties": true
+}
