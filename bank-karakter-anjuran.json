@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BANK KARAKTER 5 VERSI + ANJURAN PASANG COPOT + PROTOKOL KOMBINASI - BOS SYAFRIL CEO - v1.1 - VERSI BENAR GITHUB",
+  "description": "Versi Benar Github dari After Baku + Box Agen v1.1. Bank Karakter 5 Versi + Anjuran pasang copot + Protokol Kombinasi Win Win Hybrid Agnostic. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH. 1 ACC = 1 Aksi. Anjuran itu Saran, bukan Hukum.",
+  "type": "object",
+  "properties": {
+    "pemilik": {
+      "type": "string",
+      "description": "Bos Syafril Asli - Maestro Dibelakang Layar - CEO Mutlak - ACC Mutlak - 5 persen override."
+    },
+    "sumberObsidian": {
+      "type": "string",
+      "description": "Sumber: 00 - BAKU - 1 FOTO UTAMA IMG 1 + 00 - AGEN - BOX AGEN - PLEK BAKU IMG 1 - v1.1 After 7 Des 2026 + Bank Karakter 5 Versi 29 Nov 2026 + Anjuran 29 Nov 2026 + File Manager 3 foto kemarin. Untuk Github diadaptasi, tanpa spasi anti tag, tanpa count Obsidian."
+    },
+    "slogan": {
+      "type": "string",
+      "description": "1 pintu dari web, arah Bos pegang, eksekusi mengalir."
+    },
+    "mantra": {
+      "type": "string",
+      "description": "DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH."
+    },
+    "huluFileManager": {
+      "type": "string",
+      "description": "Hulu: Di iPhone Saya > BANK KARAKTER DIGITAL - DAPUR MACHINE > 00 - AVATAR (Bos Syafril CEO). AVATAR DIGITAL 1 Orang 5 Item. Agen pegang 5 Item, jangan pegang parkir. Img 1 anchor plek 100 persen, rambut hitam MULLET / NO MULLET."
+    },
+    "bankKarakter5Versi": {
+      "type": "string",
+      "description": "Bank Karakter itu tempat simpan sosok, seperti lemari isi baju. Isi: wajah, tubuh, rambut, suara, gaya bicara, gaya jalan, pakaian, latar, nama, peran, tugas, knop OFF / ON. Versi 1 Dasar. Versi 2 AI Host + Creator + Evergreen - Host pembawa acara, Creator pembuat konten, Evergreen konten abadi tidak basi. Versi 3 Affiliate + Side Hustle + Bisnis Link / Web - Affiliate jual produk orang dapat komisi, Side Hustle kerja sampingan, Bisnis Link / Web jalankan link / web, tidak hard-selling di video, link di deskripsi. Versi 4 Faceless + Non Faceless - Faceless tanpa wajah suara / tangan / layar saja, Non Faceless dengan wajah. Versi 5 Full Sistem - Gabungan 1+2+3+4. 1 Cloning 3 Fungsi - Maestro + Pimpin Produksi + Tampil - bukan 3 Cloning. Maestro Bos Asli di luar Bank, bukan di Bank. Nagita Mayesa jalur terpisah, jangan campur."
+    },
+    "alurPanggil": {
+      "type": "string",
+      "description": "Alur panggil: Tangkap - Terjemahkan - Jalankan - Bos ACC - Minis Eksekusi - Obsidian Simpan. Full Sistem 10 langkah: Bos Panggil, Bridge Tangkap, Bridge Terjemahkan + Filter, Cek Bank Karakter ada, Cek Knop OFF / ON, Cek Gerbang 21 Mendukung Selaras Kompatibel harus Iya, Siapkan Script jelas reveal isi, Lapor ke Bos, Bos ACC, Minis Eksekusi + Simpan. Diam bukan ACC. Kalau 1 langkah gagal, ulang dari Base."
+    },
+    "anjuranPasangCopot": {
+      "type": "string",
+      "description": "Anjuran itu Saran, Boleh Diikuti, Bukan Wajib, Pasang Copot. Bukan Hukum, bukan SOP, bukan Protokol, bukan Wilayah. Anjuran: Ngopi dulu sebelum Review, Review tua ke baru, Ambil yang bagus saja, Kalau rating low kasih jenius parts, Jangan review saat capek, Cek screenshot plek tanpa truncation, Cek entity 0, Judul reveal isi, Name dulu isi baru, 1 file 1 topik, Bridge capture intent dulu, Pakai Simple Indonesian, List done + planned, Tanya sebelum proceed, Proaktif 80 persen solusi cerdas tapi tunggu ACC untuk eksekusi, Jaga face anchor prioritas 1, Pakai screenshot Asli, Pakai Highfield Free 0, Pisah Nagita jalur terpisah, Cek Tools Gerbang 21, Hitung Work It atau Market, Jarvis PARKIR sampai ACC, 【entity-HERMES¦canonical_name=HERMES】 dulu baru All 4, Cermin dulu baru eksekusi, 1 orang 4-5 file KTP pasang copot, Kumpulkan Data 1+2+3 Sync dulu baru putuskan, Jangan tulis API key, Jangan kirim ke server, Jangan sentuh iOS. Yang Hukum tetap wajib: Jangan tulis API key, Jangan sentuh iOS, Jangan automasi tanpa ACC, Jangan ganti / hapus."
+    },
+    "protokolKombinasi": {
+      "type": "string",
+      "description": "Protokol sebelum Ganti File: Tampung dulu, Nalar dulu, Kombinasikan dulu, Pegang yang paling selaras, Pegang yang lebih upgrade Agnostic, Pasang copot Anjuran, Bos ACC, Ganti Isi, Screenshot Sukses, Arsip file lama. Hybrid: Bos gas dulu, Bridge rem + rapikan. Win Win: Cari selaras di dua file, gabung. Agnostic: Pilih yang paling kuat + selaras + efektif, bukan fanatik nama file / tool."
+    },
+    "penutup": {
+      "type": "string",
+      "description": "Penutup: Baku v1.1 + Box Agen v1.1 After. Bank Karakter + Anjuran + Protokol Kombinasi sudah masuk. File lama tetap di Arsip, bukan dihapus. Tunggu Bos Ganti Isi Obsidian + Screenshot Sukses, baru GH Sukses. AKTIF - CLONING HOLD. Tunggu Bos bilang AKTIF + ACC pisah."
+    }
+  },
+  "additionalProperties": true
+}
