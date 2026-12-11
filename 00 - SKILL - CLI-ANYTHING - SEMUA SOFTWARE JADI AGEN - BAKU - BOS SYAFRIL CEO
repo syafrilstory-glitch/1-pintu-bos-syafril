@@ -1,0 +1,155 @@
+---
+# 00 - SKILL - CLI-ANYTHING - SEMUA SOFTWARE JADI AGEN - BAKU - BOS SYAFRIL CEO
+
+## STATUS FILE
+- Versi: v1.1 FIX FORMAT - 1 BLOK
+- Status: BAKU - LOCK FINAL - BERSIH - STANDBY - AKTIF - 1 KLIK FULL BERES
+- Tanggal: 12 Des 2026
+- Tag: 0
+- Warna: HIJAU
+- Sumber: Spill Bos 8 screenshot G H README + link G H Bos
+- Repo: https://github.com/HKUDS/CLI-Anything
+- Web Hub: https://clianything.cc/
+- Posisi: File terpisah - 1 File 1 Topik - Zero-Merge
+- Aturan: DILARANG MENGGANTI, DILARANG MENGHAPUS, HANYA MENUTUP CELAH MEMPERKOKOH
+- ACC: 1 ACC = 1 Aksi - Diam bukan ACC - Auto Eksternal HARAM tanpa ACC
+- Catatan FIX: Isi sama plek dengan v1.0, Bos. Hanya format diperbaiki jadi 1 blok, Bos. Tidak ada data berubah, Bos
+
+## BAB 0 - IDENTITAS
+- Nama repo: HKUDS / CLI-Anything
+- Judul repo: Making ALL Software Agent-Native
+- Artinya: Buat semua software bisa dipakai agen
+- Visibility: Public
+- License: Apache 2.0
+- Branch utama: main
+- Issues terbuka saat spill: 130
+- Stars saat spill: 72.7k
+- Watching saat spill: 252
+- Forks saat spill: 6.7k
+- Commit di repo induk: 893
+
+## BAB 1 - APA ITU CLI-ANYTHING
+- CLI-Anything adalah pabrik skill + pabrik CLI, Bos
+- Fungsi: Ubah software desktop yang berat jadi perintah terminal yang bisa dipakai agen
+- Hasil akhir: 1 software jadi 1 CLI + 1 SKILL.md + test
+- Prinsip: Software hari ini melayani manusia, pengguna besok adalah agen
+- Jembatan: CLI-Anything menjembatani agen AI dan software dunia
+- Bukan chat saja, Bos. Agen bisa eksekusi software beneran, Bos. Hasilnya artefak nyata, Bos
+
+## BAB 2 - BUKTI TRENDING DAN KUALITAS
+- G H Trending: Repository of the Day #1
+- G H Trending: #1 Repository Of The Day
+- G H Top Repository: Global Rank #293
+- Quick Start: 5 MIN
+- Demos: 18 APPS
+- Tests: 2,461 PASSING
+- Tech Report: ARXIV:2606.03854
+- Syarat teknis: python >= 3.10
+- Syarat teknis: click >= 8.0
+- Syarat teknis: pytest 100% pass
+- Coverage: unit + e2e
+- Output: JSON + Human
+- Grup komunitas: Feishu Group + WeChat Group
+- Perintah utama: One Command Line, buat software apa pun jadi agent-ready
+
+## BAB 3 - CLI-HUB - TEMPAT BROWSE DAN INSTALL
+- CLI-Hub adalah etalase + installer semua CLI buatan komunitas, Bos
+- Web Hub: https://clianything.cc/
+- Install Hub: pip install cli-anything-hub
+- Install 1 CLI dari Hub: cli-hub install <name>
+- Fungsi Hub: browse, install, manage semua CLI
+- Tambah CLI sendiri: Open PR, hub update langsung
+- Jangan install sembarangan, Bos. 1 ACC = 1 Aksi, Bos. File dulu, ACC dulu, baru install, Bos
+
+## BAB 4 - CARA INSTALL SKILL
+- Semua SKILL.md sekarang disatukan di folder atas skills/, Bos
+- Install 1 skill dari repo ini: npx skills add HKUDS/CLI-Anything --skill <skill-name> -g -y
+- Ganti <skill-name> dengan nama skill yang Bos ACC, Bos
+- Contoh pola: obsidian, hermes-skill, blender, dan lain-lain
+- Jangan install semua sekaligus, Bos. 1 skill dulu, Bos. Test dulu, Bos
+
+## BAB 5 - CARA KERJA - PIPELINE 7 FASE
+- Pipeline: Fully Automated 7-Phase Pipeline, Bos
+- Fase inti: Baca software, buat harness, buat CLI, buat SKILL.md, test, validasi, publish ke Hub
+- Integrasi asli: Authentic Software Integration, Bos. Bukan pura-pura, Bos. Pakai API dan file asli software, Bos
+- Session: Smart Session Management, Bos. Agen bisa lanjut kerja tanpa ulang dari nol, Bos
+- Install: Zero-Config Installation, Bos. Minim setting manual, Bos
+- Test: Production-Grade Testing, Bos. Unit + E2E, Bos
+- Arsitektur: Clean Package Architecture, Bos
+- Dokumen: SKILL.md Generation otomatis, Bos
+- Perintah generator: ./cli-anything <software-path-or-repo>
+- Ganti <software-path-or-repo> dengan path atau repo software yang Bos ACC, Bos
+
+## BAB 6 - WHY CLI - KENAPA LEWAT TERMINAL
+- CLI adalah antarmuka universal untuk manusia dan agen AI, Bos
+- Alasan 1: Teks terstruktur, Bos. Mudah dibaca manusia, mudah dibaca agen, Bos
+- Alasan 2: Bisa dikompos, Bos. 1 perintah bisa sambung ke perintah lain, Bos
+- Alasan 3: Bisa diulang, Bos. Perintah yang sama hasil sama, Bos. Tidak ngarang, Bos
+- Alasan 4: Bisa diaudit, Bos. Ada log perintah, Bos. Ada output JSON, Bos
+- Alasan 5: Ganti GUI Agent, Bos. Tidak perlu klik-klik layar, Bos. Langsung eksekusi lewat terminal, Bos
+- Alasan 6: Satukan API yang tersebar jadi 1 CLI, Bos. 1 pintu, Bos
+
+## BAB 7 - HARNESS YANG SUDAH ADA - BUKTI BUKAN JANJI
+- Struktur repo: tiap software punya folder nama-software/agent-harness, Bos
+- Daftar yang terlihat di spill Bos + di repo, Bos:
+- 3MF, QGIS, adguardhome, anygen, audacity, blender, browser, calibre, comfyui, drawio, freecad, gimp, godot, inkscape, joplin, kdenlive, krita, libreoffice, live2d, mermaid, musescore, n8n, notebooklm, obs-studio, obsidian, ollama, openrefine, shotcut, siyuan, sketch, zotero, zoom, dan lain-lain
+- Yang paling nyangkut, Bos:
+- obsidian/agent-harness - untuk Obsidian, Bos
+- hermes-skill - untuk H E R M E S, Bos
+- blender/agent-harness - untuk 3D, Bos
+- freecad/agent-harness - untuk CAD, Bos
+- gimp/agent-harness - untuk gambar, Bos
+- Demo nyata di repo: FreeCAD buat Curiosity Rover, Blender buat Orbital Relay Drone, Draw.io buat diagram HTTPS Handshake, Slay the Spire II buat otomasi game, VideoCaptioner buat subtitle otomatis, ArcGIS Pro buat kartografi live lewat MCP Bridge, Bos
+- Demo pakai loop: preview + live preview + trajectory, Bos. Agen lihat hasil, perbaiki, ulang, sampai jadi, Bos
+
+## BAB 8 - NEWS TERBARU DARI SPILL BOS - TIMELINE PLEK
+- 2026-05-30 - H E R M E S skill diusulkan (#320), Bos. Isi: skill orkestrasi CLI-Anything + script installer + panduan fallback HARNESS, Bos
+- 2026-05-30 - ArcGIS Pro diusulkan untuk registry publik (#318), Bos. Isi: CLI Windows / ArcPy untuk kartografi, geoprocessing, edit fitur, dan workflow live-Pro MCP, Bos
+- 2026-05-27 - CLI-Hub registry date update sekarang handle perintah python -m pip install (#312), Bos. Fungsi: deteksi tanggal paket lebih akurat untuk otomasi registry, Bos
+- 2026-05-23 - Obsidian Agent CLI diusulkan untuk registry publik (#307), Bos. Isi: CLI otomasi Obsidian yang diinstall via PyPI + workflow memori agen persisten + link skill yang dipin, Bos
+- 2026-05-21 - Sketch CLI token-file handling diperkeras lawan path traversal dan symlink escapes (#304), Bos
+- 2026-05-20 - Joplin CLI diusulkan (#300), Bos. Isi: notebooks, notes, to-dos, tags, attachments, search / sync, import / export, server / E2EE helpers, full docs, skill docs, baseline validasi 134 test, Bos
+- 2026-05-20 - Rekordbox CLI merged (#252), Bos. Isi: jalur tulis SQLCipher terjaga, tulis paksa wajib backup, smoke coverage, root skill sync, Bos
+- 2026-05-20 - Calibre CLI merged (#223), Bos. Isi: library / search / metadata / conversion / export, 41 unit tests, bukti E2E Calibre asli, validasi root skill, Bos
+- 2026-05-20 - 3MF CLI merged (#209), Bos. Isi: inspeksi mesh, resize lubang, repair, comparison, atribut segitiga dipertahankan, Bos
+- 2026-05-20 - MiniMax CLI merged (#189), Bos. Isi: chat / TTS, listing model / voice aman JSON, handling kutip REPL, smoke / E2E coverage, Bos
+- 2026-05-20 - UEAtelier masuk registry (#297), Bos. Isi: Unreal Editor MCP self-extension workbench + proxy CLI Python, Bos
+- 2026-05-19 - Quality / security pass untuk harness yang ada, Bos. Zoom download rekaman dari URL langsung (#294), Obsidian search sekarang pakai Local REST API vendor content types (#289), LibreOffice headless conversion lebih kokoh di macOS (#290), parsing XML / SVG / ODF / MLT / MusicXML / CSL sekarang lewat defusedxml untuk input tidak terpercaya (#296), Bos
+- 2026-05-18 - README presentation refresh dengan badge Trendshift + polish header (#285, #286), Bos
+- 2026-05-17 - CLI-Hub registry handling diperkeras (#281), Bos. Isi: entri registry sekarang dicopy sebelum tagging _source, cegah data registry cache atau mock berubah di tempat, Bos
+- 2026-05-16 - n8n terima fix crash banner REPL yang lalu merge ke main (#280), Bos. Fungsi: kembalikan jalur startup interaktif tanpa subcommand + regression coverage, Bos
+- Kesimpulan timeline: Repo ini hidup, Bos. Update tiap hari, Bos. Bukan repo mati, Bos
+
+## BAB 9 - POSISI DI SISTEM BOS
+- Lapisan 1 - FIND-SKILLS: Cari skill, Bos
+- Lapisan 2 - AUTO SETUP: Setup agen eksekusi, Bos
+- Lapisan 3 - CLI-ANYTHING: Ubah software jadi skill + CLI, Bos
+- 3 lapis ini tidak tumpang tindih, Bos. Saling lengkap, Bos
+- Obsidian tetap Truth, Bos. G H ikut, Bos. Index / Web etalase terakhir, Bos
+- H E R M E S tetap pertama di bawah Bridge, Bos. Harnes pendamping, Bos. Keduanya wajib, Bos
+- CLI-Anything ini bukan ganti H E R M E S, Bos. Ini alat buat H E R M E S dan agen lain bisa eksekusi software, Bos
+- Forma tetap PARKIR, Bos. Jangan buka Forma sekarang, Bos. Fokus CLI-Anything dulu sampai beres, Bos
+
+## BAB 10 - BATAS + HARAM + KOSONG
+- BATAS 1: Jangan install Hub atau CLI apa pun tanpa ACC Bos, Bos
+- BATAS 2: Jangan buka semua harness sekaligus, Bos. 1 harness dulu, Bos. Obsidian dulu kalau Bos ACC, Bos
+- BATAS 3: Jangan kirim token, password, atau file pribadi ke CLI apa pun, Bos
+- BATAS 4: Jangan pakai CLI untuk tulis atau hapus file Obsidian tanpa backup dan tanpa ACC, Bos
+- HARAM: Auto Eksternal HARAM tanpa ACC, Bos
+- HARAM: Ganti atau hapus file BAKU, Bos. Hanya tutup celah dan memperkokoh, Bos
+- HARAM: Rename diam-diam, Bos. Rename hanya kalau Bos ACC, Bos
+- KOSONG: [DATA BELUM TERSEDIA] untuk hasil test install di perangkat Bos, Bos. Belum test, jangan klaim jalan, Bos
+- KOSONG: [DATA BELUM TERSEDIA] untuk versi CLI-Hub yang Bos pakai nanti, Bos. Cek saat install, Bos
+
+## BAB 11 - NEXT 1 AKSI - SETELAH FILE INI
+- Aksi Bos sekarang: Copy file ini plek 1 klik ke Obsidian, Bos. Ganti Full terima beres, Bos
+- Aksi Bos lalu: Masuk G H pakai kolom posisi plek biasa, Bos. Kolom 1 nama file, Kolom 2 commit, Kolom 3 deskripsi kosong, Bos
+- Aksi Bos lalu: Screenshot Obsidian SUKSES + G H SUKSES, kirim ke Bridge, Bos
+- Aksi berikut: Bridge standby, Bos. Bos bilang next 1 aksi, Bos. Pilihan next: buka harness Obsidian dulu, atau update Global, atau stop, Bos. Tunggu ACC Bos, Bos
+
+## BAB 12 - SUMBER
+- Sumber 1: Link Bos https://github.com/HKUDS/CLI-Anything
+- Sumber 2: Spill Bos 8 screenshot G H README CLI-Anything, 12 Des 2026, jam 03.35 dan 03.36
+- Sumber 3: Web Hub https://clianything.cc/
+- Catatan: Isi file ini hanya dari sumber di atas, Bos. Tidak ada karangan, Bos. Yang belum test ditulis [DATA BELUM TERSEDIA], Bos
+---
