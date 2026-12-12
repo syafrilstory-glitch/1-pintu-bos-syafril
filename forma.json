@@ -1,0 +1,123 @@
+{
+  "nama": "FORMA",
+  "versi": "v1.0",
+  "status": "BERSIH STANDBY AKTIF LOCK FINAL",
+  "posisi": "FASILITAS PRODUKSI VIDEO - DIBAWAH WADAH - DIATAS PARKIR",
+  "definisi": "FORMA adalah fasilitas format video Bos Syafril. Video dulu, materi kedua. Channel adalah dokumentasi seperti tulis cerita. Bukan hiburan sesaat. Bukan copy channel orang.",
+  "tujuan": "Buat video panjang yang ditonton sampai habis, bisa di-clone ke banyak bahasa, bisa diproduksi tanpa harus terbang ke lokasi, dengan Avatar Bos Syafril sebagai host tetap.",
+  "prinsip_utama": [
+    "Video dulu, materi kedua",
+    "Channel adalah dokumentasi seperti tulis cerita",
+    "1 host tetap: Avatar Bos Syafril",
+    "Studio + AI Visual lebih murah dari jalan ke lokasi",
+    "1 naskah bisa jadi banyak bahasa",
+    "Ambil fungsi, bukan copy mentah",
+    "1 ACC = 1 Aksi. Diam bukan ACC. Auto HARAM tanpa ACC"
+  ],
+  "format_video": [
+    {
+      "kode": "FORMAT-1-PALING",
+      "nama": "Format Paling",
+      "fungsi": "Judul dan cerita pakai superlatif. Paling panas, paling dalam, paling ekstrim, paling mengejutkan. Penonton klik karena penasaran.",
+      "contoh_pola": "Paling + Bukti + Lokasi / Angka",
+      "sumber_fungsi": "Ruhi Cenet"
+    },
+    {
+      "kode": "FORMAT-2-BUKTI",
+      "nama": "Format Bukti",
+      "fungsi": "Cerita dibuktikan dengan artefak. Batu, tulisan, kitab, foto, lokasi. Bukti bikin cerita dipercaya.",
+      "contoh_pola": "Nama Terukir di Batu + Bukti + Tahun",
+      "sumber_fungsi": "Towards Eternity"
+    },
+    {
+      "kode": "FORMAT-3-CERITA-ORANG",
+      "nama": "Format Cerita Orang",
+      "fungsi": "Cerita testimoni orang. Jatuh, bangkit, berubah, masuk, keluar. Penonton betah karena emosi.",
+      "contoh_pola": "Kutipan Kaget Orang + Cerita + Perubahan",
+      "sumber_fungsi": "Towards Eternity"
+    },
+    {
+      "kode": "FORMAT-4-LIST-ANGKA",
+      "nama": "Format List Angka",
+      "fungsi": "Cerita dipecah jadi list angka. 7 nubuat, 40 hari, 5 jam. Angka bikin judul klik dan struktur jelas.",
+      "contoh_pola": "Angka + List + Janji Bukti",
+      "sumber_fungsi": "Towards Eternity"
+    },
+    {
+      "kode": "FORMAT-5-STUDIO-AI-VISUAL",
+      "nama": "Format Studio + AI Visual",
+      "fungsi": "Host di studio + AI Visual gambar lokasi, sejarah, pasukan, tempat. Tidak perlu terbang ke lokasi. Produksi murah, bisa clone.",
+      "contoh_pola": "Host Studio + AI Visual + Narasi",
+      "sumber_fungsi": "Towards Eternity"
+    }
+  ],
+  "pola_sampul": {
+    "aturan": "Sampul wajah close-up + teks besar + kontras tinggi",
+    "wajah": "Pakai Avatar Bos Syafril. DILARANG pakai wajah host orang lain. DILARANG copy wajah Ruhi atau Towards Eternity.",
+    "teks": "Teks kuning besar, 3 sampai 5 kata, huruf tebal, kontras. Contoh fungsi: SANGAT MENGESANKAN, SAYA MEMBAKAR, PALING EKSTRIM. Ambil fungsi kontras, bukan copy kalimat persis.",
+    "emosi": "Ekspresi kaget, nangis, marah, takjub. 1 emosi per sampul. Jangan 2 emosi.",
+    "larangan": "DILARANG sampul menipu isi. Sampul harus selaras dengan isi video."
+  },
+  "pola_judul": {
+    "aturan": "Judul = Tanya atau Kutip Kaget atau Saya Mencari atau Angka List",
+    "pola_1_tanya": "Apakah + Pertanyaan + Tanda Tanya. Contoh fungsi: Apakah Nabi Pernah Bertengkar?",
+    "pola_2_kutip": "Kutipan Kaget Orang + Tanda Petik + Cerita. Contoh fungsi: Al-Fatihah Membuat Saya Jatuh ke Lantai",
+    "pola_3_mencari": "Saya Mencari + Hal + di + Tempat. Contoh fungsi: Saya Mencari Nabi Dalam Alkitab",
+    "pola_4_angka": "Angka + List + Janji. Contoh fungsi: 7 Keajaiban Nubuat",
+    "larangan": "DILARANG copy judul persis channel orang. Ambil fungsi pola, buat kalimat baru sesuai isi Bos."
+  },
+  "struktur_segmen": {
+    "aturan": "1 video panjang wajib dipecah jadi segmen bab. Penonton betah karena bab.",
+    "durasi": "7 menit sampai 28 menit. Mayoritas 14 menit sampai 28 menit. Bukan Shorts.",
+    "jumlah_segmen": "Minimal 5 segmen, maksimal 16 segmen. Contoh: Video Dajjal 16 segmen.",
+    "pola_segmen": [
+      "Segmen 1: Hook 0 sampai 30 detik. Pertanyaan paling kaget.",
+      "Segmen 2: Janji. Apa yang akan dibuktikan.",
+      "Segmen 3 sampai Akhir: Bukti 1 per 1, cerita 1 per 1, list 1 per 1.",
+      "Segmen Terakhir: Penutup + Pesan + Ajak Subscribe + Ajak Tonton Video Berikutnya"
+    ],
+    "chapter": "Setiap segmen wajib ada judul chapter di deskripsi dan di timeline."
+  },
+  "ai_visual": {
+    "fungsi": "AI Visual ganti syuting lokasi. Gambar pasukan, Ka'bah, batu, sejarah, tempat ekstrim.",
+    "aturan": "AI Visual harus selaras dengan naskah. Jangan gambar ngawur. 1 adegan = 1 prompt AI Visual. Simpan prompt di Wadah.",
+    "host": "Host tetap di studio. Avatar Bos Syafril. Kamera tetap, jarak tetap, wajah konsisten.",
+    "larangan": "DILARANG klaim AI Visual sebagai footage asli. Tulis di deskripsi: Visualisasi AI."
+  },
+  "multi_bahasa_clone": {
+    "fungsi": "1 naskah jadi banyak bahasa. 1 video jadi jaringan channel.",
+    "pola": "Naskah Indonesia jadi induk. Lalu sulih suara + teks ke bahasa lain. Judul dan sampul diterjemahkan, bukan copy mentah.",
+    "bahasa_awal": ["Indonesia", "Inggris"],
+    "bahasa_next": ["Arab", "Urdu", "Turki"],
+    "aturan": "1 bahasa = 1 channel atau 1 playlist. Jangan campur bahasa di 1 channel. Channel Indonesian khusus Indonesia.",
+    "contoh_sumber": "Towards Eternity: Main 4,16 jt, Indonesian 826 rb, Arab 1,39 jt. 1 video banyak bahasa."
+  },
+  "workflow_produksi": [
+    "Langkah 1: Ide Mentah masuk Wadah. 1 ide = 1 file.",
+    "Langkah 2: Pilih 1 Format dari 5 Format FORMA. Jangan campur 2 format di 1 video.",
+    "Langkah 3: Tulis naskah per segmen. 1 segmen = 1 bukti atau 1 cerita atau 1 list.",
+    "Langkah 4: Buat AI Visual per adegan. 1 adegan = 1 prompt.",
+    "Langkah 5: Rekam host Avatar Bos Syafril di studio. Wajah konsisten, jarak kamera tetap.",
+    "Langkah 6: Edit + pasang chapter segmen + pasang sampul + pasang judul pola FORMA.",
+    "Langkah 7: ACC Bos. 1 ACC = 1 Aksi. Tanpa ACC, DILARANG publish.",
+    "Langkah 8: Clone bahasa. 1 naskah induk jadi bahasa lain. Publish per bahasa."
+  ],
+  "keterhubungan": {
+    "wadah": "Wadah adalah tempat tampung ide mentah dan naskah. FORMA ambil dari Wadah.",
+    "bank_karakter": "Bank Karakter adalah sumber Avatar Bos Syafril. Wajah, suara, jarak kamera dari Bank Karakter.",
+    "【entity-hermes¦canonical_name=Hermes】": "【entity-Hermes¦canonical_name=Hermes】 proses naskah dan AI Visual di background. Bridge filter dulu, 【entity-Hermes¦canonical_name=Hermes】 olah, Bos ACC.",
+    "obsidian": "Obsidian adalah Truth. File FORMA di Obsidian sama isi dengan file GH. GH adalah Tempat Kumpul + Showcase.",
+    "web_1_pintu": "Web 1 Pintu adalah Pintu Tampil Terakhir. Video tampil di 1 Pintu setelah publish."
+  },
+  "aturan_acc": "1 ACC = 1 Aksi. Diam bukan ACC. Auto HARAM tanpa ACC. Screenshot SUKSES wajib per aksi GH.",
+  "batas_haram": [
+    "DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+    "DILARANG copy judul persis channel orang.",
+    "DILARANG copy wajah host orang lain.",
+    "DILARANG klaim AI Visual sebagai footage asli.",
+    "DILARANG publish tanpa ACC Bos.",
+    "DILARANG login, password, token di file."
+  ],
+  "sumber_adopsi": "Ruhi Cenet = Fungsi Paling + Perjalanan Bukti + Host Jalan. Towards Eternity = Fungsi Studio + AI Visual + Cerita + Bukti + List Angka + Segmen + Multi Bahasa. Ambil fungsi, bukan copy mentah.",
+  "status_akhir": "FORMA v1.0 BERSIH STANDBY AKTIF LOCK FINAL. Siap dipakai produksi video. Upgrade hanya via ACC Bos jika ada fungsi yang benar-benar lebih bagus, lebih Optimal, lebih canggih."
+}
