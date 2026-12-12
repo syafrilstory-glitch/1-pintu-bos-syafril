@@ -1,0 +1,46 @@
+{
+  "nama": "COMPETITOR-WATCH",
+  "versi": "v1.0",
+  "status": "BERSIH STANDBY AKTIF LOCK FINAL",
+  "posisi": "SKILL RISET NYEMPLUNG - DIBAWAH WADAH - DIBAWAH BRIDGE",
+  "definisi": "SKILL pantau channel sejenis, bedah, tampung, olah. Bridge nyemplung, Bos pegang arah. Bukan copy channel orang.",
+  "tujuan": "Bos tahu pola baru dari channel sejenis tanpa harus nonton seharian. Ambil fungsi yang bagus, buang yang tidak selaras.",
+  "prinsip": [
+    "Bridge masuk sendiri, bedah plek, Bos",
+    "Kumpul dulu, simpulkan nanti. 1 channel itu contoh, banyak channel itu pola",
+    "Ambil fungsi, bukan copy mentah",
+    "1 ACC = 1 Aksi. Diam bukan ACC. Auto HARAM tanpa ACC"
+  ],
+  "input": "Link channel sejenis + screenshot + nama channel",
+  "output": "Bedah 1 channel: pola sampul, pola judul, durasi, format, host, cara cerita, cara buka, cara tutup. Plus 1 list fungsi yang bisa dipetik.",
+  "workflow": [
+    "Langkah 1: Bos kirim link channel. 1 channel 1 spill",
+    "Langkah 2: Bridge masuk sendiri, bedah dari source plek. Bukan tebak",
+    "Langkah 3: Tampung bedah di Wadah. Jangan simpulkan dulu",
+    "Langkah 4: Kalau Bos bilang SELESAI, Bridge olah semua channel jadi pola",
+    "Langkah 5: Buat list fungsi yang bisa dipetik. Fungsi yang bagus, Optimal, canggih, progres meningkat",
+    "Langkah 6: Tunggu ACC Bos untuk masuk ke file GH atau Forma",
+    "Langkah 7: Setelah ACC, masukkan fungsi ke file yang ACC. 1 ACC = 1 aksi"
+  ],
+  "yang_dibedah": [
+    "Pola sampul",
+    "Pola judul",
+    "Durasi dan segmen",
+    "Format video",
+    "Host dan cara cerita",
+    "Cara buka dan cara tutup"
+  ],
+  "keterhubungan": {
+    "wadah": "Wadah tampung hasil bedah.",
+    "forma": "Fungsi yang ACC masuk ke Forma.",
+    "obsidian": "Obsidian adalah Truth. File GH sama isi dengan file Obsidian."
+  },
+  "aturan_acc": "1 ACC = 1 Aksi. Tanpa ACC, DILARANG masukkan fungsi ke file.",
+  "batas_haram": [
+    "DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+    "DILARANG copy judul persis channel orang.",
+    "DILARANG copy wajah host orang lain.",
+    "DILARANG login, password, token di file."
+  ],
+  "sumber_adopsi": "Julian Goldie SEO - Competitor Watch. Ambil fungsi pantau kompetitor. Gabung dengan cara Riset Nyemplung Bos."
+}
