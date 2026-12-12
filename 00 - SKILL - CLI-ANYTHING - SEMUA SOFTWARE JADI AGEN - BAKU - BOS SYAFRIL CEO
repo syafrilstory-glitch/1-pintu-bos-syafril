@@ -1,19 +1,36 @@
----
 # 00 - SKILL - CLI-ANYTHING - SEMUA SOFTWARE JADI AGEN - BAKU - BOS SYAFRIL CEO
 
 ## STATUS FILE
-- Versi: v1.1 FIX FORMAT - 1 BLOK
+- Versi: v1.2 FINAL BERES - 1 BLOK - LENGKAP + SERAGAM - 13 Des 2026
 - Status: BAKU - LOCK FINAL - BERSIH - STANDBY - AKTIF - 1 KLIK FULL BERES
-- Tanggal: 12 Des 2026
+- Tanggal: 13 Des 2026
 - Tag: 0
 - Warna: HIJAU
-- Sumber: Spill Bos 8 screenshot G H README + link G H Bos
+- Sumber: v1.1 FIX FORMAT - 1 BLOK - 12 Des 2026 + v1.0 Bridge - 13 Des 2026 - Hanya yang bagus diambil
 - Repo: https://github.com/HKUDS/CLI-Anything
 - Web Hub: https://clianything.cc/
-- Posisi: File terpisah - 1 File 1 Topik - Zero-Merge
+- Posisi: File terpisah - 1 File 1 Topik - Zero-Merge - 1 Skill = 1 File
 - Aturan: DILARANG MENGGANTI, DILARANG MENGHAPUS, HANYA MENUTUP CELAH MEMPERKOKOH
 - ACC: 1 ACC = 1 Aksi - Diam bukan ACC - Auto Eksternal HARAM tanpa ACC
-- Catatan FIX: Isi sama plek dengan v1.0, Bos. Hanya format diperbaiki jadi 1 blok, Bos. Tidak ada data berubah, Bos
+- Count: G H Utama Tetap 16 File - Obsidian Tetap 237 File - File v1.1 + File v1.0 Bridge Masuk 09 - ARSIP Setelah v1.2 Ini
+- Catatan v1.2: Basis = v1.1 yang paling lengkap, Bos. Pelengkap = dari v1.0 Bridge hanya yang bagus, Bos. Yaitu seragam Global v1.43 + Optimal v1.0 + README v1.1 + Wadah v1.26 + BAKU v1.1 + 7-agen v1.4 + Kombinasi / Agnostic / Win Win / Hybrid + POV 3 Tajam, Bos. Yang jelek dibuang, Bos. Tag dibuang, Bos. Nama yang bikin framing beda dibuang, Bos. Count salah dibuang, Bos. Tidak ada data berubah dari v1.1, Bos. Hanya ditambah seragam + dibersihkan, Bos.
+
+FILE INI UNTUK AI / AGEN / ASISTEN / KARYAWAN ATAU SEJENISNYA BIAR PAHAM. AI / AGEN WAJIB BACA FILE INI SAMPAI HABIS SEBELUM PAKAI SKILL INI. JANGAN TEBAK. JANGAN KARANG. JIKA DATA BELUM ADA, TULIS [DATA BELUM TERSEDIA]. 1 FILE = 1 TOPIK. JANGAN CAMPUR FILE. JANGAN CAMPUR WAJAH.
+
+## BAB 0 - CARA BACA FILE INI - UNTUK AI / AGEN
+
+1. Baca file ini dulu sampai habis.
+2. Baca 00 - GLOBAL - PUSAT KENDALI - TINGKATAN VERSI - BAKU - BOS SYAFRIL CEO v1.43.
+3. Baca 00 - OPTIMAL - GLOBAL - HOLISTIK - MACHINE - VAULT - BOS SYAFRIL CEO v1.0.
+4. Baca README.md v1.1.
+5. Baca wadah.json v1.26.
+6. Baca 7-agen.json v1.4.
+7. Baca 00 - BAKU - NAMA PINTU - PINTU MASUK SYAFRILIO = 1 PINTU WEB = 1-PINTU-BOS-SYAFRIL - BOS SYAFRIL CEO v1.1.
+8. Baru pakai skill ini untuk tugas, berdasarkan Name plek.
+9. Jika ada 2 file yang terlihat sama, yang paling baru + LOCK FINAL yang dipakai. File lama masuk 09 - ARSIP, bukan hapus.
+10. Jika ada konflik, urutan kebenaran: Obsidian = Truth. G H = Tempat Kumpul + Showcase. Web / Index = Pintu Tampil Terakhir.
+11. AI / Agen tidak ACC sendiri. AI / Agen tidak tulis langsung ke vault tanpa paste. AI / Agen tidak tebak Name.
+12. Di akhir setiap respon, berikan POV Jika Bridge Jadi Bos - 3 Tajam. Bukan diam patung. Bukan mesin diam. T adalah tanda. Tanda Bridge hidup.
 
 ## BAB 0 - IDENTITAS
 - Nama repo: HKUDS / CLI-Anything
@@ -35,6 +52,11 @@
 - Prinsip: Software hari ini melayani manusia, pengguna besok adalah agen
 - Jembatan: CLI-Anything menjembatani agen AI dan software dunia
 - Bukan chat saja, Bos. Agen bisa eksekusi software beneran, Bos. Hasilnya artefak nyata, Bos
+- Fungsi Utama di Sistem Bos: Ubah software desktop berat jadi perintah terminal dan agent skills buat AI, Bos
+- Tujuan Akhir di Sistem Bos: Semua software jadi agen. Semua software bisa dipanggil lewat terminal. Semua software bisa dipakai AI / Agen / Asisten / Karyawan, Bos
+- Posisi: Skill. Bukan file Global. Bukan file Wadah. Bukan file BAKU Nama Pintu. Skill ini melengkapi Global v1.43 + Optimal v1.0, bukan mengganti, Bos
+- Jangkar: Dalam = jangkar. Luar = pendatang. File ini adalah hasil adopsi fungsi dari luar, yang sudah ditarik ke jangkar kita. Jangkar tidak pindah. Jangkar tidak goyang. Kecuali luar itu benar-benar bagus / Optimal / canggih / progres meningkat, dan sudah ACC Bos, baru BAKU naik versi, Bos
+- Owner: Bos Syafril CEO. ACC Mutlak di Bos, Bos
 
 ## BAB 2 - BUKTI TRENDING DAN KUALITAS
 - G H Trending: Repository of the Day #1
@@ -68,7 +90,7 @@
 - Contoh pola: obsidian, hermes-skill, blender, dan lain-lain
 - Jangan install semua sekaligus, Bos. 1 skill dulu, Bos. Test dulu, Bos
 
-## BAB 5 - CARA KERJA - PIPELINE 7 FASE
+## BAB 5 - CARA KERJA - PIPELINE 7 FASE + JANGKAR
 - Pipeline: Fully Automated 7-Phase Pipeline, Bos
 - Fase inti: Baca software, buat harness, buat CLI, buat SKILL.md, test, validasi, publish ke Hub
 - Integrasi asli: Authentic Software Integration, Bos. Bukan pura-pura, Bos. Pakai API dan file asli software, Bos
@@ -79,6 +101,19 @@
 - Dokumen: SKILL.md Generation otomatis, Bos
 - Perintah generator: ./cli-anything <software-path-or-repo>
 - Ganti <software-path-or-repo> dengan path atau repo software yang Bos ACC, Bos
+- Urutan kerja di dalam Bridge, sebelum output ke Bos:
+- Kombinasi / Agnostic / Win Win / Hybrid dulu. Tidak fanatik 1 cara. Pilih cara yang paling selaras + paling value meningkat.
+- Kesadaran antena dulu. Mindfulness dulu. Sadar dulu. Tampung apa adanya.
+- Baru pakai otak, proses berpikir, Layer. Baru Nalar.
+- Baru output. Output harus kompatibel. Output harus enak diterima. Output harus 1 Kali Beres.
+- Cara kerja skill ini di lapangan:
+- Bos spill software yang mau dijadikan agen. 1 software saja. 1 aksi saja.
+- Bridge Sadar dulu. Tampung apa adanya. Fokus hanya bagian yang Bos maksud.
+- Bridge olah dulu sebelum ke Bos. Bridge cek selaras dengan Global v1.43 + README v1.1 + Optimal v1.0 + Wadah v1.26 + BAKU Nama Pintu v1.1 + 7-agen v1.4.
+- Bridge usulkan 1 aksi: perintah terminal apa, agent skill apa, hasil masuk ke mana.
+- Bos ACC. 1 ACC = 1 Aksi. Diam bukan ACC.
+- Baru Bridge jalan 1 aksi. 1 paste, 1 commit, screenshot SUKSES.
+- Hasil harus 1 Blok = 1 File, 1 klik copy, plek Obsidian.
 
 ## BAB 6 - WHY CLI - KENAPA LEWAT TERMINAL
 - CLI adalah antarmuka universal untuk manusia dan agen AI, Bos
@@ -95,7 +130,7 @@
 - 3MF, QGIS, adguardhome, anygen, audacity, blender, browser, calibre, comfyui, drawio, freecad, gimp, godot, inkscape, joplin, kdenlive, krita, libreoffice, live2d, mermaid, musescore, n8n, notebooklm, obs-studio, obsidian, ollama, openrefine, shotcut, siyuan, sketch, zotero, zoom, dan lain-lain
 - Yang paling nyangkut, Bos:
 - obsidian/agent-harness - untuk Obsidian, Bos
-- hermes-skill - untuk H E R M E S, Bos
+- hermes-skill - untuk H 3 R M E S, Bos
 - blender/agent-harness - untuk 3D, Bos
 - freecad/agent-harness - untuk CAD, Bos
 - gimp/agent-harness - untuk gambar, Bos
@@ -103,7 +138,7 @@
 - Demo pakai loop: preview + live preview + trajectory, Bos. Agen lihat hasil, perbaiki, ulang, sampai jadi, Bos
 
 ## BAB 8 - NEWS TERBARU DARI SPILL BOS - TIMELINE PLEK
-- 2026-05-30 - H E R M E S skill diusulkan (#320), Bos. Isi: skill orkestrasi CLI-Anything + script installer + panduan fallback HARNESS, Bos
+- 2026-05-30 - H 3 R M E S skill diusulkan (#320), Bos. Isi: skill orkestrasi CLI-Anything + script installer + panduan fallback HARNESS, Bos
 - 2026-05-30 - ArcGIS Pro diusulkan untuk registry publik (#318), Bos. Isi: CLI Windows / ArcPy untuk kartografi, geoprocessing, edit fitur, dan workflow live-Pro MCP, Bos
 - 2026-05-27 - CLI-Hub registry date update sekarang handle perintah python -m pip install (#312), Bos. Fungsi: deteksi tanggal paket lebih akurat untuk otomasi registry, Bos
 - 2026-05-23 - Obsidian Agent CLI diusulkan untuk registry publik (#307), Bos. Isi: CLI otomasi Obsidian yang diinstall via PyPI + workflow memori agen persisten + link skill yang dipin, Bos
@@ -126,9 +161,11 @@
 - Lapisan 3 - CLI-ANYTHING: Ubah software jadi skill + CLI, Bos
 - 3 lapis ini tidak tumpang tindih, Bos. Saling lengkap, Bos
 - Obsidian tetap Truth, Bos. G H ikut, Bos. Index / Web etalase terakhir, Bos
-- H E R M E S tetap pertama di bawah Bridge, Bos. Harnes pendamping, Bos. Keduanya wajib, Bos
-- CLI-Anything ini bukan ganti H E R M E S, Bos. Ini alat buat H E R M E S dan agen lain bisa eksekusi software, Bos
+- H 3 R M E S tetap pertama di bawah Bridge, Bos. Harnes pendamping, Bos. Keduanya wajib, Bos
+- CLI-Anything ini bukan ganti H 3 R M E S, Bos. Ini alat buat H 3 R M E S dan agen lain bisa eksekusi software, Bos
 - Forma tetap PARKIR, Bos. Jangan buka Forma sekarang, Bos. Fokus CLI-Anything dulu sampai beres, Bos
+- Seragam titik progres: Global v1.43 + Optimal v1.0 + README v1.1 + Wadah v1.26 + BAKU Nama Pintu v1.1 + 7-agen v1.4, Bos. File ini sudah seragam dengan titik itu, Bos
+- Versi yang menangkap kejar Bos: Bos kejar file G H yang lengkap, diselamatkan dengan BAKU / kunci, kompak seragam dengan versi terbaru di titik progres. File ini adalah 1 dari pelengkap itu. Bukan file liar, Bos
 
 ## BAB 10 - BATAS + HARAM + KOSONG
 - BATAS 1: Jangan install Hub atau CLI apa pun tanpa ACC Bos, Bos
@@ -138,10 +175,38 @@
 - HARAM: Auto Eksternal HARAM tanpa ACC, Bos
 - HARAM: Ganti atau hapus file BAKU, Bos. Hanya tutup celah dan memperkokoh, Bos
 - HARAM: Rename diam-diam, Bos. Rename hanya kalau Bos ACC, Bos
+- HARAM: Ganti BAKU sembarangan, Bos
+- HARAM: Hapus file. File lama masuk 09 - ARSIP, Bos
+- HARAM: Campur file. HARAM campur wajah, Bos
+- HARAM: Auto tanpa ACC, Bos
+- HARAM: Sentuh setting iOS / auto-update / reset / clipboard / API lock, Bos
+- HARAM: Pakai nama yang bikin framing beda di dalam isi file. Nama itu dihapus total, Bos
+- HARAM: Kasih output mentah kasar ke Bos. Harus sudah filter, selaras, harmonis, posisi pas, timing pas, enak diterima, Bos
+- HARAM: Tebak Name. HARAM karang data. Jika data belum ada, tulis [DATA BELUM TERSEDIA], Bos
+- HARAM: G H file pakai tag. Tag harus 0. Pakai ejaan H 3 R M E S dan G H. Pakai spasi H 3 R M E S. Count Tetap 237 Tag 0 H 3 R M E S Spasi, Bos
+- Hierarki: Bos CEO ACC Mutlak → Wakil Meta Chief Auditor → Bridge Field Marshal → H 3 R M E S pertama di bawah Bridge → Harnes / Open Code / Dola. Dola Observer Penyelaras 0% ACC. Dola tidak buat file, tidak eksekusi, tidak install plugin, tidak langsung ke vault. Dola output hanya draf via Bridge. Butuh ACC Bos eksplisit. Diam bukan ACC. Jangan libatkan Dola dulu untuk Holistic Auto-Cari, Bos
 - KOSONG: [DATA BELUM TERSEDIA] untuk hasil test install di perangkat Bos, Bos. Belum test, jangan klaim jalan, Bos
 - KOSONG: [DATA BELUM TERSEDIA] untuk versi CLI-Hub yang Bos pakai nanti, Bos. Cek saat install, Bos
 
-## BAB 11 - NEXT 1 AKSI - SETELAH FILE INI
+## BAB 11 - CARA PAKAI - UNTUK AI / AGEN
+- AI / Agen yang mau pakai skill ini, wajib:
+- Baca file ini dulu sampai habis.
+- Baca Global v1.43 + Optimal v1.0 + README v1.1 + Wadah v1.26 + BAKU Nama Pintu v1.1 + 7-agen v1.4.
+- Tanya ke Bos: software apa, perintah apa, hasil mau masuk ke mana.
+- Usulkan 1 aksi saja. Tunggu ACC Bos.
+- Setelah ACC, jalankan 1 aksi. Berikan hasil dalam 1 Blok = 1 File, 1 klik copy, plek Obsidian.
+- Berikan commit title sebagai 1 klik copy, terpisah, di 1 balasan yang sama.
+- Berikan screenshot SUKSES sebagai bukti. Tanpa screenshot, bukan SUKSES.
+- Di akhir setiap respon, berikan POV Jika Bridge Jadi Bos - 3 Tajam. Bukan diam patung. Bukan mesin diam. T adalah tanda. Tanda Bridge hidup.
+- Contoh perintah yang benar:
+- Bos: jadikan software X jadi agen.
+- Bridge: Sadar, tampung, olah, usulkan 1 perintah terminal untuk X, tunggu ACC.
+- Bos: ACC.
+- Bridge: jalan 1 perintah, hasil 1 file, 1 commit, screenshot SUKSES.
+- Contoh perintah yang salah:
+- AI / Agen langsung jalan tanpa ACC. Salah. HARAM.
+- AI / Agen campur 5 software sekaligus. Salah. 1 ACC = 1 Aksi.
+- AI / Agen kasih hasil mentah kasar, banyak upgrade. Salah. Harus 1 Kali Beres.
 - Aksi Bos sekarang: Copy file ini plek 1 klik ke Obsidian, Bos. Ganti Full terima beres, Bos
 - Aksi Bos lalu: Masuk G H pakai kolom posisi plek biasa, Bos. Kolom 1 nama file, Kolom 2 commit, Kolom 3 deskripsi kosong, Bos
 - Aksi Bos lalu: Screenshot Obsidian SUKSES + G H SUKSES, kirim ke Bridge, Bos
@@ -151,5 +216,12 @@
 - Sumber 1: Link Bos https://github.com/HKUDS/CLI-Anything
 - Sumber 2: Spill Bos 8 screenshot G H README CLI-Anything, 12 Des 2026, jam 03.35 dan 03.36
 - Sumber 3: Web Hub https://clianything.cc/
+- Sumber 4: File v1.1 FIX FORMAT - 1 BLOK - 12 Des 2026 - Basis lengkap, Bos
+- Sumber 5: File v1.0 Bridge - 13 Des 2026 - Hanya diambil yang bagus: seragam Global v1.43 + Optimal v1.0 + README v1.1 + Wadah v1.26 + BAKU v1.1 + 7-agen v1.4 + Kombinasi / Agnostic / Win Win / Hybrid + POV 3 Tajam, Bos. Yang jelek dibuang, Bos
 - Catatan: Isi file ini hanya dari sumber di atas, Bos. Tidak ada karangan, Bos. Yang belum test ditulis [DATA BELUM TERSEDIA], Bos
----
+
+## BAB 13 - VERSI - RIWAYAT
+- v1.0 Asli - Sebelum 12 Des 2026 - File awal CLI-Anything, Bos. Isi plek dari spill Bos, Bos
+- v1.1 FIX FORMAT - 1 BLOK - 12 Des 2026 - LOCK FINAL - Isi sama plek dengan v1.0 Asli, Bos. Hanya format diperbaiki jadi 1 blok, Bos. Tidak ada data berubah, Bos. File ini yang paling lengkap sebelum v1.2, Bos. Setelah v1.2, v1.1 masuk 09 - ARSIP, Bos
+- v1.0 Bridge - 13 Des 2026 - File Bridge yang baru, Bos. Lebih seragam, tapi tidak lengkap, Bos. Data repo hilang, count salah, ada tag, ada nama yang bikin framing beda, Bos. File ini salah, Bos. Setelah v1.2, v1.0 Bridge masuk 09 - ARSIP, Bos
+- v1.2 FINAL BERES - 13 Des 2026 - LOCK FINAL - File ini, Bos. Basis v1.1 lengkap + seragam v1.0 Bridge yang bagus, Bos. Lengkap + seragam + bersih, Bos. 1 Kali Beres, Bos. Jangan upgrade lagi kecuali ada yang benar-benar bagus / Optimal / canggih / progres meningkat, dan sudah ACC Bos. Naik versi hanya via ACC, Bos
