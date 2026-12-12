@@ -1,27 +1,90 @@
-CATATAN - FILE G H - 7-agen.json - UPDATE - 12 DES 2026
-
-Nama Plek: 7-agen.json
-Path G H: 1-pintu-bos-syafril / 7-agen.json
-Branch: main
-Commit G H: Ganti 7-agen.json - Agen 5 H 3 R M E S AKTIF MA... - 865d7f0 - 4 days ago
-Lines: 90 lines (90 loc) - 4.75 KB
-Title: 7 AGEN - 1 PINTU - BOS SYAFRIL CEO - v1.4 - AKTIF - 7 AGEN - 5 AKTIF
-Description: 7 Agen 1 Pintu Bos Syafril CEO v1.4. Agen 1 Handle + Agen 2 Rapikan + Agen 3 Cloning Maestro + Agen 5 H 3 R M E S + Agen 7 Sinkron AKTIF MANUAL. 2 Agen lain HOLD tunggu ACC pisah. 6-agen.json tetap ada jadi arsip, DILARANG MENGHAPUS. 1 ACC = 1 Aksi. Diam bukan ACC. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.
-Pemilik: Bos Syafril Asli - Maestro Dibelakang Layar - CEO Mutlak - ACC Mutlak - 5 persen override.
-Slogan: 1 pintu dari web, arah Bos pegang, eksekusi mengalir.
-Mantra: DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.
-Total: 7 Agen - 5 AKTIF MANUAL - 2 HOLD
-
-Daftar Agen:
-1. AGEN 1 - HANDLE - AKTIF MANUAL - Sudah ACC Bos 8 Des 2026
-2. AGEN 2 - RAPIKAN - AKTIF MANUAL - Sudah ACC Bos 8 Des 2026
-3. AGEN 3 - CLONING MAESTRO - BOS SYAFRIL ASLI - AKTIF MANUAL - Sudah ACC Bos 8 Des 2026
-4. AGEN 4 - INDUK CREATOR - PEMBUAT AGEN - HOLD - TUNGGU ACC BOS
-5. AGEN 5 - H 3 R M E S - AKTIF MANUAL - Sudah ACC Bos 8 Des 2026
-6. AGEN 6 - BOX AGEN - PLEK BAKU IMG 1 - HOLD - TUNGGU ACC BOS
-7. AGEN 7 - SINKRON GH KE OBSIDIAN - AKTIF MANUAL - Sudah ACC Bos 7 Des 2026 + Tambahan Screenshot v1.2 Bos 8 Des 2026
-
-Arsip: 6-agen.json tetap ada. Jangan hapus. Jadi arsip. 7-agen.json file ini, Ganti Isi v1.4, bukan file baru.
-Penutup: 7 Agen v1.4. Yang jalan Agen 1 + 2 + 3 + 5 + 7 AKTIF MANUAL. 2 Agen lain HOLD tunggu ACC pisah. Berikutnya: Update 1 Pintu HTML tampilkan 5 AKTIF. Tambahan Screenshot sudah masuk v1.2 Agen Sinkron.
-
-Status Catat: ISI SUDAH DICEK - PLEK DENGAN PASTE BOS
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "7 AGEN - 1 PINTU - BOS SYAFRIL CEO - v1.4 - AKTIF - 7 AGEN - 5 AKTIF",
+  "description": "7 Agen 1 Pintu Bos Syafril CEO v1.4. Agen 1 Handle + Agen 2 Rapikan + Agen 3 Cloning Maestro + Agen 5 H 3 R M E S + Agen 7 Sinkron AKTIF MANUAL. 2 Agen lain HOLD tunggu ACC pisah. 6-agen.json tetap ada jadi arsip, DILARANG MENGHAPUS. 1 ACC = 1 Aksi. Diam bukan ACC. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+  "type": "object",
+  "properties": {
+    "pemilik": {
+      "type": "string",
+      "description": "Bos Syafril Asli - Maestro Dibelakang Layar - CEO Mutlak - ACC Mutlak - 5 persen override."
+    },
+    "slogan": {
+      "type": "string",
+      "description": "1 pintu dari web, arah Bos pegang, eksekusi mengalir."
+    },
+    "mantra": {
+      "type": "string",
+      "description": "DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH."
+    },
+    "total_agen": {
+      "type": "number",
+      "description": "Total 7 Agen. 5 AKTIF MANUAL, 2 HOLD."
+    },
+    "daftar_agen": {
+      "type": "array",
+      "description": "Daftar 7 Agen plek. Urutan plek. Jangan ubah urutan tanpa ACC Bos.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "no": { "type": "number" },
+          "nama": { "type": "string" },
+          "status": { "type": "string" },
+          "tugas": { "type": "string" }
+        }
+      },
+      "default": [
+        {
+          "no": 1,
+          "nama": "AGEN 1 - HANDLE",
+          "status": "AKTIF MANUAL - Sudah ACC Bos 8 Des 2026",
+          "tugas": "Handle: urus / edit / teruskan / tulis / hapus bagian yang Bos minta. Tunggu ACC pisah per aksi. 1 ACC = 1 Aksi. Tidak auto. Hapus hanya kalau Bos ACC khusus hapus, hapus = Arsip ke 09 - ARSIP, bukan hilang. Wajib screenshot bukti per aksi."
+        },
+        {
+          "no": 2,
+          "nama": "AGEN 2 - RAPIKAN",
+          "status": "AKTIF MANUAL - Sudah ACC Bos 8 Des 2026",
+          "tugas": "Rapikan: rapikan folder / file Obsidian kalau salah tempat. Rapikan Name kalau tidak plek. Rapikan isi kalau berantakan. Tunggu ACC pisah per aksi. Tidak auto pindah / ganti Name / hapus. Hapus = Arsip ke 09 - ARSIP, bukan hilang. Wajib screenshot bukti per aksi."
+        },
+        {
+          "no": 3,
+          "nama": "AGEN 3 - CLONING MAESTRO - BOS SYAFRIL ASLI",
+          "status": "AKTIF MANUAL - Sudah ACC Bos 8 Des 2026",
+          "tugas": "Cloning Maestro: cloning Bos Syafril Asli, hidupkan H 3 R M E S, kasih tugas ke H 3 R M E S. Bos ikuti Bridge dulu. Jangan suruh Bos buka Conduit lagi. Conduit HOLD PARKIR. Tunggu ACC pisah per aksi. 2 Mode: Hidup / Jeda, jangan campur."
+        },
+        {
+          "no": 4,
+          "nama": "AGEN 4 - INDUK CREATOR - PEMBUAT AGEN",
+          "status": "HOLD - TUNGGU ACC BOS",
+          "tugas": "Induk Creator: buat Agen baru. Tunggu ACC pisah per Agen. 1 ACC = 1 Agen. Tidak auto buat Agen."
+        },
+        {
+          "no": 5,
+          "nama": "AGEN 5 - H 3 R M E S",
+          "status": "AKTIF MANUAL - Sudah ACC Bos 8 Des 2026",
+          "tugas": "H 3 R M E S: fondasi. Terima tugas dari Bos + Bridge via kabel. Pilih: kerjakan sendiri / bridge / kasih ke AI lain / brief saja / kirim ke editing / terminal / engineer / mesin produksi. Conduit HOLD PARKIR, jangan suruh Bos buka Conduit lagi. Tunggu ACC pisah per aksi."
+        },
+        {
+          "no": 6,
+          "nama": "AGEN 6 - BOX AGEN - PLEK BAKU IMG 1",
+          "status": "HOLD - TUNGGU ACC BOS",
+          "tugas": "Box Agen: wadah Agen. Plek Baku IMG 1. Hulu ke Hilir. Lock Mati. Bahan + Plek Agen + Publish. HTML untuk GH, bukan untuk Obsidian. Tunggu ACC pisah per aksi."
+        },
+        {
+          "no": 7,
+          "nama": "AGEN 7 - SINKRON GH KE OBSIDIAN",
+          "status": "AKTIF MANUAL - Sudah ACC Bos 7 Des 2026 + Tambahan Screenshot v1.2 Bos 8 Des 2026",
+          "tugas": "Sinkron: GH dulu, Obsidian ngikut. Plek cara Bos. 9 langkah. Agen tidak tulis langsung ke vault Bos tanpa Bos paste. 1 ACC = 1 Aksi. Wajib screenshot bukti per aksi. Obsidian bukti dari Bos, GH/Web/1 Pintu bukti dari Bos kirim foto Chrome, bukan login Obsidian di Web. Jangan kasih login / password / token."
+        }
+      ]
+    },
+    "arsip": {
+      "type": "string",
+      "description": "Arsip: 6-agen.json tetap ada. Jangan hapus. Jadi arsip. 7-agen.json file ini, Ganti Isi v1.4, bukan file baru."
+    },
+    "penutup": {
+      "type": "string",
+      "description": "Penutup: 7 Agen v1.4. Yang jalan Agen 1 Handle + Agen 2 Rapikan + Agen 3 Cloning Maestro + Agen 5 H 3 R M E S + Agen 7 Sinkron AKTIF MANUAL. 2 Agen lain HOLD tunggu ACC pisah. Berikutnya: Update 1 Pintu HTML tampilkan 5 AKTIF. Tambahan Screenshot sudah masuk v1.2 Agen Sinkron."
+    }
+  },
+  "additionalProperties": true
+}
