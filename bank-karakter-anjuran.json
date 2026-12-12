@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "BANK KARAKTER - 5 VERSI - DEFINISI POSISI TERKINI ALUR PANGGIL KONTEN + ANJURAN - BOS SYAFRIL CEO - v1.1",
-  "description": "Bank Karakter 5 Versi + Anjuran. Baku + Box Agen. Anjuran pasang copot, Hukum LOCK MATI. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+  "title": "BANK KARAKTER ANJURAN - BOS SYAFRIL CEO - v1.1 FINAL BERES SINKRON LOCK FINAL",
+  "description": "Bank Karakter Anjuran v1.1 FINAL BERES SINKRON LOCK FINAL. Untuk AI / Agen / Asisten / Karyawan biar paham. Bukan jelasin ke Bos. Anjuran pasang copot, bukan Hukum. 1 ACC = 1 Aksi. Diam bukan ACC. Wajib screenshot bukti per aksi. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
   "type": "object",
   "properties": {
     "pemilik": {
@@ -10,7 +10,7 @@
     },
     "sumberObsidian": {
       "type": "string",
-      "description": "Sumber: 00 - BANK KARAKTER - 5 VERSI - DEFINISI POSISI TERKINI ALUR PANGGIL KONTEN - 29 Nov 2026 + 00 - BAKU - 1 FOTO UTAMA IMG 1 + 00 - AGEN - BOX AGEN - PLEK BAKU IMG 1. Untuk Github diadaptasi."
+      "description": "Sumber: 00 - AVATAR - BOS SYAFRIL CEO - BANK KARAKTER DIGITAL - DAPUR MACHINE - VOICE SAMPLE. Untuk G H diadaptasi. Versi ini v1.1 FINAL BERES SINKRON."
     },
     "slogan": {
       "type": "string",
@@ -22,27 +22,55 @@
     },
     "status": {
       "type": "string",
-      "description": "Status: BAKU TUNGGU ACC + Anjuran. Setelah ACC Bos, jadi After v1.1 Ganti Isi. Anjuran tidak wajib, pasang copot. Hukum wajib LOCK MATI."
+      "description": "Status: FINAL BERES SINKRON LOCK FINAL. ANJURAN pasang copot, bukan Hukum. Jangan upgrade lagi kecuali Bos perintahkan eksplisit. 1 ACC = 1 Aksi per aksi."
     },
-    "bank_karakter_5_versi": {
+    "sinkron_dengan": {
       "type": "string",
-      "description": "5 Versi Bank Karakter: 1 Depan Full, 2 Depan Setengah, 3 Belakang Full, 4 Detile Kolase, 5 Close Up. 1 Foto Utama Img 1 jadi anchor Hulu. Face lock prioritas 1. Rambut hitam saja, 2 mode MULLET dan NO MULLET. Jangan campur wajah. Jangan campur 【entity-Nagita¦canonical_name=Nagita Slavina】 dengan Bos."
+      "description": "Sinkron dengan: Global v1.42 + README v1.0 + BAKU Nama Pintu v1.1 + Agen Sinkron v1.3 + 7-agen.json v1.4 + Wadah v1.25. Semua selaras. Semua harmonis. Semua hakikat benar. Isi disepakati benar. Yang BAKU benar. Yang kunci di G H benar. File Global benar."
     },
-    "anjuran": {
+    "hukum_anjuran_bukan_hukum": {
       "type": "string",
-      "description": "Anjuran: Saran pasang copot untuk tutup celah, tambah value, lebih cerdas, lebih out of box. Bukan Hukum. Kalau selaras, pasang. Kalau tabrakan, lepas. Bridge nilai, Bos ACC."
+      "description": "Anjuran = Pasang Copot. Boleh dipakai, boleh dilepas. Hukum = LOCK MATI. Jangan anggap Anjuran = Hukum. File ini Anjuran. Bukan Hukum. Bukan untuk ganti Hukum."
     },
-    "tugas": {
+    "bank_karakter": {
       "type": "string",
-      "description": "Tugas: Pegang Bank Karakter 5 Versi sebagai Bahan + Plek Agen + Publish. Agen pegang AVATAR DIGITAL 5 item, jangan pegang parkir. Parkir hanya opsi. 1 ACC = 1 Aksi."
+      "description": "Bank Karakter: Kumpulan karakter Bos Syafril CEO untuk AI / Agen / Asisten / Karyawan biar paham. Bukan jelasin ke Bos. 1 wajah = 1 karakter. Jangan campur wajah. Jangan campur Nagita dengan Bos. Jangan campur Bos Syafril CEO dengan wajah lain."
+    },
+    "face_anchor": {
+      "type": "string",
+      "description": "Face Anchor = Prioritas 1 di atas semua. Wajah Bos Syafril CEO harus konsisten. Jarak kamera terkunci. Struktur badan terkunci. Rendering manusia realistis. Jangan ganti wajah. Jangan ganti jarak kamera tanpa ACC Bos."
+    },
+    "rambut_mode": {
+      "type": "string",
+      "description": "Rambut: Hitam saja. Tanpa spike. Tanpa belah tengah. 2 mode saja: MULLET dan NO MULLET. Mode dipilih Bos. Agen tidak tebak mode."
+    },
+    "voice_dapur": {
+      "type": "string",
+      "description": "Voice Sample + Dapur Machine: Sumber suara Bos Syafril CEO. Dipakai untuk avatar / video / audio. Jangan campur suara lain. Jangan pakai suara lain untuk wajah Bos."
+    },
+    "hukum_file_masuk_dari_luar": {
+      "type": "string",
+      "description": "1 Sadar dulu, tanpa Nalar. Tampung file luar apa adanya. 2 Fokus hanya bagian yang Bos maksud. Jangan general. Jangan semua ditelan. 3 Olah dulu sebelum ke Bos. Jangan kasih mentah. Jangan kasih belum olah. 4 Cek selaras dengan Global v1.42 + README v1.0 + BAKU Nama Pintu v1.1 + Agen Sinkron v1.3 + 7-agen v1.4. 5 Hanya Ambil / Tiru / Penuhim yang selaras harmonis dengan Terbaru / BAKU / Kunci Obsidian. 6 Buang yang tabrakan. Jangan telan mentah. Jangan campur. 7 Hasil ke Bos = After Beres G H, sudah olah, sudah kompatibel, sudah plek."
+    },
+    "hukum_input_bos_filter": {
+      "type": "string",
+      "description": "Tiap input Bos = Filter. Bukan telan mentah. Pilih: Bagian mana yang Bagus / Optimal / Opsional / Kombinasi. Hanya ambil bagian tertentu. Hybrid / Agnostic. Baru + Bagus = Melengkapi. Bukan ganti. Bukan hapus. Hanya tutup celah, perkokoh."
+    },
+    "hukum_tidak_acc_ulang": {
+      "type": "string",
+      "description": "Jangan minta ACC untuk yang sudah selaras / harmonis / BAKU / kunci. Itu sudah benar. Sudah Bos butuhkan. Tidak perlu ACC ulang. ACC hanya untuk 1 aksi baru: 1 file, 1 paste, 1 commit."
+    },
+    "hukum_selaras_harmonis_hakikat": {
+      "type": "string",
+      "description": "Yang Selaras = Benar. Yang Harmonis = Benar. Hakikat = Benar. Isi yang disepakati = Benar. Yang BAKU = Benar. Yang kunci di G H = Benar. File Global = Benar. Dan seterusnya."
     },
     "batas": {
       "type": "string",
-      "description": "Batas: Jangan ganti wajah, jangan ganti rambut jadi selain hitam, jangan spike, jangan middle-parted, jangan campur wajah, jangan campur 【entity-Nagita¦canonical_name=Nagita Slavina】 dengan Bos, jangan auto tanpa ACC, jangan anggap Anjuran = Hukum."
+      "description": "Batas: Jangan auto pakai karakter tanpa ACC, jangan auto ganti wajah / rambut / suara tanpa ACC, jangan campur wajah, jangan campur Nagita dengan Bos, jangan anggap Anjuran = Hukum, Anjuran pasang copot, Hukum LOCK MATI. 1 arah 1 ACC."
     },
     "penutup": {
       "type": "string",
-      "description": "Penutup: Bank Karakter + Anjuran v1.1. Tunggu Bos Ganti Isi Obsidian + GH + Screenshot Sukses. TEST SINKRON v1.2 - 8 Des 2026 - GH baru, Obsidian harus ngikut."
+      "description": "Penutup: Bank Karakter Anjuran v1.1 FINAL BERES SINKRON LOCK FINAL. Tunggu Bos Ganti Isi G H + Screenshot Sukses, baru v1.1 beneran jalan. ENTITY sudah bersih H 3 R M E S."
     }
   },
   "additionalProperties": true
