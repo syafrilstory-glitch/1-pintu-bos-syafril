@@ -1,0 +1,45 @@
+{
+  "nama": "VIDEO-TO-CONTENT",
+  "versi": "v1.0",
+  "status": "BERSIH STANDBY AKTIF LOCK FINAL",
+  "posisi": "SKILL PRODUKSI KONTEN - DIBAWAH WADAH - TERHUBUNG FORMA",
+  "definisi": "SKILL ubah 1 video jadi banyak konten. Video dulu, konten lain mengikuti. Bukan buat konten baru dari nol.",
+  "tujuan": "1 video Forma jadi blog, post, email, dan naskah multi bahasa. Hemat waktu, isi tetap selaras.",
+  "prinsip": [
+    "1 video = banyak konten",
+    "Ambil dari transkrip dan naskah Forma, jangan karang baru",
+    "1 ACC = 1 Aksi. Diam bukan ACC. Auto HARAM tanpa ACC",
+    "1 Skill = 1 File. Jangan campur skill lain di file ini"
+  ],
+  "input": "Video Forma + transkrip + naskah per segmen + sampul + judul",
+  "output": [
+    "Output 1: Blog panjang dari naskah video",
+    "Output 2: Post pendek untuk sosmed, 1 segmen = 1 post",
+    "Output 3: Email ringkasan video",
+    "Output 4: Naskah multi bahasa dari naskah induk"
+  ],
+  "workflow": [
+    "Langkah 1: Ambil video Forma yang sudah ACC Bos",
+    "Langkah 2: Ambil transkrip dan naskah per segmen dari Wadah",
+    "Langkah 3: Pilih 1 format output dulu. Blog dulu, baru post, baru email. Jangan semua sekaligus tanpa ACC",
+    "Langkah 4: Tulis output dari transkrip plek. Jangan tambah fakta baru yang tidak ada di video",
+    "Langkah 5: Cek selaras dengan judul dan sampul video",
+    "Langkah 6: Tampung di Wadah. Tunggu ACC Bos",
+    "Langkah 7: Setelah ACC, publish per output. 1 ACC = 1 publish",
+    "Langkah 8: Clone bahasa kalau ACC. 1 naskah induk jadi bahasa lain"
+  ],
+  "keterhubungan": {
+    "wadah": "Wadah tampung transkrip, naskah, dan output. Skill ini ambil dari Wadah.",
+    "forma": "Forma adalah sumber video. Skill ini tidak buat video, hanya ubah video jadi konten lain.",
+    "bank_karakter": "Avatar dan suara tetap dari Bank Karakter. Jangan ganti host.",
+    "obsidian": "Obsidian adalah Truth. File GH sama isi dengan file Obsidian."
+  },
+  "aturan_acc": "1 ACC = 1 Aksi. Tanpa ACC, DILARANG publish.",
+  "batas_haram": [
+    "DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+    "DILARANG karang fakta baru yang tidak ada di video.",
+    "DILARANG publish tanpa ACC Bos.",
+    "DILARANG login, password, token di file."
+  ],
+  "sumber_adopsi": "Julian Goldie SEO - Video to Content. Ambil fungsi 1 video jadi banyak konten. Bukan copy mentah."
+}
