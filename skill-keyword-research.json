@@ -1,0 +1,44 @@
+{
+  "nama": "KEYWORD-RESEARCH",
+  "versi": "v1.0",
+  "status": "BERSIH STANDBY AKTIF LOCK FINAL",
+  "posisi": "SKILL SEO - DIBAWAH WADAH - TERHUBUNG BOSSYAFRILSEO",
+  "definisi": "SKILL cari keyword baru dan cek halaman lama. Buat video dan blog Bos ketemu orang yang cari.",
+  "tujuan": "Bos tahu keyword apa yang dicari orang, video apa yang perlu dibuat, halaman lama apa yang perlu diperbaiki.",
+  "prinsip": [
+    "1 keyword = 1 video atau 1 blog. Jangan campur",
+    "Cek halaman lama dulu sebelum buat baru",
+    "1 ACC = 1 Aksi. Diam bukan ACC. Auto HARAM tanpa ACC",
+    "1 Skill = 1 File"
+  ],
+  "input": "Niche Bos + channel Bos + halaman lama Bos",
+  "output": "List keyword baru + cek halaman lama + saran 1 keyword untuk 1 video Forma.",
+  "workflow": [
+    "Langkah 1: Bridge cari keyword baru di niche Bos. Cari yang dicari orang, bukan tebakan",
+    "Langkah 2: Cek halaman lama Bos. Mana yang sudah ranking, mana yang turun, mana yang belum ada",
+    "Langkah 3: Pilih keyword yang selaras dengan Forma dan Wadah. Buang yang tidak selaras",
+    "Langkah 4: Buat 1 saran per keyword. 1 keyword = 1 judul video + 1 outline segmen",
+    "Langkah 5: Tampung di Wadah. Tunggu ACC Bos",
+    "Langkah 6: Setelah ACC, keyword masuk ke Forma jadi video. 1 ACC = 1 video",
+    "Langkah 7: Setelah video publish, cek lagi. Keyword yang sudah dipakai, tandai sudah dipakai"
+  ],
+  "cek_wajib": [
+    "Cek keyword benar dicari orang, bukan karangan",
+    "Cek halaman lama Bos sebelum buat baru",
+    "Cek keyword selaras dengan niche Bos"
+  ],
+  "keterhubungan": {
+    "wadah": "Wadah tampung list keyword.",
+    "forma": "Keyword yang ACC jadi video Forma.",
+    "video_to_content": "Keyword yang sama dipakai untuk blog dan post dari video.",
+    "obsidian": "Obsidian adalah Truth. File GH sama isi dengan file Obsidian."
+  },
+  "aturan_acc": "1 ACC = 1 Aksi. Tanpa ACC, DILARANG buat video dari keyword.",
+  "batas_haram": [
+    "DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+    "DILARANG buat keyword karangan tanpa bukti dicari orang.",
+    "DILARANG buat video tanpa ACC Bos.",
+    "DILARANG login, password, token di file."
+  ],
+  "sumber_adopsi": "Julian Goldie SEO - Keyword Research. Ambil fungsi cari keyword. Sesuaikan ke niche Bos."
+}
