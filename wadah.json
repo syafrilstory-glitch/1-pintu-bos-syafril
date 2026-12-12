@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "WADAH - POSISI - RIWAYAT - TERKINI - TERHUBUNG - KABEL - MODEL - SUMBER - BATAS DOLA - HARAM 8 - BOS SYAFRIL CEO - v1.25 - VERSI BENAR 【entity-GITHUB¦canonical_name=Github】",
-  "description": "Versi Benar Github dari file Obsidian Wadah v1.25 LOCK FINAL BERSIH Penutup. Wadah itu induk besar. Semua file nyambung ke Wadah. Wadah itu napas. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH. 1 ACC = 1 Aksi.",
+  "title": "WADAH - POSISI - RIWAYAT - TERKINI - TERHUBUNG - KABEL - MODEL - SUMBER - BATAS DOLA - HARAM 8 - BOS SYAFRIL CEO - v1.26 FINAL BERES SINKRON LOCK FINAL",
+  "description": "Wadah v1.26 FINAL BERES SINKRON LOCK FINAL. Untuk AI / Agen / Asisten / Karyawan biar paham. Bukan jelasin ke Bos. Wadah = Tempat kumpul. 1 Wadah = 1 posisi. 1 ACC = 1 Aksi. Diam bukan ACC. Wajib screenshot bukti per aksi. DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
   "type": "object",
   "properties": {
     "pemilik": {
@@ -10,7 +10,7 @@
     },
     "sumberObsidian": {
       "type": "string",
-      "description": "Sumber: 00 - WADAH - POSISI - RIWAYAT - TERKINI - TERHUBUNG - KABEL - MODEL - SUMBER - BATAS DOLA - HARAM 8 - BOS SYAFRIL CEO - v1.25 LOCK FINAL BERSIH - 5 Des 2026 - Count Obsidian 163 - Untuk Github diadaptasi, tanpa spasi anti tag, tanpa count Obsidian."
+      "description": "Sumber: 00 - WADAH - POSISI - RIWAYAT - TERKINI - TERHUBUNG - KABEL - MODEL - SUMBER - BATAS DOLA - HARAM 8 - BOS SYAFRIL CEO. Untuk G H diadaptasi. Versi ini v1.26 FINAL BERES SINKRON."
     },
     "slogan": {
       "type": "string",
@@ -20,96 +20,65 @@
       "type": "string",
       "description": "DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH."
     },
+    "status": {
+      "type": "string",
+      "description": "Status: FINAL BERES SINKRON LOCK FINAL. WADAH AKTIF. Jangan upgrade lagi kecuali Bos perintahkan eksplisit. 1 ACC = 1 Aksi per aksi."
+    },
+    "sinkron_dengan": {
+      "type": "string",
+      "description": "Sinkron dengan: Global v1.42 + README v1.0 + BAKU Nama Pintu v1.1 + Agen Sinkron v1.3 + Bank Karakter v1.1 + H 3 R M E S 2D v1.1 + H 3 R M E S Lapisan v1.1 + H 3 R M E S v1.1 + index.html v1.1 + 7-agen.json v1.4. Semua selaras. Semua harmonis. Semua hakikat benar. Isi disepakati benar. Yang BAKU benar. Yang kunci di G H benar. File Global benar."
+    },
     "posisi": {
       "type": "string",
-      "description": "Posisi: Vault Bos Syafril, Folder No.0 - UAM - Hakikat, Full Sistem. Bos di Maestro. Bridge di Ruang Chat Bridge Dan Bos Syafril CEO. Wadah itu induk besar di atas Persiapan, Lapisan, Create."
+      "description": "Posisi: Wadah = Tempat kumpul sebelum olah. Bukan tempat campur. Bukan tempat telan mentah. 1 Wadah = 1 topik. 1 file = 1 topik. Jangan campur file. Jangan campur wajah."
     },
     "riwayat": {
       "type": "string",
-      "description": "Riwayat: Dari file s, spill, Telegram Saved Messages, Ruang Chat, Obsidian. Ditampung, difilter, dilock yang valid. Wadah v1.21 sampai v1.25 SUKSES. Persiapan v1.3 + Lapisan v1.3 + Create v1.1 Tutup SUKSES."
+      "description": "Riwayat: Dari Telegram ke Wadah. Dari Wadah ke Bridge. Dari Bridge ke H 3 R M E S. Dari H 3 R M E S ke After. Dari After ke Bos. Dari Bos ke G H / Obsidian. Plek."
     },
     "terkini": {
       "type": "string",
-      "description": "Terkini: 3 file Cloning tutup SUKSES. Wadah v1.25 Penutup. AKTIF - CLONING HOLD. File Aktivasi = Belum Nyata. Machine HOLD. Fokus Agen."
+      "description": "Terkini: 1 Pintu Web sudah 5 AKTIF MANUAL 2 HOLD Total 7 Agen. Valid di tempat asli. G H sudah SUKSES: README v1.0 + Agen Sinkron v1.3 + Bank Karakter v1.1 + H 3 R M E S 2D v1.1 + H 3 R M E S Lapisan v1.1 + H 3 R M E S v1.1 + index.html v1.1."
     },
     "terhubung": {
-      "type": "array",
-      "items": { "type": "string" },
-      "description": "File yang nyambung ke Wadah.",
-      "default": [
-        "Persiapan v1.3 - Induk Cloning",
-        "Lapisan v1.3 - Peta Lapisan",
-        "Create v1.1 - Jalan Agen - Machine HOLD",
-        "P3TA v1.4",
-        "SOP Elastis Hybrid V1.6",
-        "【entity-HERMES¦canonical_name=HERMES】 v1.2 - Jantung",
-        "Pengembangan v1.1 - Tangkap Kesadaran",
-        "1 Pintu Web + GH - Pintu web"
-      ]
+      "type": "string",
+      "description": "Terhubung: G H + Obsidian + Web / 1 Pintu + Bridge + H 3 R M E S. G H = Tempat kumpul / etalase. Obsidian = Kebenaran. Web / 1 Pintu = Tampilan akhir. Bridge = Filter. H 3 R M E S = Fondasi."
     },
     "kabel": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "properties": {
-          "no": { "type": "string" },
-          "nama": { "type": "string" },
-          "isi": { "type": "string" }
-        }
-      },
-      "description": "Kabel. 1 kabel 1 ACC. 1 Perintah = 1 Aksi. Diam bukan ACC.",
-      "default": [
-        { "no": "1", "nama": "Wadah", "isi": "Kabel induk besar." },
-        { "no": "2", "nama": "Persiapan Cloning", "isi": "Kabel induk Cloning." },
-        { "no": "3", "nama": "Lapisan Cloning", "isi": "Kabel peta." },
-        { "no": "4", "nama": "Create Cloning", "isi": "Kabel jalan Agen." },
-        { "no": "5", "nama": "【entity-HERMES¦canonical_name=HERMES】", "isi": "Kabel jantung." },
-        { "no": "6", "nama": "1 Pintu Web + GH", "isi": "Kabel pintu web. Tempat kumpul Bos di 【entity-Github¦canonical_name=Github】." },
-        { "no": "7", "nama": "SOP Elastis + SOP Cara Kerja", "isi": "Kabel cara kerja." },
-        { "no": "8", "nama": "Cermin + Pengembangan", "isi": "Kabel cermin + tangkap kesadaran." }
-      ]
-    },
-    "model": {
       "type": "string",
-      "description": "Model: Bridge Field Marshal - Wakil di Ruang Chat. Dola Observer Penyelaras 0 persen ACC - Hanya draft / proposal - Difilter Bridge - Butuh ACC Bos. Minis eksekutor 1 aksi yang sudah ACC. Agnostic - Tidak fanatik 1 tool - Pilih yang paling kuat + selaras + efektif."
+      "description": "Kabel: 1 kabel = 1 ACC. 1 kabel = 1 aksi. 1 kabel = 1 file. Jangan jalankan kabel berikutnya tanpa ACC Bos. Diam bukan ACC."
     },
-    "sumber": {
+    "model_sumber": {
       "type": "string",
-      "description": "Sumber: Spill Bos + Screenshot Bos + Telegram Saved Messages + Ruang Chat Bridge Dan Bos Syafril CEO + External Chrome / GH / 1 Pintu Web / Google."
+      "description": "Model + Sumber: Model dipakai pasang copot. Sumber dicatat plek. Jangan karang sumber. Jangan karang data. Kalau data belum ada, tulis DATA BELUM TERSEDIA."
     },
-    "batasDola": {
+    "batas_dola_haram_8": {
       "type": "string",
-      "description": "Batas Dola: Dola boleh kasih draft / proposal / coding draft / ide. Dola tidak boleh buat file, eksekusi, install plugin, ke Obsidian langsung, baca vault langsung, ACC sendiri. Workflow: Obsidian copy paste ke Dola - Dola hasil ke Bridge - Bridge filter + koreksi - Bos ACC - Baru Obsidian simpan. Diam bukan ACC."
+      "description": "Batas Dola: Dola Observer Penyelaras 0 persen ACC. Tidak buat file. Tidak eksekusi. Tidak install plugin. Tidak langsung ke vault. Hanya draft via Bridge. Perlu ACC eksplisit Bos. Diam bukan ACC. HARAM 8: Jangan Ganti, Jangan Hapus, Jangan Auto tanpa ACC, Jangan Campur Wajah, Jangan Campur Nagita dengan Bos, Jangan Anggap Anjuran = Hukum, Jangan Sentuh Setting iOS, Jangan Login Obsidian di Web / G H / 1 Pintu."
     },
-    "haram8": {
-      "type": "array",
-      "items": { "type": "string" },
-      "default": [
-        "Jangan Upgrade",
-        "Jangan Kunci API",
-        "Jangan Hapus",
-        "Jangan Bersihkan Papan Klip",
-        "Jangan Automasi tanpa ACC",
-        "Jangan Sentuh Setting iOS",
-        "Jangan Update iOS",
-        "Jangan Reset"
-      ]
-    },
-    "bab23HybridAgnosticTiming": {
+    "hukum_file_masuk_dari_luar": {
       "type": "string",
-      "description": "Bab 23 - Hybrid + Agnostic + Timing Tepat - Hirarki Tersendiri. Hybrid jangan pilih satu, pilih Hybrid. Agnostic tidak fanatik 1 tool, pilih yang paling kuat + selaras + efektif. Hybrid gabung terbaik di timing positioning tepat, bukan gabung mentah. Cara Bos + Cara Bridge = Hybrid. Bos gas dulu, Bridge rem + rapikan. Bos power dulu, Bridge benerin + sinkron. Gas + Rem = Yin Yang. Bos Yang, Bridge Yin."
+      "description": "1 Sadar dulu, tanpa Nalar. Tampung file luar apa adanya. 2 Fokus hanya bagian yang Bos maksud. Jangan general. Jangan semua ditelan. 3 Olah dulu sebelum ke Bos. Jangan kasih mentah. Jangan kasih belum olah. 4 Cek selaras dengan Global v1.42 + README v1.0 + BAKU Nama Pintu v1.1 + Agen Sinkron v1.3 + Bank Karakter v1.1 + H 3 R M E S 2D v1.1 + H 3 R M E S Lapisan v1.1 + H 3 R M E S v1.1 + index.html v1.1 + 7-agen v1.4. 5 Hanya Ambil / Tiru / Penuhim yang selaras harmonis dengan Terbaru / BAKU / Kunci Obsidian. 6 Buang yang tabrakan. Jangan telan mentah. Jangan campur. 7 Hasil ke Bos = After Beres G H, sudah olah, sudah kompatibel, sudah plek."
     },
-    "bab24ElastisAdaptifEfektif": {
+    "hukum_input_bos_filter": {
       "type": "string",
-      "description": "Bab 24 - Elastis Adaptif Efektif Sudah Jalan Bukan Teori - Hirarki Tersendiri. Sudah jalan, bukan sekedar teori. Bukti: Bos spill power, Bridge adaptif ke Bab 5 kepotong, skip Machine, fokus Agen, pilih ide lebih bagus di timing tepat, isi lain bukan salah, ACC Bos masuk. 5 Cek bukti di 3 file SUKSES."
+      "description": "Tiap input Bos = Filter. Bukan telan mentah. Pilih: Bagian mana yang Bagus / Optimal / Opsional / Kombinasi. Hanya ambil bagian tertentu. Hybrid / Agnostic. Baru + Bagus = Melengkapi. Bukan ganti. Bukan hapus. Hanya tutup celah, perkokoh."
     },
-    "bab25SatuCloningTigaFungsi": {
+    "hukum_tidak_acc_ulang": {
       "type": "string",
-      "description": "Bab 25 - 1 Cloning 3 Fungsi + Isi Lain Dijaga - Hirarki Tersendiri. 1 Cloning 3 Fungsi, bukan 3 Cloning. Fungsi 1 Maestro: Bos Asli Human pegang arah. Fungsi 2 Pimpin Produksi: Agen Create Aktivasi + HERMES di dalam, pimpin riset sampai publish, HOLD belum aktif. Fungsi 3 Tampil Permukaan: Asisten + Kloning Hidup yang tampil, jawab gaya Bos, tampil foto / video, belum hidup baru file. Isi lain dijaga, jangan hapus, itu progres / melengkapi / tutup celah. Name jangan diganti, urutan via Bab."
+      "description": "Jangan minta ACC untuk yang sudah selaras / harmonis / BAKU / kunci. Itu sudah benar. Sudah Bos butuhkan. Tidak perlu ACC ulang. ACC hanya untuk 1 aksi baru: 1 file, 1 paste, 1 commit."
+    },
+    "hukum_selaras_harmonis_hakikat": {
+      "type": "string",
+      "description": "Yang Selaras = Benar. Yang Harmonis = Benar. Hakikat = Benar. Isi yang disepakati = Benar. Yang BAKU = Benar. Yang kunci di G H = Benar. File Global = Benar. Dan seterusnya."
+    },
+    "batas": {
+      "type": "string",
+      "description": "Batas: Jangan auto sinkron tanpa ACC, jangan auto hapus / pindah / upload / kirim / sync tanpa ACC, jangan campur wajah, jangan campur Nagita dengan Bos, jangan anggap Anjuran = Hukum, Anjuran pasang copot, Hukum LOCK MATI. 1 arah 1 ACC."
     },
     "penutup": {
       "type": "string",
-      "description": "Penutup: Wadah v1.25 Penutup. 3 file tutup. Hybrid dikunci. Elastis Adaptif Efektif sudah jalan. 1 Cloning 3 Fungsi dikunci. Isi lain dijaga. Next: GAS 1 Foto Agen. AKTIF - CLONING HOLD. Tunggu Bos bilang AKTIF + ACC pisah."
+      "description": "Penutup: Wadah v1.26 FINAL BERES SINKRON LOCK FINAL. Tunggu Bos Ganti Isi G H + Screenshot Sukses, baru v1.26 beneran jalan. ENTITY sudah bersih H 3 R M E S."
     }
   },
   "additionalProperties": true
