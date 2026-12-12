@@ -1,0 +1,43 @@
+{
+  "nama": "DAILY-BRIEF",
+  "versi": "v1.0",
+  "status": "BERSIH STANDBY AKTIF LOCK FINAL",
+  "posisi": "SKILL RISET HARIAN - DIBAWAH WADAH - DIBAWAH BRIDGE",
+  "definisi": "SKILL riset berita di niche Bos, tampung jadi ringkasan harian. Bridge riset, Bos ACC, baru kirim. Bukan auto kirim.",
+  "tujuan": "Bos tahu berita penting tanpa scroll seharian. Ringkas, ada link, ada saran video.",
+  "prinsip": [
+    "Bridge riset, Wadah tampung, Bos ACC, baru kirim",
+    "Auto HARAM tanpa ACC. Beda dengan versi Julian yang auto jam 6 pagi",
+    "1 hari = 1 brief. Jangan tumpuk",
+    "1 Skill = 1 File"
+  ],
+  "input": "Daftar niche Bos + sumber terpercaya + 24 jam terakhir",
+  "output": "1 pesan ringkasan di bawah 300 kata. 5 berita penting. Tiap berita 2 kalimat + link. Plus 1 saran video kalau ada.",
+  "workflow": [
+    "Langkah 1: Bridge cari berita 24 jam terakhir dari sumber terpercaya",
+    "Langkah 2: Pilih 5 berita yang penting buat niche Bos. Buang yang tidak selaras",
+    "Langkah 3: Tulis ringkasan 2 kalimat per berita + link sumber",
+    "Langkah 4: Tambah 1 saran video kalau berita bisa jadi video Forma",
+    "Langkah 5: Tampung di Wadah. Jangan langsung kirim",
+    "Langkah 6: Tunggu ACC Bos. 1 ACC = 1 kirim",
+    "Langkah 7: Setelah ACC, kirim ke tempat yang Bos ACC. Telegram atau chat"
+  ],
+  "cek_wajib": [
+    "Cek berita tidak lebih tua dari 24 jam",
+    "Cek tiap klaim ada link",
+    "Cek tidak ada berita hoax atau tebakan"
+  ],
+  "keterhubungan": {
+    "wadah": "Wadah tampung brief sebelum ACC.",
+    "forma": "Berita yang bagus bisa jadi ide mentah Forma.",
+    "obsidian": "Obsidian adalah Truth. File GH sama isi dengan file Obsidian."
+  },
+  "aturan_acc": "1 ACC = 1 Aksi. Tanpa ACC, DILARANG kirim. Auto HARAM tanpa ACC.",
+  "batas_haram": [
+    "DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.",
+    "DILARANG auto kirim tanpa ACC Bos.",
+    "DILARANG berita tanpa link sumber.",
+    "DILARANG login, password, token di file."
+  ],
+  "sumber_adopsi": "Julian Goldie SEO - Daily Brief. Ambil fungsi riset harian. Buang cara auto. Ganti dengan ACC Bos."
+}
