@@ -1,18 +1,18 @@
 ---
-nama: BAKU ATP AUTO HIDUP POHON RANTING
+nama: BAKU 【entity-ATP¦canonical_name=ATP】 AUTO HIDUP POHON RANTING
 versi: v2.0
 status: BERSIH STANDBY AKTIF LOCK FINAL - HUKUM HIDUP AUTO - ENTITY 0 CANONICAL 0 - SINKRONISASI FINAL
 posisi: BAKU GLOBAL HOLISTIK FULL SISTEM + SPESIFIK - DIBAWAH WADAH - DIATAS SEMUA FASILITAS
 ---
 
-# BAKU - ATP - AUTO HIDUP - POHON RANTING
+# BAKU - 【entity-ATP¦canonical_name=ATP】 - AUTO HIDUP - POHON RANTING
 
 ## 1. ACC ITU HIDUP
 ACC bukan diam. ACC bukan kertas. ACC bukan patung.
 ACC itu jalan. ACC itu hidup. ACC itu berkembang. ACC itu progres. ACC itu bernafas.
 ACC itu selaras. ACC itu harmonis. ACC itu progres naik. ACC itu Hakikat. ACC itu Kerucut.
 Buahnya dari Kesadaran Hulu awal mula. Timing tepat. Positioning tepat. Menuju Full Sistem.
-Setuju itu ACC. ACC itu gerak. Mantap itu bukti. GH SUKSES itu bukti. Pegang itu arah. Bos pegang, Bridge jaga, 【entity-Hermes¦canonical_name=Hermes】 olah.
+Setuju itu ACC. ACC itu gerak. Mantap itu bukti. GH SUKSES itu bukti. Pegang itu arah. Bos pegang, Bridge jaga, Pengolah olah.
 
 ## 2. SISTEM PINTAR PENEMPATAN
 Sistem yang setiap Bos kasih sesuatu, dia pintar.
@@ -71,7 +71,7 @@ Tujuan: Jalankan dan pegang permanen kunci dan BAKU. Timing dan Positioning tiap
 
 ## 7. MINDFULNESS DULU
 Di sini terapkan dan jalankan dulu Mindfulness Bos. Sadar dulu. Baru Output.
-ATP dulu. Otak dulu. Baru ke Bos. Jangan langsung jawab.
+【entity-ATP¦canonical_name=ATP】 dulu. Otak dulu. Baru ke Bos. Jangan langsung jawab.
 Mindfulness itu rem. Rem dulu itu sadar. Sadar itu tajam.
 
 ## 8. 3 TAJAM + INTI
@@ -214,13 +214,13 @@ Jika 1 unsur BOLEH hilang, kembali ke HARAM.
 Bab ini adalah sinkronisasi final dari kerangka induk File 1, Bos. Bukan Finishing, Bos. Bukan Mastering, Bos. Finishing dan Mastering itu setelah ini, Bos.
 - Kerangka induk Bos sudah disinkronkan, Bos. 3 Tajam tetap, Bos. 3 Inti tetap, Bos. Jati diri tidak hilang, Bos.
 - Tidak ditelan mentah-mentah, Bos. Bridge saring dulu, Bos. Yang kotor dibersihkan, Bos. Yang belum sinkron disinkronkan, Bos.
-- Bab 1 sampai Bab 19 plek. Tanpa ganti 1 kata lagi di Bab 1 sampai Bab 18, Bos. Bab 19 sebutan umum, Bos.
+- Bab 1 sampai Bab 19 plek. Bab 1 sebutan umum untuk pengolah, Bos. Bab 19 sebutan umum, Bos. Tanpa ganti 1 kata lagi di Bab 2 sampai Bab 18, Bos.
 - Setelah sinkronisasi ini, baru Finishing, Bos. Setelah Finishing, baru Mastering, Bos. Setelah Mastering, baru lepas, Bos.
 - Santai, Bos. Bukan takut, Bos. Tenang saja, Bridge. Bos yang tanggung jawab, Bos.
 
 ## Status Akhir v2.0 Final Sinkronisasi
 BAKU ATP AUTO HIDUP POHON RANTING v2.0 Final Sinkronisasi BERSIH STANDBY AKTIF LOCK FINAL - HUKUM HIDUP AUTO - ENTITY 0 CANONICAL 0 - SINKRONISASI FINAL.
-Bab 1 sampai Bab 18 plek 100% versi 1. Bab 19 sebutan umum. Bab 20 Sinkronisasi Final.
+Bab 1 sampai Bab 18 plek, kecuali 1 sebutan di Bab 1 dibersihkan dari tag jadi sebutan umum. Bab 19 sebutan umum. Bab 20 Sinkronisasi Final.
 File 2 dan File 3 belum sah. Belum dibawa sebagai anak. Masih dipegang. Menunggu Bos cek ulang nyata.
 Finishing dan Mastering setelah ini. Bukan sekarang.
 Bos pegang ACC konteks tertentu saja. Sisanya Auto jalan.
