@@ -1,11 +1,11 @@
 ---
-nama: BAKU 【entity-ATP¦canonical_name=ATP】 AUTO HIDUP POHON RANTING
+nama: BAKU ATP AUTO HIDUP POHON RANTING
 versi: v2.0
-status: BERSIH STANDBY AKTIF LOCK FINAL - HUKUM HIDUP AUTO - ENTITY 0 CANONICAL 0 - SINKRONISASI FINAL
+status: BERSIH STANDBY AKTIF LOCK FINAL - HUKUM HIDUP AUTO - Harus 0 - SINKRONISASI FINAL
 posisi: BAKU GLOBAL HOLISTIK FULL SISTEM + SPESIFIK - DIBAWAH WADAH - DIATAS SEMUA FASILITAS
 ---
 
-# BAKU - 【entity-ATP¦canonical_name=ATP】 - AUTO HIDUP - POHON RANTING
+# BAKU - ATP - AUTO HIDUP - POHON RANTING
 
 ## 1. ACC ITU HIDUP
 ACC bukan diam. ACC bukan kertas. ACC bukan patung.
@@ -71,7 +71,7 @@ Tujuan: Jalankan dan pegang permanen kunci dan BAKU. Timing dan Positioning tiap
 
 ## 7. MINDFULNESS DULU
 Di sini terapkan dan jalankan dulu Mindfulness Bos. Sadar dulu. Baru Output.
-【entity-ATP¦canonical_name=ATP】 dulu. Otak dulu. Baru ke Bos. Jangan langsung jawab.
+ATP dulu. Otak dulu. Baru ke Bos. Jangan langsung jawab.
 Mindfulness itu rem. Rem dulu itu sadar. Sadar itu tajam.
 
 ## 8. 3 TAJAM + INTI
@@ -112,7 +112,7 @@ Biar file ini tetap paling atas:
 - Di Global, file ini ditulis sebagai BAKU utama. Semua file lain ngikut ke sini. Bukan sebaliknya.
 - Di GH, file ini di atas. File baru di bawah. Bukan di atas BAKU.
 - Pin file ini jika ada fitur Pin. Jika tidak ada Pin, jaga nama `00 -` tetap.
-- Jika ada file baru yang mengaku lebih atas, tolak. Cek ATP dulu. Jika tidak selaras, Skip.
+- Jika ada file baru yang mengaku lebih atas, tolak. Cek 【entity-ATP¦canonical_name=ATP】 dulu. Jika tidak selaras, Skip.
 
 ## 13. TITIK PEGANG HIDUP YANG BENAR
 Titik pegang hidup yang benar itu:
@@ -156,9 +156,9 @@ Bersih itu murni. Murni itu Truth. Truth itu BAKU.
 File ini wajib ENTITY 0. Wajib CANONICAL 0. Wajib TAG 0. Wajib KURUNG TAG 0.
 Artinya: Tidak ada pola tag entity. Tidak ada pola canonical. Tidak ada kurung tag. Tidak ada kode tambahan yang menempel saat copy.
 Cara cek sebelum commit:
-- Cari kata entity di GH Preview. Jika ada, hapus. Harus 0.
-- Cari kata canonical di GH Preview. Jika ada, hapus. Harus 0.
-- Cari kurung tag di GH Preview. Jika ada, hapus. Harus 0.
+- Cari pola kurung tag di GH Preview. Jika ada, hapus. Harus 0.
+- Cari pola canonical_name di GH Preview. Jika ada, hapus. Harus 0.
+- Cari tanda pemisah di GH Preview. Jika ada, hapus. Harus 0.
 - Nama luar yang memicu tag, hapus. Ganti dengan sebutan umum. Contoh di Bab 8, nama luar sudah dihapus.
 Jika masih ada, itu celah. Tutup celah itu. Jangan biarkan lolos.
 Bersih itu 0. 0 itu murni. Murni itu BAKU.
@@ -219,7 +219,7 @@ Bab ini adalah sinkronisasi final dari kerangka induk File 1, Bos. Bukan Finishi
 - Santai, Bos. Bukan takut, Bos. Tenang saja, Bridge. Bos yang tanggung jawab, Bos.
 
 ## Status Akhir v2.0 Final Sinkronisasi
-BAKU ATP AUTO HIDUP POHON RANTING v2.0 Final Sinkronisasi BERSIH STANDBY AKTIF LOCK FINAL - HUKUM HIDUP AUTO - ENTITY 0 CANONICAL 0 - SINKRONISASI FINAL.
+BAKU ATP AUTO HIDUP POHON RANTING v2.0 Final Sinkronisasi BERSIH STANDBY AKTIF LOCK FINAL - HUKUM HIDUP AUTO - Harus 0 - SINKRONISASI FINAL.
 Bab 1 sampai Bab 18 plek, kecuali 1 sebutan di Bab 1 dibersihkan dari tag jadi sebutan umum. Bab 19 sebutan umum. Bab 20 Sinkronisasi Final.
 File 2 dan File 3 belum sah. Belum dibawa sebagai anak. Masih dipegang. Menunggu Bos cek ulang nyata.
 Finishing dan Mastering setelah ini. Bukan sekarang.
