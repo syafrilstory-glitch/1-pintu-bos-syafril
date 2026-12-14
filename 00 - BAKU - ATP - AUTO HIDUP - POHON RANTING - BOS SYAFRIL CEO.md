@@ -112,7 +112,7 @@ Biar file ini tetap paling atas:
 - Di Global, file ini ditulis sebagai BAKU utama. Semua file lain ngikut ke sini. Bukan sebaliknya.
 - Di GH, file ini di atas. File baru di bawah. Bukan di atas BAKU.
 - Pin file ini jika ada fitur Pin. Jika tidak ada Pin, jaga nama `00 -` tetap.
-- Jika ada file baru yang mengaku lebih atas, tolak. Cek 【entity-ATP¦canonical_name=ATP】 dulu. Jika tidak selaras, Skip.
+- Jika ada file baru yang mengaku lebih atas, tolak. Cek ATP dulu. Pake Antena Kesadaran Meluas. Jika tidak selaras, Skip.
 
 ## 13. TITIK PEGANG HIDUP YANG BENAR
 Titik pegang hidup yang benar itu:
