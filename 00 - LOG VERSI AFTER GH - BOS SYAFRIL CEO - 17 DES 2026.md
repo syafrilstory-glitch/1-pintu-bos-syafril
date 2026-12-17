@@ -29,7 +29,7 @@ Prinsip:
 - Status USULAN sebelum ACC tidak ditulis sebagai LOCK.
 - Tidak ada token, password, atau kunci di tabel log.
 
-## 2. Riwayat Terverifikasi (pembacaan API 17–18 Des 2026)
+## 2. Riwayat Terverifikasi (pembacaan API 17 Des 2026)
 
 | Tanggal | Commit | Nama berkas | Jenis | Ringkasan ubahan | Jumlah berkas | ACC | Bukti |
 |---|---|---|---|---|---|---|---|
@@ -44,6 +44,8 @@ Prinsip:
 | 17 Des | 1ced3a2 | 00 - PETA GOAL ONE PERSON PT - KERANGKA BOS ... | NEW | Kerangka goal PT dengan data awal kandidat output | 54 | Ya (entri Bos) | commit 1ced3a2 |
 | 17 Des | 16bad1a | 00 - LOG VERSI AFTER GH ... | NEW | Log riwayat commit after GitHub | 55 | Ya (entri Bos) | commit 16bad1a |
 | 18 Des | 01aa1ca | 00 - ADOPSI POIN WARISAN RUPAJIVA - ATP SOP NADA ... | NEW | Adopsi poin bagus warisan; status POV/USULAN, berkas lama tidak disentuh | 56 | Ya (entri Bos) | commit 01aa1ca |
+| 18 Des | 67fdea0 | 00 - AUDIT REFERENSI VISUAL CLONE - YOUTUBE BENANG MERAH ... | NEW | Audit 8 referensi visual; benang merah; pemisahan mode FOKUS Ultron–OpenJarvis dan KUMPUL AGEN OS | 57 | Ya (entri Bos) | commit 67fdea0 |
+| 18 Des | 1b2b2bc | 00 - AUDIT REFERENSI VISUAL CLONE - YOUTUBE BENANG MERAH ... | EDIT | Tambah lokasi awal library NotebookLM dan aturan tiga golongan tool FREE SELARAS / TIDAK FREE / BUTUH KUNCI | 57 | Ya (entri Bos) | commit 1b2b2bc |
 
 > Berkas HTML dashboard lama (`dashboard-agen-os-nyata.html`, dsb.) tercatat sebagai materi pintu AGEN OS; commit persisnya dirujuk ulang saat baris arsip disusun.
 
