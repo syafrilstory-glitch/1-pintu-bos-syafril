@@ -29,7 +29,7 @@ Prinsip:
 - Status USULAN sebelum ACC tidak ditulis sebagai LOCK.
 - Tidak ada token, password, atau kunci di tabel log.
 
-## 2. Riwayat Terverifikasi (pembacaan API 17 Des 2026)
+## 2. Riwayat Terverifikasi (pembacaan API 17–18 Des 2026)
 
 | Tanggal | Commit | Nama berkas | Jenis | Ringkasan ubahan | Jumlah berkas | ACC | Bukti |
 |---|---|---|---|---|---|---|---|
@@ -42,7 +42,8 @@ Prinsip:
 | 17 Des | af37a62 | 00 - AUDIT SKILL - HERMES DAN REA ... | NEW | Tabel audit skill sebelum dipakai | 52 | Ya (entri Bos) | commit af37a62 |
 | 17 Des | 0853bfd | 00 - PETA ANTREAN HIDUP ... | NEW | Peta antrean hidup pengganti hold mati | 53 | Ya (entri Bos) | commit 0853bfd |
 | 17 Des | 1ced3a2 | 00 - PETA GOAL ONE PERSON PT - KERANGKA BOS ... | NEW | Kerangka goal PT dengan data awal kandidat output | 54 | Ya (entri Bos) | commit 1ced3a2 |
-| 17 Des | (menunggu) | 00 - LOG VERSI AFTER GH ... | NEW | Log riwayat commit after GitHub | ±55 (cek setelah commit) | menunggu | berkas ini |
+| 17 Des | 16bad1a | 00 - LOG VERSI AFTER GH ... | NEW | Log riwayat commit after GitHub | 55 | Ya (entri Bos) | commit 16bad1a |
+| 18 Des | 01aa1ca | 00 - ADOPSI POIN WARISAN RUPAJIVA - ATP SOP NADA ... | NEW | Adopsi poin bagus warisan; status POV/USULAN, berkas lama tidak disentuh | 56 | Ya (entri Bos) | commit 01aa1ca |
 
 > Berkas HTML dashboard lama (`dashboard-agen-os-nyata.html`, dsb.) tercatat sebagai materi pintu AGEN OS; commit persisnya dirujuk ulang saat baris arsip disusun.
 
