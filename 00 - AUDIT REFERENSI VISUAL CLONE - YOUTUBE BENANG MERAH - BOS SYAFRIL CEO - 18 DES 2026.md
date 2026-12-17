@@ -108,7 +108,7 @@ Benang merah ini cocok dengan arah Bos (AGEN OS sebagai pusat kendali, output ny
 - **Yang dibangun duluan: Ultron–Jarvis (OpenJarvis) full screen** — HUD layar penuh di atas otak OpenJarvis.
 - **AGEN OS belum masuk tahap ini.** AGEN OS tetap target wadah/tampilan tahap lanjutan, bukan bahan yang dibangun sekarang.
 - Bos menyediakan **Folder Sistem library** sebagai pustaka bahan (software, skill, fasilitas) yang dibaca agen sebelum alat apa pun dipakai.
-- **Status bukti folder:** per 18 Des 2026 API GitHub (56 entri) belum menampilkan folder baru dan belum mencatat direktori baru; lokasi folder menunggu arahan Bos — apakah di GitHub sebagai folder, atau di vault Obsidian. Nama persis folder dan isi tidak Dola karang; ditandai menunggu rujukan Bos.
+- **Lokasi awal library: NotebookLM (Google NotebookLM)** sebagai ruang baca sementara; bahan dibaca sebagai referensi, sumber tetap GitHub dan Obsidian; tidak menaruh akun, kunci, atau API di sana.
 - Urutan kerja tahap ini:
   1. Baca isi Folder Sistem Library.
   2. Cocokkan ke tabel audit File 2 (selaras, valid, relevan).
@@ -139,5 +139,26 @@ Benang merah ini cocok dengan arah Bos (AGEN OS sebagai pusat kendali, output ny
 5. Setiap berkas diberi penanda mode (FOKUS / KUMPUL) agar log dan rujukan tidak tertukar.
 
 **Status:** ini arah desain dari pernyataan Bos; bentuk folder teknis dan nama ruangan menunggu ACC Bos beserta bukti berkas.
+
+## 11. Aturan Status Tool dan Skill (jawaban Bos 18 Des 2026)
+
+**Prinsip:** semua skill, REA, OpenCode, dan Claude Code tetap **TUNDA AUDIT** sampai lolos tiga saringan (selaras, valid, relevan). "Aktif" berarti satu alat dipakai untuk satu tugas yang teraudit — bukan semua dinyalakan sekaligus.
+
+**Tiga golongan alat:**
+
+| Golongan | Contoh | Perlakuan |
+|---|---|---|
+| FREE SELARAS | Open-source / model lokal / alat gratis yang lolos audit | Boleh dipakai terbatas untuk tugas; dicatat di log dengan bukti |
+| TIDAK FREE di tempat asli | Claude Code bila butuh akun/biaya | Tidak daftar, tidak bayar; pakai situs playground/arena gratis yang tersedia untuk kebutuhan tugas, lalu hasilnya dibawa pulang ke berkas kita |
+| BUTUH KUNCI / API TERTUTUP | Layanan yang meminta token atau langganan | TUNDA; kunci tidak pernah masuk chat atau berkas; menunggu ACC dan penyimpanan aman |
+
+**Catatan alat:**
+
+- **OpenCode:** kandidat FREE SELARAS bila memakai model lokal atau sumber gratis; tetap audit File 2 sebelum dijalankan.
+- **Claude Code:** pada Free 0 tergolong TUNDA; bila tugasnya mendesak, ganti dengan playground gratis, salin hasilnya, jangan menjadikan situs itu rumah sistem.
+- **Situs peminjaman (mis. arena/LM playground, NotebookLM):** ruang kerja seperlunya; output disalin ke GH/Obsidian; tidak menyimpan rahasia di situs.
+- **REA dan skill library:** status awal TUNDA AUDIT; baru berubah PAKAI setelah ada bukti tugas dan ACC Bos.
+
+**Bukti yang dicatat saat memakai alat pinjaman:** tanggal, situs/sumber, tugas, hasil yang dibawa pulang, dan berkas tujuan.
 
 **Mantra:** pelajari polanya, buktikan versinya, jangan curi identitasnya; keputusan dan hasil tetap milik Bos: SAYA ADALAH SOLUSI MEREKA.
