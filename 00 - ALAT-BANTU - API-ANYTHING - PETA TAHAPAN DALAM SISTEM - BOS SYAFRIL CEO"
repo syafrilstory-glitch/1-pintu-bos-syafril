@@ -1,0 +1,54 @@
+---
+title: "00 - ALAT-BANTU - API-ANYTHING - PETA TAHAPAN DALAM SISTEM - BOS SYAFRIL CEO"
+versi: "v1.0 - DRAF SINKRON"
+status: "DRAF — BELUM DIPASANG — MENUNGGU URUTAN TAHAPAN"
+sinkron: "1-pintu-bos-syafril, Hermes, Ultron, Jarvis, Jev"
+tag: 0
+---
+
+# 00 - ALAT-BANTU - API-ANYTHING - PETA TAHAPAN DALAM SISTEM
+**Timestamp:** 19 Desember 2026
+**Sumber:** https://github.com/goodnight000/api-anything
+
+## 📌 APA ITU API ANYTHING
+API Anything adalah alat yang dapat mengubah situs web publik menjadi API untuk agen AI. Satu agen belajar cara membaca sebuah situs, lalu agen lainnya dapat langsung memakainya tanpa perlu belajar ulang. Alat ini juga dapat memperbaiki dirinya sendiri ketika struktur situs web berubah.
+
+## ⚙️ KEBUTUHAN SISTEM
+- Node.js versi **22.13 atau lebih baru**
+- Dapat dijalankan dengan perintah: `npx api-anything`
+
+## 🛡️ LISENSI & KEAMANAN
+- Lisensi: **MIT**
+- Semua panggilan berjalan di perangkat lokal Bos, **tidak diproksi lewat server pihak ketiga**
+- Data sesi tetap tersimpan secara lokal di perangkat (~/.api-anything), TIDAK dikirim keluar
+- Hanya untuk situs web yang bersifat publik / yang kita miliki akses yang sah
+- ❌ Dilarang dipakai untuk melewati sistem login yang tidak sah
+
+## 🧭 POSISI DALAM SISTEM KITA
+> **API Anything = ALAT BANTU KONEKSI WEB**
+> **BUKAN pengganti: Hermes, Ultron, Jarvis, maupun Jev**
+- **Hermes** = Koordinator utama yang memutuskan **KAPAN** alat ini boleh dipakai
+- **API Anything** = hanya diaktifkan ketika Hermes sudah memberi sinyal bahwa tahapannya SUDAH SIAP
+- Fungsinya membantu agen mengambil data dari web tanpa scraper manual yang mudah rusak
+
+## 📜 URUTAN TAHAPAN WAJIB (TIDAK BOLEH LONCAT)
+TAHAP 0 → Fondasi & lingkungan stabil ✅ (sedang dikerjakan: Termux, kloning repo)
+TAHAP 1 → Hermes berjalan dengan baik
+TAHAP 2 → Jarvis sebagai inti sistem stabil
+TAHAP 3 → Ultron sebagai lapisan visual & suara siap
+TAHAP 4 → ✅ BARU BOLEH mempersiapkan API Anything
+TAHAP 5 → Integrasi Jev
+
+## ⚠️ ATURAN KETAT
+❌ **TIDAK BOLEH** dipasang / diuji sebelum TAHAP 3 selesai dan mendapat ACC Bos
+❌ **TIDAK BOLEH** menggantikan scraper atau koneksi yang sudah ada
+✅ **HANYA** dipakai untuk membantu agen mengambil data dari web publik
+✅ API Key (jika dibutuhkan) ditempel secara manual oleh Bos di file `.env` LOKAL di Termux, **TIDAK PERNAH** diunggah ke GitHub
+✅ Satu tahap selesai → ada bukti nyata → Bos ACC → baru lanjut ke tahap berikutnya
+
+## 📋 OPSI PENYIMPANAN DI REPOSITORI
+1. **Submodule (disarankan):** menautkan langsung ke repositori asli, tetap bisa mendapatkan update terbaru
+2. **Fork / Salin penuh:** menjadi mandiri, namun pembaruan harus dilakukan secara manual
+
+## 📝 STATUS
+> **DRAF — MASUK DAFTAR TUNGGU. Belum waktunya dijalankan.**
