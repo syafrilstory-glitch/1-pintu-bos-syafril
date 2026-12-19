@@ -1,14 +1,16 @@
 ---
 title: "00 - ATURAN BUKTI SCREENSHOT - PEMISAHAN KONTEKS & PEMISAHAN RAHASIA - BOS SYAFRIL CEO"
-versi: "v1.1 - DRAF"
+id: ATURAN-BUKTI-SCREENSHOT-PEMISAHAN-KONTEKS-001
+versi: "v1.0"
 status: "DRAF - TERCATAT - MENUNGGU ACC BOS"
+dibuat: 2026-12-20 WIB
 sinkron: "Seluruh file BAKU sistem UAM"
-tag: 0
+tag: PEMISAHAN · KEAMANAN · LAPORAN
 ---
 
 # ATURAN BUKTI SCREENSHOT — PEMISAHAN KONTEKS & PEMISAHAN RAHASIA
 
-## ## TUJUAN
+## TUJUAN
 File ini dibuat untuk meluruskan dua hal penting:
 1. Memisahkan kapan screenshot wajib dan kapan tidak wajib, agar tidak menjadi repot dan fokus tetap ke hasil, progres, serta peningkatan fungsionalitas sistem.
 2. Menetapkan aturan baku pemisahan informasi rahasia dari repositori publik, sehingga API Key, token, dan kredensial TIDAK PERNAH tersimpan di GitHub.
@@ -51,7 +53,7 @@ Gunakan nama yang umum diakui sistem:
 
 ### 🛡️ LANGKAH PEMISAHAN
 1. Buat file `.gitignore` di folder utama
-2. Daftarkan nama file rahasia ke dalamnya, contoh:
+2. Daftarkan nama file rahasia ke dalamnya
 3. Simpan file rahasia di luar folder repositori, atau di dalam folder tapi selalu terdaftar di `.gitignore`
 4. Hasil pemeriksaan 19 Desember 2026: **Repo saat ini AMAN — tidak ada API Key tersimpan**
 
@@ -63,5 +65,7 @@ Gunakan nama yang umum diakui sistem:
 3. **Pisahkan dulu sebelum simpan** → Rahasia keluar dari repo, baru commit
 4. **1 ACC = 1 Aksi** tetap BAKU
 
-## Status
-> **DRAF — TERCATAT — MENUNGGU ACC BOS**
+---
+
+> **Status:** DRAF — TERCATAT — MENUNGGU ACC BOS
+> **Aturan:** Tambah Bukan Ganti | Diam Bukan ACC
