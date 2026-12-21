@@ -1,0 +1,48 @@
+---
+Nama: 00 - PLAN - OTOMATISASI LANGKAH - BOS SYAFRIL CEO
+Versi: v1.0 LOCK AKTIF
+Tanggal: 22 Desember 2026
+Status: LOCK AKTIF, ACC Bos Syafril CEO
+Bos: Bos Syafril CEO
+Wakil: Bridge
+---
+Tujuan Plan
+Menyusun kerangka otomatisasi langkah kerja, tetap dengan kendali penuh di tangan Bos. Otomatisasi hanya untuk mempermudah, TIDAK BOLEH bergerak sendiri tanpa ACC eksplisit.
+
+Garis yang Tidak Boleh Dilanggar
+1. Otomatisasi TIDAK BOLEH menjalankan add, commit, push secara otomatis tanpa ACC Bos.
+2. Otomatisasi TIDAK BOLEH mengubah, mengganti, atau menurunkan fungsi sistem yang sudah aktif.
+3. Otomatisasi hanya berfungsi sebagai panduan, templat, dan perintah siap pakai yang Bos jalankan secara manual.
+4. Semua hasil akhir tetap harus diverifikasi dan dilaporkan kembali ke Bos.
+
+Daftar Langkah Siap Pakai, Terima Beres
+Semua perintah di bawah ini siap Bos salin, tempel, dan jalankan di Termux satu per satu.
+
+1. Cek status repo
+git status
+2. Baca riwayat commit
+git log --oneline
+3. Cek daftar file di vault Obsidian
+ls "storage/shared/Obsidian/Vault"
+4. Cek jumlah baris file
+wc -l nama file md
+5. Pindahkan file, bila dibutuhkan, setelah ACC Bos
+mv sumber tujuan
+
+Prinsip Otomatisasi
+Bukan otomatis berjalan, tetapi otomatis tersedia.
+Semua langkah sudah disiapkan, tetapi eksekusi tetap di tangan Bos. Bos tinggal memilih, menyalin, lalu menjalankannya.
+
+Aturan Plan Pekerjaan
+1 ACC 1 Plan Pekerjaan selesai. Satu ACC Bos untuk satu rencana pekerjaan yang jelas titik awal dan titik akhirnya.
+Dalam satu Plan, Bridge boleh menjalankan langkah langkah tanpa minta ACC per aksi kecil, selama tetap dalam lingkup yang disepakati.
+Jika di tengah Plan ada perubahan arah, isi, atau kendala, berhenti seketika, lapor Bos, tunggu ACC baru.
+Selesai, Lapor lengkap, STANDBY menunggu Plan berikutnya.
+
+Tutup Plan
+Plan Otomatisasi Langkah v1.0 ini sudah resmi diACC oleh Bos, LOCK AKTIF.
+Bridge STANDBY penuh, menunggu Plan berikutnya dari Bos.
+---
+Penutup
+Plan ini jadi pegangan langkah siap pakai. Otomatisasi tersedia, eksekusi tetap di tangan Bos.
+Versi: v1.0 LOCK AKTIF.
