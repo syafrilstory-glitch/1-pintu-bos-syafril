@@ -1,0 +1,74 @@
+---
+Nama: 00 - ALAT BANTU - HARNESS - AGEN - SKILL - MCP - LOOP - BOS SYAFRIL CEO
+Versi: v1.1 LOCK AKTIF
+Tanggal: 22 Desember 2026
+Status: LOCK AKTIF, ACC Bos Syafril CEO
+Bos: Bos Syafril CEO
+Wakil: Bridge
+---
+Konsep Inti
+Alat bantu ini adalah modul tambahan pasang copot, BUKAN ganti fondasi utama sistem yang sudah ada. Semua percobaan, build, dan uji coba harus dilakukan di Sandbox terlebih dahulu, sebelum dipindahkan ke sistem utama.
+
+Alur Yang Sudah Diperbaiki
+AGEN menuju HARNESS menuju SKILL dan TOOLS menuju MCP menuju LOOP
+
+AGEN
+Inti pemikiran yang terlibat, dengan peran jelas, tidak sejajar:
+- Bos Syafril CEO, pemegang ACC Mutlak, pegang arah dan keputusan akhir
+- Bridge, Wakil dan filter, beri 1 Plan, saring sebelum sampai ke Bos
+- Dola, Observer Plus, pantau, ingatkan bila ada saran lebih baik
+- H 3 R M E S, dapur dan koordinator, olah bahan jadi file siap pakai
+- Jarvis, suara dan antarmuka, sapa lalu teruskan ke Bridge
+
+HARNESS
+Kerangka pengendali dan pagar keamanan:
+- 1 ACC 1 Plan Pekerjaan selesai
+- Diam bukan ACC
+- Tidak boleh otomatis tanpa izin Bos
+- Memfilter, membatasi, dan meneruskan perintah
+- Menjaga agar tidak merusak fondasi utama
+
+SKILL dan TOOLS
+Tugas siap pakai yang dapat dipanggil berulang kali:
+- Riset dan rangkum
+- Audit dan cek silang file
+- Buat draf dokumen
+- Uji coba skrip
+
+MCP
+Penghubung ke fasilitas luar yang sudah aktif:
+- G H
+- Hugging Face
+- Web dan API Gratis
+- Agent Sandbox
+
+LOOP
+Siklus kerja berulang:
+PIKIR menuju BERTINDAK menuju AMATI menuju KEPUTUSAN
+Diulang sampai tugas selesai, atau sampai Bos hentikan.
+
+Fasilitas Yang Bisa Dipakai
+- G H dan Hugging Face sudah aktif, tempat simpan skrip, model, skill
+- Agent Sandbox, tempat uji coba terisolasi, aman, tidak merusak utama
+- Web dan API Gratis, cadangan model untuk build
+- Meta AI Bridge, jalur komunikasi tambahan dari chat Bos
+- Termux dan 1 Pintu Web, pintu akses dan penyimpanan lokal
+
+Pagar Aturan Wajib
+1. Tambah bukan ganti, ini modul baru, fondasi utama TIDAK diubah
+2. Semua uji coba di Sandbox dulu, baru setelah teruji aman, bisa dipakai di sistem utama
+3. 1 ACC 1 Plan Pekerjaan selesai, setiap Plan butuh ACC Bos
+4. Tidak simpan kunci di file atau di chat
+5. Tidak sentuh pengaturan perangkat fisik
+6. Otomatisasi TIDAK BOLEH jalankan add, commit, push tanpa ACC Bos
+7. Otomatisasi TIDAK BOLEH ubah, ganti, atau turunkan fungsi sistem yang sudah aktif
+
+Sinkron
+File ini sinkron dengan PUSAT, PRINSIP, AKTIF, DAFTAR, PLAN. Bila ada beda, PUSAT dan PRINSIP jadi pegangan, lalu lapor ke Bos.
+
+Status Saat Ini
+LOCK AKTIF, ACC Bos Syafril CEO, siap dipakai sebagai panduan, uji coba tetap di Sandbox dulu.
+
+Penutup
+File ini jadi pegangan alat bantu. HARNESS jaga pagar, AGEN jaga peran, SKILL jaga tugas, MCP jaga penghubung, LOOP jaga siklus.
+Versi: v1.1 LOCK AKTIF.
