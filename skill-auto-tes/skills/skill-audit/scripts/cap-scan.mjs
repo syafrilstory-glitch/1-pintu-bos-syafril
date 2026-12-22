@@ -25,6 +25,8 @@ export function skillRoots(home) {
     ['cursor', path.join(home, '.cursor', 'skills')],
     ['gemini', path.join(home, '.gemini', 'skills')],
     ['copilot', path.join(home, '.copilot', 'skills')],
+    ['opencode', path.join(home, '.config', 'opencode', 'skills')],
+    ['opencode', path.join(home, '.opencode', 'skills')],
   ];
 }
 
