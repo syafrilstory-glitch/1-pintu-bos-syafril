@@ -1,11 +1,15 @@
 # 00 - RANGKUMAN - SISTEM HIDUP - ADOPSI BAHAN - GOAL ONE PERSON PT
 
 - **ID:** DOLA-RANGKUM-POIN-BARU-20261217-05
-- **Tanggal:** 17 Des 2026
-- **Status:** DIACC BOS — masuk berkas baru (bukan LOCK otomatis; kunci mengikuti alur Bos)
+- **Versi:** v1.1 FINAL BERES - UPGRADE SLOGAN PLAN - 24 Des 2026
+- **Tanggal:** 17 Des 2026 - Upgrade 24 Des 2026
+- **Status:** DIACC BOS — masuk berkas baru (bukan LOCK otomatis; kunci mengikuti alur Bos) - Upgrade v1.1 DIACC Bos 24 Des 2026
 - **Pengolah:** Dola Observer (0% ACC) · **Pemilik ACC:** Bos Syafril CEO
 - **Sumber:** rangkuman poin percakapan 17 Des 2026 yang belum masuk berkas
 - **Free 0:** tanpa token/API key di file · tanpa paket berbayar · tanpa sentuh setting perangkat
+- **ACC:** 1 ACC = 1 Plan Pekerjaan Selesai - Diam bukan ACC - Auto Eksternal HARAM tanpa ACC - Otomatisasi hanya tersedia, bukan otomatis berjalan, TIDAK BOLEH add / commit / push otomatis tanpa ACC Bos
+- **Sinkron:** Plan Otomatisasi Langkah v1.0 LOCK AKTIF - 1 ACC = 1 Plan Pekerjaan Selesai - Dalam 1 Plan, Bridge boleh jalan langkah-langkah tanpa minta ACC per aksi kecil, selama dalam lingkup disepakati - Jika ubah arah / isi / kendala, STOP, lapor Bos, tunggu ACC baru
+- **Sinkron Versi:** CLI-ANYTHING v1.5 + FIND-SKILLS v1.3 + AUTO SETUP v1.3 + SCULTA v1.1 + Plan v1.0
 
 ---
 
@@ -38,7 +42,7 @@
 
 ## 5. Fondasi yang tetap dipegang (tidak diganti)
 
-- Perintah langsung Bos = hirarki tertinggi; 1 ACC = 1 aksi.
+- Perintah langsung Bos = hirarki tertinggi; 1 ACC = 1 Plan Pekerjaan Selesai.
 - Free 0; tanpa token/API key di chat; tanpa sentuh setting/reset; tanpa paket berbayar.
 - Melengkapi, bukan mengganti; verifikasi dari sumber valid, bukan halusinasi.
 - OpenJarvis = otak + memori; Ultron = HUD layar penuh; Hermes/REA = pustaka skill setelah audit; model (Qwen/Gemini/DeepSeek/ChatGPT/Claude) rolling sesuai tugas; agnostik–hybrid–pasang-copot.
@@ -57,6 +61,11 @@
 1. Tetapkan **output/goal pertama** PT.
 2. Putuskan: tukar pintu Pages sekarang atau antre ke agen.
 3. Masukkan rangkuman ini sebagai berkas baru (Obsidian / GH sesuai jalur Bos).
+
+## 8. VERSI - RIWAYAT
+
+- v1.0 - 17 Des 2026 - File awal Rangkuman, Bos. Basis rangkuman poin percakapan 17 Des 2026, Bos. DIACC Bos, masuk berkas baru, Bos.
+- v1.1 FINAL BERES - UPGRADE SLOGAN PLAN - 24 Des 2026 - LOCK FINAL - File ini, Bos. Basis v1.0 plek, Bos. Hanya ganti slogan 1 ACC = 1 Aksi jadi 1 ACC = 1 Plan Pekerjaan Selesai + Sinkron Plan v1.0 + Sinkron CLI v1.5 + FIND-SKILLS v1.3 + AUTO SETUP v1.3 + SCULTA v1.1 + Larang add / commit / push otomatis, Bos. Ganti Isi, Bukan New File, Bos. Lengkap + seragam + bersih, Bos. Jangan upgrade lagi kecuali ada yang benar-benar bagus / Optimal / canggih / progres meningkat, dan sudah ACC Bos. Naik versi hanya via ACC, Bos
 
 ---
 
