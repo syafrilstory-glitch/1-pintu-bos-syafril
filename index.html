@@ -1,132 +1,25 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>1 Pintu Web - AGEN OS - Bos Syafril CEO</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      margin: 0;
-      padding: 20px;
-      background-color: #ffffff;
-      color: #111111;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.55;
-    }
-    .wadah {
-      max-width: 820px;
-      margin: 0 auto;
-      border: 1px solid #111111;
-      padding: 20px;
-    }
-    h1 {
-      margin: 0 0 8px 0;
-      font-size: 20px;
-    }
-    h2 {
-      margin: 18px 0 8px 0;
-      font-size: 16px;
-      border-bottom: 1px solid #111111;
-      padding-bottom: 4px;
-    }
-    .meta {
-      font-size: 13px;
-      margin-bottom: 14px;
-      border: 1px solid #111111;
-      padding: 10px;
-    }
-    ul {
-      margin: 6px 0 12px 20px;
-      padding: 0;
-    }
-    li {
-      margin-bottom: 6px;
-    }
-    .blok-aksi {
-      border: 1px solid #111111;
-      padding: 12px;
-      margin-top: 14px;
-    }
-    button {
-      background-color: #ffffff;
-      color: #111111;
-      border: 1px solid #111111;
-      padding: 8px 12px;
-      margin: 4px 6px 4px 0;
-      font-size: 13px;
-      cursor: pointer;
-    }
-    button.aktif {
-      background-color: #111111;
-      color: #ffffff;
-    }
-    .status-box {
-      margin-top: 10px;
-      padding: 10px;
-      border: 1px solid #111111;
-      font-size: 13px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1 Pintu - Bos Syafril CEO - 5 AKTIF - Index v1.1</title>
+<style>
+body { background: #ffffff; color: #111111; font-family: -apple-system, Arial, sans-serif; margin: 0; padding: 20px; line-height: 1.6; }
+h1 { font-size: 24px; margin: 0 0 8px 0; }
+h2 { font-size: 18px; margin: 0 0 6px 0; }
+p { margin: 6px 0; }
+.kotak { border: 1px solid #111111; border-radius: 12px; padding: 14px; margin: 12px 0; }
+.status { font-weight: bold; }
+</style>
 </head>
 <body>
-  <div class="wadah">
-    <h1>1 PINTU WEB - AGEN OS</h1>
-    <div class="meta">
-      <div><strong>Pemilik Arah:</strong> Bos Syafril CEO</div>
-      <div><strong>Repositori G H:</strong> syafrilstory-glitch / 1-pintu-bos-syafril (Branch main)</div>
-      <div><strong>Status Kebersihan:</strong> Tanda Kotor 0 | VOICE OFF | Manual 1 ACC = 1 Aksi</div>
-    </div>
-
-    <h2>Rumus Inti</h2>
-    <ul>
-      <li>Pintu 1: 1 Pintu Web (tampilan saja, tidak memproses berat di HP)</li>
-      <li>Tengah 1: AGEN OS (pusat kendali dan pengingat posisi)</li>
-      <li>Jalur 3: G H - Hugging Face - Obsidian</li>
-      <li>Kerja 2: Hermes - Jarvis (urutan dapur dan pemrosesan sebelum antarmuka)</li>
-    </ul>
-
-    <h2>File Acuan Terhubung di G H</h2>
-    <ul>
-      <li>1 Pintu - Bos Syafril CEO - 5 AKTIF - RINGKASAN 32 - v1.1 - Tanda Kotor 0</li>
-      <li>00 - AGEN OS - TENGAH - BAKU - BOS SYAFRIL CEO - Tanda Kotor 0</li>
-      <li>01 - INDEKS PENGHUBUNG - 1 PINTU DAN AGEN OS - BOS SYAFRIL CEO.md</li>
-    </ul>
-
-    <h2>Aturan Kendali</h2>
-    <ul>
-      <li>1 ACC = 1 Aksi, diam bukan ACC.</li>
-      <li>Auto Eksternal tanpa ACC dilarang.</li>
-      <li>Perangkat fisik tidak disentuh atau diubah pengaturannya.</li>
-      <li>Penyerahan ke Bridge dilakukan setelah file siap di G H.</li>
-    </ul>
-
-    <div class="blok-aksi">
-      <strong>Pilihan Keputusan Bos (1 Aksi):</strong><br />
-      <button type="button" onclick="pilihKeputusan('Izinkan ACC', this)">1. Izinkan ACC</button>
-      <button type="button" onclick="pilihKeputusan('Revisi dulu baru ACC', this)">2. Revisi dulu baru ACC</button>
-      <button type="button" onclick="pilihKeputusan('Skip', this)">3. Skip</button>
-      <button type="button" onclick="pilihKeputusan('Jangan ACC', this)">4. Jangan ACC</button>
-      <div class="status-box" id="statusKeputusan">
-        Status saat ini: Menunggu pilihan keputusan Bos (diam bukan ACC).
-      </div>
-    </div>
-  </div>
-
-  <script>
-    function pilihKeputusan(label, tombol) {
-      var semuaTombol = document.querySelectorAll("button");
-      for (var i = 0; i < semuaTombol.length; i++) {
-        semuaTombol[i].classList.remove("aktif");
-      }
-      if (tombol) {
-        tombol.classList.add("aktif");
-      }
-      var kotak = document.getElementById("statusKeputusan");
-      kotak.textContent = "Keputusan tercatat di tampilan: " + label + " (1 ACC = 1 Aksi).";
-    }
-  </script>
-</body>
-</html>
+<h1>1 Pintu - Bos Syafril CEO - 5 AKTIF</h1>
+<p>1 pintu dari web, arah Bos pegang, eksekusi mengalir.</p>
+<p>DILARANG MENGGANTI. DILARANG MENGHAPUS. HANYA MENUTUP CELAH MEMPERKOKOH.</p>
+<p><b>5 AKTIF MANUAL 2 HOLD Total 7 Agen</b></p>
+<div class="kotak"><h2>AGEN 1 - HANDLE</h2><p class="status">AKTIF MANUAL</p><p>Handle: urus / edit / teruskan / tulis / hapus bagian yang Bos minta. Tunggu ACC pisah per aksi. 1 ACC = 1 Aksi. Tidak auto. Hapus hanya kalau Bos ACC khusus hapus, hapus = Arsip ke 09 - ARSIP, bukan hilang. Wajib screenshot bukti per aksi. Sudah ACC Bos 8 Des 2026.</p></div>
+<div class="kotak"><h2>AGEN 2 - RAPIKAN</h2><p class="status">AKTIF MANUAL</p><p>Rapikan: rapikan folder / file Obsidian kalau salah tempat. Rapikan Name kalau tidak plek. Rapikan isi kalau berantakan. Tunggu ACC pisah per aksi. Tidak auto pindah / ganti Name / hapus. Hapus = Arsip ke 09 - ARSIP, bukan hilang. Wajib screenshot bukti per aksi. Sudah ACC Bos 8 Des 2026.</p></div>
+<div class="kotak"><h2>AGEN 3 - CLONING MAESTRO - BOS SYAFRIL ASLI</h2><p class="status">AKTIF MANUAL</p><p>Cloning Maestro: cloning Bos Syafril Asli, hidupkan H 3 R M E S, kasih tugas ke H 3 R M E S. Bos ikuti Bridge dulu. Jangan suruh Bos buka Conduit lagi. Conduit HOLD PARKIR. Tunggu ACC pisah per aksi. 2 Mode: Hidup / Jeda, jangan campur. Sudah ACC Bos 8 Des 2026.</p></div>
+<div class="kotak"><h2>AGEN 4 - INDUK CREATOR - PEMBUAT AGEN</h2><p class="status">HOLD</p><p>Induk Creator: buat Agen baru. Tunggu ACC pisah per Agen. 1 ACC = 1 Agen. Tidak auto buat Agen.</p></div>
+<div class="kotak"><h2>AGEN 5 - H 3 R M E S</h2><p class="status">AKTIF MANUAL</p><p>H 3 R M E S: fondasi. Terima tugas dari Bos + Bridge via kabel. Pilih: kerjakan
