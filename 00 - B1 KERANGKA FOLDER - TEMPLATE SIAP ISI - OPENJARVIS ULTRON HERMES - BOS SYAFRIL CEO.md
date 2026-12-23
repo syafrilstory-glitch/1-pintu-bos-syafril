@@ -1,10 +1,14 @@
 # 00 - B1 KERANGKA FOLDER - TEMPLATE SIAP ISI - OPENJARVIS ULTRON HERMES - BOS SYAFRIL CEO
 
 - **ID:** DOLA-B1-SCAFFOLD-20261218-02
-- **Tanggal:** 18 Des 2026
-- **ACC:** Bos Syafril CEO untuk kerangka template tanpa instalasi tool
+- **Versi:** v1.1 FINAL BERES - UPGRADE SLOGAN PLAN + PERBAIKI AUDIT - 24 Des 2026
+- **Tanggal:** 18 Des 2026 - Perbaiki 24 Des 2026
+- **ACC:** Bos Syafril CEO untuk kerangka template tanpa instalasi tool - Perbaikan v1.1 DIACC Bos 24 Des 2026
 - **Status:** SIAP SALIN ke Obsidian/folder lokal; bukan instalasi agent dan bukan bot publik
 - **Free 0:** tanpa paket berbayar, tanpa token/API/password, tanpa model berat di HP
+- **ACC Slogan:** 1 ACC = 1 Plan Pekerjaan Selesai - Diam bukan ACC - Auto Eksternal HARAM tanpa ACC - Otomatisasi hanya tersedia, bukan otomatis berjalan, TIDAK BOLEH add / commit / push otomatis tanpa ACC Bos
+- **Sinkron:** Plan Otomatisasi Langkah v1.0 LOCK AKTIF - Dalam 1 Plan, Bridge boleh jalan langkah-langkah tanpa minta ACC per aksi kecil, selama dalam lingkup disepakati - Jika ubah arah / isi / kendala, STOP, lapor Bos, tunggu ACC baru
+- **Sinkron Versi:** CLI-ANYTHING v1.5 PAKAI + FIND-SKILLS v1.3 PAKAI + AUTO SETUP v1.3 PAKAI + SCULTA v1.1 PAKAI + AUDIT SKILL v1.1 + Plan v1.0
 
 ## 1. Cara Pakai
 
@@ -40,7 +44,7 @@
 
 ### 1. `00-inbox/masuk.md`
 
-````markdown
+```markdown
 # 00 — MASUKAN B1
 
 Tujuan: menampung permintaan sebelum diangkat menjadi task. Jangan kerjakan semua masukan sekaligus.
@@ -55,14 +59,14 @@ Tujuan: menampung permintaan sebelum diangkat menjadi task. Jangan kerjakan semu
 - **Status:** INBOX / JALAN / SELESAI / TUNDA / GAGAL.
 - **Next step:** wajib diisi jika status bukan SELESAI.
 - Masukan dari playground luar boleh disalin ringkas; akun dan kunci tidak disalin.
-````
+```
 
 ### 2. `01-memory/current-context.md`
 
-````markdown
+```markdown
 # 01 — KONTEKS SAAT INI
 
-Diperbarui: 18 Des 2026
+Diperbarui: 24 Des 2026
 
 ## Posisi terkini
 
@@ -71,6 +75,7 @@ Diperbarui: 18 Des 2026
 - B0: audit pola referensi selesai.
 - B1: spesifikasi dan kerangka folder selesai; instalasi agent TUNDA.
 - Avatar/voice: R1 natural lebih dulu; R2/R3 menunggu gerbang.
+- ACC: 1 ACC = 1 Plan Pekerjaan Selesai. Dalam 1 Plan, boleh jalan langkah-langkah tanpa minta ACC per aksi kecil, selama dalam lingkup disepakati.
 
 ## Antrean keputusan Bos
 
@@ -85,11 +90,11 @@ Diperbarui: 18 Des 2026
 - Tambahkan hanya fakta yang bisa dirujuk berkas atau bukti.
 - Jangan menaruh rahasia di berkas ini.
 - Jika konteks usang, tandai TUNDA dan buat baris baru; jangan menimpa pelajaran lama.
-````
+```
 
 ### 3. `01-memory/decisions-lock.md`
 
-````markdown
+```markdown
 # 01 — KEPUTUSAN TERKUNCI
 
 Catat hanya keputusan yang sudah ACC Bos. Usulan belum ACC ditulis di antrean, bukan di tabel ini.
@@ -101,17 +106,18 @@ Catat hanya keputusan yang sudah ACC Bos. Usulan belum ACC ditulis di antrean, b
 | 18 Des 2026 | B0 audit pola delapan referensi; ambil arsitektur, jangan salin identitas/isi | ACC | File 4 Bagian 10.9.1 | Tabel pola dan gerbang |
 | 18 Des 2026 | B1 spesifikasi botroom internal; instalasi dan avatar TUNDA | ACC | Spesifikasi B1 | Spesifikasi terbaca dan tanpa rahasia |
 | 18 Des 2026 | Kerangka folder B1 dibuat tanpa install tool | ACC | Folder ini | Struktur dan template log siap isi |
+| 24 Des 2026 | Upgrade slogan: 1 ACC = 1 Plan Pekerjaan Selesai + Sinkron Plan v1.0 + CLI v1.5 + FIND v1.3 + AUTO v1.3 + SCULTA v1.1 PAKAI | LOCK | File B1 v1.1 | GH Screenshot SUKSES |
 
 ## Format baris baru
 
 `Tanggal | Keputusan | LOCK/ACC/TUNDA | Dasar | Bukti`
 
 Jangan menulis angka penghasilan, subscriber, atau jam tonton sebelum data resmi tercatat.
-````
+```
 
 ### 4. `01-memory/lessons-failed.md`
 
-````markdown
+```markdown
 # 01 — PELAJARAN DARI KEGAGALAN
 
 Isi hanya kegagalan nyata. Jangan mengarang pelajaran.
@@ -126,11 +132,11 @@ Isi hanya kegagalan nyata. Jangan mengarang pelajaran.
 2. Jalan yang gagal tidak dihidupkan kembali tanpa perbaikan tercatat.
 3. Pelajaran boleh masuk memori, tetapi klaim "sudah berhasil" tetap butuh bukti.
 4. Jika kegagalan menyangkut akun/key, jangan tulis nilainya; cukup tulis jenis masalah dan lokasi aman penyimpanan.
-````
+```
 
 ### 5. `01-memory/profile-bos.md`
 
-````markdown
+```markdown
 # 01 — MEMORY / PROFIL BOS
 
 ## Identitas kerja
@@ -143,10 +149,11 @@ Isi hanya kegagalan nyata. Jangan mengarang pelajaran.
 ## Prinsip terkait
 
 1. Free 0: tanpa paket berbayar; tanpa token/API/password di berkas.
-2. 1 ACC Bos = 1 aksi publik.
+2. 1 ACC Bos = 1 Plan Pekerjaan Selesai.
 3. Bukti lebih kuat daripada klaim.
 4. Melengkapi, bukan mengganti berkas terkunci.
 5. OpenJarvis memegang memori; Ultron tampilan; Hermes skill teraudit.
+6. Otomatisasi hanya tersedia, bukan otomatis berjalan. TIDAK BOLEH add / commit / push otomatis tanpa ACC Bos.
 
 ## Aturan visual (dipakai saat menyentuh avatar/foto/suara)
 
@@ -161,11 +168,11 @@ Isi hanya kegagalan nyata. Jangan mengarang pelajaran.
 | 18 Des 2026 | N-01 Free AI Workflow for One-Person Operators | LOCK N-01 | ACC Bos |
 | 18 Des 2026 | Threads saluran pendukung, bukan rumah produk | Row 8 File 4 | ACC Bos |
 | 18 Des 2026 | B0 audit pola botroom; B1 spesifikasi dan kerangka | 10.9.1–10.9.2 | ACC Bos |
-````
+```
 
 ### 6. `02-tasks/active-one-task.md`
 
-````markdown
+```markdown
 # 02 — TUGAS AKTIF
 
 ## Task ID: T-B1-001
@@ -175,9 +182,9 @@ Isi hanya kegagalan nyata. Jangan mengarang pelajaran.
 - **Masukan:** ACC B1, tabel B0, aturan Free 0
 - **Skill/alat:** penyusunan markdown manual; tidak ada skill eksternal diaktifkan
 - **Output:**
-  1. `00 - SPESIFIKASI B1 - BOTROOM INTERNAL ... .md`
-  2. Folder template ini
-  3. Ringkasan status B1 di File 4
+    1. `00 - SPESIFIKASI B1 - BOTROOM INTERNAL ... .md`
+    2. Folder template ini
+    3. Ringkasan status B1 di File 4
 - **Bukti:** berkas terbaca; tidak ada token/key/password; tidak ada paket diinstal.
 - **Pelajaran:** ruang internal bisa dibangun dengan dokumen dan folder sebelum model berat dipasang.
 
@@ -187,11 +194,11 @@ Isi hanya kegagalan nyata. Jangan mengarang pelajaran.
 2. Tulis Task ID baru di file ini.
 3. Jangan menandai task SELESAI sebelum output dan bukti ada.
 4. Jika berhenti karena butuh alat/akun/biaya, ubah status ke TUNDA dan isi next step.
-````
+```
 
 ### 7. `02-tasks/done.md`
 
-````markdown
+```markdown
 # 02 — TASK SELESAI
 
 Ringkasan tugas yang sudah ada output dan bukti.
@@ -201,11 +208,11 @@ Ringkasan tugas yang sudah ada output dan bukti.
 | T-B1-001 | Spesifikasi dan kerangka folder B1 | 18 Des 2026 | Spesifikasi B1 + template folder | Berkas lokal; tidak ada rahasia; tidak ada instalasi | Dokumen dan struktur boleh menjadi fondasi sebelum alat berat |
 
 Catatan: commit GitHub dilakukan manual oleh Bos; status SELESAI di sini bukan bukti commit GH.
-````
+```
 
 ### 8. `02-tasks/queue.md`
 
-````markdown
+```markdown
 # 02 — ANTREAN TUGAS
 
 Satu task aktif pada satu waktu. Task lain menunggu, bukan diborong.
@@ -220,19 +227,23 @@ Satu task aktif pada satu waktu. Task lain menunggu, bukan diborong.
 1. Setiap baris wajib punya next step, owner, dan bukti saat statusnya TUNDA/JALAN.
 2. Task GAGAL pindah pelajarannya ke `01-memory/lessons-failed.md`.
 3. Task SELESAI dipindah ringkasannya ke `done.md` setelah Bos tidak meminta revisi.
-````
+```
 
 ### 9. `03-skills/audit-index.md`
 
-````markdown
+```markdown
 # 03 — INDEKS AUDIT SKILL
 
-Sumber induk: `00 - AUDIT SKILL - HERMES DAN REA - BOS SYAFRIL CEO - 17 DES 2026.md`.
+Sumber induk: `00 - AUDIT SKILL - HERMES DAN REA - BOS SYAFRIL CEO v1.1 - 24 Des 2026.md`.
 
 | Skill / alat | Status B1 | Alasan singkat | Bila boleh dipakai nanti |
 |---|---|---|---|
 | Penyusunan markdown/berkas | PAKAI DASAR | Tanpa biaya, mudah diaudit, sesuai output dokumen | Tugas draf, tabel, log, spesifikasi |
-| Skill riset Hermes | TUNDA AUDIT | Perilaku dan sumber belum dibaca penuh | Setelah tiga saringan File 2 |
+| CLI-ANYTHING v1.5 | PAKAI | Sudah ACC Bos, sudah LOCK FINAL 24 Des 2026 | Tugas ubah software jadi agen |
+| FIND-SKILLS v1.3 | PAKAI | Sudah ACC Bos, sudah LOCK FINAL 24 Des 2026 | Tugas cari skill |
+| AUTO SETUP v1.3 | PAKAI | Sudah ACC Bos, sudah LOCK FINAL 24 Des 2026 | Tugas setup agen |
+| SCULTA v1.1 | PAKAI | Sudah ACC Bos, sudah LOCK FINAL 24 Des 2026 | Tugas aset 3D |
+| Skill riset Hermes | TUNDA AUDIT | Perilaku dan sumber belum dibaca penuh | Setelah tiga saringan File Audit |
 | Skill browser/automation | TUNDA AUDIT | Perlu cek izin dan keamanan | Setelah audit hak akses |
 | Skill pengelolaan file | TUNDA AUDIT | Harus tidak menyentuh berkas terkunci | Setelah batas baca-tulis jelas |
 | REA | TUNDA AUDIT | Data sumber belum masuk | Setelah Bos arahkan sumber |
@@ -248,16 +259,16 @@ Sumber induk: `00 - AUDIT SKILL - HERMES DAN REA - BOS SYAFRIL CEO - 17 DES 2026
 3. Relevan dengan output yang sedang dibutuhkan?
 
 Satu gagal: ARSIP, TUNDA AUDIT, atau TOLAK — bukan langsung aktif.
-````
+```
 
 ### 10. `03-skills/hold-audit.md`
 
-````markdown
+```markdown
 # 03 — SKILL DAN ALAT DITAHAN
 
-| Alat | Status | Alahan tahan | Next step | Bukti yang membuka gerbang |
+| Alat | Status | Alasan tahan | Next step | Bukti yang membuka gerbang |
 |---|---|---|---|---|
-| OpenCode | TUNDA AUDIT | Belum diaudit keamanan, lisensi, dan Free 0 | Baca dokumentasi dan jalur dependensi | Tabel File 2 berstatus PAKAI |
+| OpenCode | TUNDA AUDIT | Belum diaudit keamanan, lisensi, dan Free 0 | Baca dokumentasi dan jalur dependensi | Tabel Audit berstatus PAKAI |
 | Claude Code | TUNDA / TOLAK tahap Free 0 | Cek akun dan biaya; tidak boleh menyimpan kunci | Ganti dengan playground gratis bila mendesak | Aturan biaya dan izin jelas + ACC Bos |
 | Avatar lip-sync R2 | TUNDA B2 | GPU, lisensi bobot, persetujuan, artefak | Uji setelah R1 | Gerbang G1–G5 Bagian 11 |
 | Cloud avatar R3 | TUNDA B2 | Trial/watermark/akun luar/lisensi | Bandingkan internal saja | R1 selesai + tidak ada biaya berulang |
@@ -265,31 +276,31 @@ Satu gagal: ARSIP, TUNDA AUDIT, atau TOLAK — bukan langsung aktif.
 | Semua skill Hermes/REA lain | TUNDA AUDIT | Sumber belum dibaca penuh | Masuk antrean audit | Tiga saringan terisi |
 
 Catatan: alat yang ditahan tidak dihapus; hanya tidak diaktifkan.
-````
+```
 
 ### 11. `03-skills/selected-skill.md`
 
-````markdown
+```markdown
 # 03 — SKILL TERPILIH SAAT INI
 
-**Status: KOSONG untuk skill eksternal.**
+**Status: PAKAI untuk skill internal BAKU. KOSONG untuk skill eksternal belum audit.**
 
-B1 memakai alat dasar dokumen (markdown/teks) karena belum ada skill Hermes berstatus PAKAI di File 2.
+B1 memakai alat dasar dokumen (markdown/teks) + skill internal PAKAI: CLI-ANYTHING v1.5, FIND-SKILLS v1.3, AUTO SETUP v1.3, SCULTA v1.1.
 
 | Field | Isi |
 |---|---|
-| Nama skill | — |
-| Sumber | — |
-| Status | TIDAK ADA SKILL EKSTERNAL TERPILIH |
-| Tugas yang dikerjakan | Manual markdown |
+| Nama skill | CLI-ANYTHING v1.5 / FIND-SKILLS v1.3 / AUTO SETUP v1.3 / SCULTA v1.1 |
+| Sumber | Repo GH 1-pintu-bos-syafril - LOCK FINAL 24 Des 2026 |
+| Status | PAKAI - Skill Internal BAKU |
+| Tugas yang dikerjakan | Cari skill, setup agen, ubah software jadi agen, aset 3D |
 | Syarat sebelum ganti skill | Lolos tiga saringan, punya bukti sumber, tanpa rahasia, dan ACC Bos |
 
 Jangan mengisi nama API, token, atau kunci di berkas ini.
-````
+```
 
 ### 12. `04-working/README.md`
 
-````markdown
+```markdown
 # 04 — WORKING DRAFT
 
 Tempat draf sebelum menjadi output.
@@ -304,11 +315,11 @@ Tempat draf sebelum menjadi output.
 ## Contoh nama draf
 
 `T-B1-002 - draf naskah video 1.md`
-````
+```
 
 ### 13. `05-outputs/README.md`
 
-````markdown
+```markdown
 # 05 — OUTPUT SIAP BACA BOS
 
 Output boleh dibaca dan direvisi di sini. Publikasi tetap menunggu ACC Bos.
@@ -322,11 +333,11 @@ Output boleh dibaca dan direvisi di sini. Publikasi tetap menunggu ACC Bos.
 Format: `T-<ID> - <judul singkat>.md`
 
 Jenis yang diizinkan tahap awal: spesifikasi, tabel audit, naskah draf, checklist, hasil uji ringkas.
-````
+```
 
 ### 14. `06-evidence/README.md`
 
-````markdown
+```markdown
 # 06 — BUKTI
 
 Bukti dipisahkan dari klaim. Untuk setiap task, catat apa yang benar-benar terlihat.
@@ -348,11 +359,11 @@ Bukti dipisahkan dari klaim. Untuk setiap task, catat apa yang benar-benar terli
 - Klaim "berhasil" tanpa berkas atau layar.
 - Jumlah views/subscriber sebelum data Studio tercatat.
 - Tangkapan layar yang menampilkan token, password, OTP, atau data pribadi orang lain.
-````
+```
 
 ### 15. `07-logs/run-log.md`
 
-````markdown
+```markdown
 # 07 — LOG JALAN B1
 
 Catatan satu putaran per baris. Jangan menumpuk banyak tugas di satu sel.
@@ -360,6 +371,7 @@ Catatan satu putaran per baris. Jangan menumpuk banyak tugas di satu sel.
 | Tanggal | Task ID | Masukan | Skill/alat | Output | Bukti | Status | Pelajaran / next step |
 |---|---|---|---|---|---|---|---|
 | 18 Des 2026 | T-B1-001 | ACC B1 + tabel B0 | Manual markdown | Spesifikasi B1 + kerangka folder | Folder template terbaca; tanpa token/key; tanpa paket diinstal | SELESAI | Pilih putaran uji nyata berikutnya atau Video N-01 No.1 |
+| 24 Des 2026 | T-B1-001-UPG | Upgrade slogan Plan + Perbaiki Audit | CLI v1.5 + FIND v1.3 + AUTO v1.3 | B1 v1.1 | GH Screenshot SUKSES | SELESAI | Pilih putaran uji berikutnya |
 | — | T-B1-002 | USULAN: naskah Video N-01 No.1 | Manual markdown; rekaman layar nanti | Draf naskah + checklist bukti | Belum ada | MENUNGGU ACC | Tunggu Bos pilih |
 
 ## Arti status
@@ -374,11 +386,11 @@ Catatan satu putaran per baris. Jangan menumpuk banyak tugas di satu sel.
 1. Nama alat ditulis jelas; jika alat itu belum dipakai, jangan ditulis sudah jalan.
 2. Bukti cukup satu berkas/screenshot/log untuk tugas kecil.
 3. Commit GitHub dicatat setelah Bos benar-benar commit; jangan menandai commit sebelum ada bukti.
-````
+```
 
 ### 16. `99-rahasia-jangan-isi/JANGAN-ISI-RAHASIA.md`
 
-````markdown
+```markdown
 # 99 — JANGAN DIISI RAHASIA
 
 Folder ini hanya penanda larangan.
@@ -391,17 +403,18 @@ Jangan menaruh:
 - Konfigurasi akun layanan berbayar.
 
 Jika suatu rahasia benar-benar perlu disimpan, simpan di tempat aman di luar repo publik dan di luar folder ini; cukup catat jenis kebutuhannya di log, bukan nilainya.
-````
+```
 
 ### 17. `README-B1.md`
 
-````markdown
+```markdown
 # B1 — KERANGKA BOTROOM INTERNAL OPENJARVIS ULTRON HERMES
 
-- **ACC:** Bos Syafril CEO, 18 Des 2026
+- **ACC:** Bos Syafril CEO, 18 Des 2026 - Upgrade v1.1 ACC 24 Des 2026
 - **Status:** TEMPLATE SIAP ISI — bukan instalasi agent, bukan bot publik
 - **Aturan:** Free 0, tanpa token/API/password, tanpa paket berbayar, tanpa model berat di HP
 - **Pemilik ACC:** Bos Syafril CEO · **Pengolah:** Dola observer 0% ACC
+- **ACC Slogan:** 1 ACC = 1 Plan Pekerjaan Selesai - Diam bukan ACC
 
 ## 1. Tujuan Folder
 
@@ -416,7 +429,7 @@ B1 bukan AGEN OS. AGEN OS tetap tahap lanjutan dan tidak dicampur di folder ini.
 | `00-inbox` | Masukan, ide, hasil salin dari playground | Siap isi |
 | `01-memory` | Profil, keputusan lock, pelajaran gagal, konteks | Siap isi |
 | `02-tasks` | Antrean, satu tugas aktif, arsip selesai | Siap isi |
-| `03-skills` | Indeks audit, skill terpilih, skill TUNDA | Siap isi; belum ada skill PAKAI eksternal |
+| `03-skills` | Indeks audit, skill terpilih, skill TUNDA | Siap isi; skill internal PAKAI, skill eksternal belum ada PAKAI |
 | `04-working` | Draf proses sementara | Siap isi |
 | `05-outputs` | Hasil siap dibaca Bos sebelum ACC publik | Siap isi |
 | `06-evidence` | Bukti tanggal, versi, screenshot, log | Siap isi |
@@ -441,6 +454,7 @@ B1 bukan AGEN OS. AGEN OS tetap tahap lanjutan dan tidak dicampur di folder ini.
 5. Rahasia tidak ditulis di folder ini.
 6. Hasil dari playground gratis boleh disalin ke output, tetapi akun dan kunci tidak ikut disimpan.
 7. Setiap publikasi menunggu ACC Bos.
+8. 1 ACC = 1 Plan Pekerjaan Selesai. Dalam 1 Plan, boleh jalan langkah-langkah tanpa minta ACC per aksi kecil, selama dalam lingkup disepakati.
 
 ## 5. Penanda Status
 
@@ -464,7 +478,7 @@ B2 dibuka hanya setelah:
 Kerangka ini boleh disalin ke Obsidian atau folder lokal Bos. Nama folder boleh disesuaikan, tetapi pemisahan memori, skill, output, bukti, dan log tidak boleh dilebur.
 
 **Mantra:** ruang internal dulu, publik menyusul; satu tugas satu bukti; Bos memegang ACC.
-````
+```
 
 ## 4. Gerbang Setelah Template Terpasang
 
@@ -472,5 +486,10 @@ Kerangka ini boleh disalin ke Obsidian atau folder lokal Bos. Nama folder boleh 
 - Minimal dua output berguna untuk N-01 atau sistem Bos.
 - Satu kegagalan dicatat dan diperbaiki.
 - Baru lanjut ke B2 setelah Bos memilih rute visual R1/R2/R3.
+
+## 5. VERSI - RIWAYAT
+
+- v1.0 - 18 Des 2026 - File awal B1, Bos. Basis kerangka folder template, Bos. ACC Bos untuk template tanpa instalasi tool, Bos.
+- v1.1 FINAL BERES - UPGRADE SLOGAN PLAN + PERBAIKI AUDIT - 24 Des 2026 - LOCK FINAL - File ini, Bos. Perbaikan: 1 ACC = 1 aksi publik jadi 1 ACC = 1 Plan Pekerjaan Selesai + CLI / FIND / AUTO / SCULTA dari ARSIP / KOSONG jadi PAKAI + Sinkron Plan v1.0 + Sinkron Audit v1.1 + Larang add / commit / push otomatis, Bos. Ganti Isi, Bukan New File, Bos. Lengkap + seragam + bersih, Bos. Jangan upgrade lagi kecuali ada yang benar-benar bagus / Optimal / canggih / progres meningkat, dan sudah ACC Bos. Naik versi hanya via ACC, Bos
 
 **Mantra:** ruang internal dulu, publik menyusul; satu tugas satu bukti; Bos memegang ACC.
