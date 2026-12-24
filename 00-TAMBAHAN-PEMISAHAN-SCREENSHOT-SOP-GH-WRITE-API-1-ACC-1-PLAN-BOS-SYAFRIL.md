@@ -109,3 +109,19 @@ FILE INI UNTUK AI / AGEN / ASISTEN / KARYAWAN ATAU SEJENISNYA BIAR PAHAM. AI / A
 - Contoh benar: Bos spill file lama. Bridge Scan Global dulu, lihat bahan terbaru 25 Des 2026, lihat fasilitas baru Revern v1.2 + 9 Router + OpenCode, baru olah, baru pilih kerucut, baru putuskan Plan.
 - Contoh salah: Bridge langsung olah dari slogan hybrid / agnostic lama tanpa Scan Global, langsung eksekusi, hasil kaku, tidak relevan. Salah. HARAM.
 - Aturan ini berlaku untuk semua file BAKU ke depan. Slogan kaku = DRAF. Scan Global + Adaptif Elastis = BAKU.
+
+## BAB 11 - TAMBAHAN 25 Des 2026 04.24 WIB - SKILL BY NAME - TEACH REPEATABLE JOB - DARI REFERENSI IG 24 Des, DIADAPTASI BAKU - LOCK
+- Sumber referensi: Carousel Instagram @julian.goldie_ 24 Des 2026, post DhVWgZQnGsM, slide 1-7, Hermes Agent OS, 5 langkah: Voice, Memory, Skills, Goals, Art Studio. ACC Bos 25 Des 2026 04.24 WIB untuk ambil bagian Skill saja, diadaptasi BAKU. Bukan telan plek.
+- Prinsip baru LOCK: 1 Perintah Bagus Yang Sudah Terbukti Jalan = 1 Skill. Simpan sekali, panggil berkali-kali by name. Jangan olah ulang dari 0 tiap kali.
+- Cara pakai: Bos bilang nama Skill saja. Contoh: Bos bilang Skill GAS 5. Bridge / Agen langsung pakai isi Skill GAS 5 yang sudah terbukti jalan, tidak perlu Bos spill ulang panjang. Kalau Skill belum ada, Bridge bilang Skill belum ada, Bridge buatkan dulu, tunggu ACC Bos, baru simpan jadi Skill.
+- Skill ini nyambung plek dengan file yang sudah ada: FIND-SKILLS v1.3 = Cari Skill. AUTO SETUP v1.3 = Setup Agen Eksekusi. CLI-ANYTHING v1.5 = Ubah Software Jadi Agen. BAB 11 ini = Cara Simpan + Cara Panggil Skill By Name. Tidak ganti 3 file itu, hanya melengkapi.
+- Posisi Skill: Skill = 1 File 1 Topik. 1 Skill = 1 Tugas. 1 Skill = 1 Plan. Jangan 1 Skill isi 5 tugas. Jangan campur Skill Hermes / Jarvis / Agen OS dalam 1 Skill. Masing-masing Skill sendiri-sendiri.
+- Bagian referensi yang DIAMBIL: Slide 3 Teach Repeatable Job saja. Simpan instruksi terbaik jadi Skill, lain kali panggil Skill by name. Ini yang lebih bagus dari cara lama.
+- Bagian referensi yang DIADAPTASI, BUKAN ditelan plek:
+- Slide 2 Memory Galaxy: Boleh baca Obsidian sebagai memory. Tapi Obsidian tetap Truth, bukan sekedar memory visual. Tulis ke Obsidian tetap lewat paste + ACC Bos, bukan auto. Jangan samakan Galaxy visual dengan Truth.
+- Slide 4 Goal Mode Set Target Walk Away: HARAM kalau walk away tanpa ACC. Goal Mode boleh dipakai, tapi Goal harus sudah ACC Bos dulu. Dalam 1 Goal / 1 Plan, Agen boleh jalan langkah kecil. Kalau ubah arah / ubah isi / ubah target / ada kendala / mau bayar / mau hapus, STOP, lapor, tunggu ACC baru. Diam bukan ACC. Jangan tambah target sendiri.
+- Slide 1 Voice Apollo + Slide 5 Art Studio: Boleh jadi fasilitas tambahan. Jangan ganti BAKU yang sudah ada: Bola Merah Full Screen Visual Permukaan, bukan wajah Bos, Wajah Bos HOLD, Suara ON Bahasa Indonesia, slogan dulu baru sapa Bos, Verifikasi Surat saja ke SYAFRILSTORY at GMAIL dot COM satu tok.
+- HARAM REFERENSI: Jangan ambil link / guide dari DM / komen. Postingan referensi suruh komen SUIT untuk dikirimi guide. JANGAN komen SUIT. JANGAN DM. Kalau mau Hermes Agent OS, ambil dari G H asli saja, nama pembuat luar slash nama repo, cek dulu. Sesuai aturan PETA: Jangan dari DM, jangan dari komen.
+- Contoh benar: Bos bilang Skill GAS 5. Bridge pakai Skill GAS 5, jalan 1 Plan, hasil 1 file, 1 commit, 1 push, bukti screenshot / SHA.
+- Contoh salah: Agen set Goal sendiri, jalan sendiri, walk away, balik-balik sudah nambah 5 file tanpa ACC. Salah. HARAM. Auto Eksternal HARAM tanpa ACC.
+- Aturan ini berlaku ke depan. Scan Global dulu, lihat bahan terbaru + fasilitas bagus, baru olah, baru pilih kerucut, baru putuskan Plan, baru panggil Skill by name, baru eksekusi. Adaptif Elastis, bukan slogan kaku.
