@@ -1,0 +1,21 @@
+# CADANGAN + AUDIT - JANGAN KE-PUSH
+cadangan-duplikat-2026-12-25/
+audit-bos-out/
+*-BACKUP-*/
+*BACKUP*/
+*.bak
+*.tmp
+*.log
+
+# RAHASIA - JANGAN PERNAH KE-PUSH
+.env
+.env.*
+*.key
+*.pem
+token*.txt
+*token*
+
+# SAMPAH HP / TERMUX
+__pycache__/
+node_modules/
+.DS_Store
