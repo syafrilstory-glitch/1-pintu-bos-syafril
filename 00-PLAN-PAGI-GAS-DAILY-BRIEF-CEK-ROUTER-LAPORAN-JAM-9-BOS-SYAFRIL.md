@@ -47,3 +47,15 @@
 - Sumber 1: ACC Bos 25 Des 2026 04.44 WIB - ACC PLAN PAGI.
 - Sumber 2: SKILL DAILY-BRIEF v1.0 + File Tambahan Universal v1.0 commit 761b5ee + File Penyambung commit ab9ad21 + 6eb6898.
 - Versi: v1.0 FINAL BERES - 25 Des 2026 - File pertama Plan Pagi. Jangan upgrade lagi kecuali ACC Bos.
+
+## BAB 7 - TAMBAHAN 25 Des 2026 04.50 WIB - TABEL PRIORITAS HF + CHROME / CLI - BIAR TIDAK SCREENSHOT - LOCK
+- Catatan Bos 25 Des 2026: Jangan lupa yang terkait tadi, Tabel Prioritas HF dan Chrome atau CLI, biar tidak screenshot.
+- Tabel Prioritas LOCK:
+- Prioritas 1 - HF / Hugging Face: Jalur Penyimpanan + Sinkronisasi. Model + data. Bukan eksekusi utama. Cek HF hanya kalau perlu model / sinkron. Jangan simpan API Key HF di file / chat / screenshot.
+- Prioritas 2 - Chrome: Pintu tampil. Buka 1 Pintu Web / G H / Obsidian, baca saja. Bukan eksekusi. Jangan login Obsidian di Web / G H / 1 Pintu.
+- Prioritas 3 - CLI / Termux: Eksekusi. Termux = Eksekusi. OpenCode di Termux = Eksekutor. Perintah 1 klik copy, paste, ENTER, foto hasil ls / git push saja kalau perlu.
+- Pemisahan Screenshot untuk 3 ini: Karena Plan untuk HF + Chrome + CLI ini sudah sangat jelas, lengkap, sudah dipetakan sebelumnya, MAKA: TIDAK WAJIB SCREENSHOT. Masuk Konteks 2. Fokus ke HASIL OUTPUT, PROGRES, PENINGKATAN FUNGSIONALITAS.
+- Screenshot WAJIB hanya kalau: Setup HF pertama kali / Setup CLI pertama kali / Ada error baru / Ada hal baru yang belum pernah ada. Itu masuk Konteks 1.
+- Jangan minta screenshot per aksi kecil untuk HF / Chrome / CLI. Itu yang bikin repot. 1 ACC = 1 Plan, bukan 1 ACC = 1 screenshot.
+- Contoh benar: Bos bilang cek HF + Chrome + CLI. Bridge cek, lapor hasil tabel, tanpa minta screenshot tiap langkah. Selesai.
+- Contoh salah: Bridge minta screenshot tiap buka Chrome, tiap ketik di Termux, tiap buka HF. Salah. Repot. HARAM.
