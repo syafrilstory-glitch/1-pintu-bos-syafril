@@ -1,37 +1,82 @@
 # 00 - AGEN OS - TENGAH - BAKU - BOS SYAFRIL CEO - Tanda Kotor 0
+# Rumah = 1 Pintu Bos Syafril CEO
 
-## 1. Identitas & Posisi Lapisan Tengah
-- Nama Dokumen: 00 - AGEN OS - TENGAH - BAKU - BOS SYAFRIL CEO - Tanda Kotor 0
-- Pemilik Arah & Keputusan Tertinggi: Bos Syafril CEO
-- Posisi Sistem: Lapisan tengah / pengatur logika antara 1 Pintu Web (hybrid-desktop-terminal-v1.0.html dan index.html) dengan jalur kerja/penyimpanan (G H - Hugging Face - Obsidian) serta unit kerja (H 3 R M E S - Jarvis).
-- Repositori Acuan: syafrilstory-glitch/1-pintu-bos-syafril (Branch main)
-- Prinsip Riwayat: Tambah bukan ganti (menjaga riwayat dan berkas yang sudah ada tanpa membongkar paksa).
+## RUMAH INI APA
+- Rumah ini = Agen OS baku tengah, tempat semua build pulang, tidak jalan sendiri-sendiri
+- Induk tetap Desain.MD, Rumah ini ikut Induk, tidak tabrak Induk
+- File acuan: 01 - INDEKS PENGHUBUNG - 1 PINTU DAN AGEN OS - BOS SYAFRIL CEO.md
 
-## 2. Sifat Operasional Sistem
-- Mode Utama: HYBRID / PASANG COPOT / AGNOSTIC / KOMBINASI / SWITCHING
-  - HYBRID: Menggabungkan antarmuka tampilan (1 Pintu Web), lapisan logika (AGEN OS), jalur catatan/repositori (G H - Hugging Face - Obsidian), dan unit kerja (H 3 R M E S - Jarvis) dengan batas peran yang jelas.
-  - PASANG COPOT: Modul atau komponen pendukung dapat dipasang atau dilepas secara modular tanpa merusak fondasi utama maupun riwayat berkas.
-  - AGNOSTIC: Tidak bergantung mati pada satu model AI atau satu penyedia tertentu; pemilihan model/alat menyesuaikan peran, kuota, dan kesiapan sistem.
-  - KOMBINASI / SWITCHING: Berbagai model, jalur, atau pendekatan dapat dikombinasikan atau di-switching secara terukur sesuai kebutuhan tugas dan keputusan manual Bos.
-- Batas Fleksibilitas: Seluruh mode HYBRID / PASANG COPOT / AGNOSTIC / KOMBINASI / SWITCHING tetap tunduk pada pagar aturan baku dan tidak boleh melanggar kendali manual Bos.
+## 5 AKTIF DI RUMAH
+1. Desain.MD = Induk General, Blueprint
+2. G L Agen.MD = Aturan Agen, NALAR AMAN, GH 46 baris
+3. AGENTS.md lokal = Copy G L Agen.MD, ~/.config/opencode/AGENTS.md
+4. 01 - INDEKS = Peta penghubung 1 Pintu + Agen OS
+5. 00 - AGEN OS ini = Rumah baku tengah
 
-## 3. Struktur Peran & Urutan Kerja
-- Urutan Kerja Baku: H 3 R M E S - Jarvis
-- AGEN 1 - HANDLE (Aktif Manual): Mengurus, mengedit, meneruskan, menulis, atau menghapus bagian yang diminta Bos. Wajib menunggu ACC pisah per aksi (1 ACC = 1 Aksi, diam bukan ACC, tidak auto).
-- AGEN 5 - H 3 R M E S (Versi 1.0 - Dapur, Otak, Bagi Tugas): Fondasi yang menerima tugas dari Bos dan Bridge via kabel. Conduit HOLD PARKIR. Batas kerja: riset dan bagi tugas saja (tidak menulis dan mengubah langsung ke G H).
-- Jarvis (Versi 1.1 - Wajah, Suara): Default VOICE OFF (tidak bicara sendiri tanpa diaktifkan).
-- Bridge (Versi 1.0): Wakil orchestrator, mitra, dan mentor Bos dalam menata alur dan draf.
+## ATURAN BAKU RUMAH - MINIMALIS
+- 1 Pintu: Bos ngomong 1x di WA ini, Asisten yang kerjain, Bos tidak pusing
+- ACC: Semua eksekusi tunggu ACC Bos, jangan jalan sendiri
+- INBOX: WA ini INBOX utama, cadangan INBOX.MD kalau WA tidak bisa
+- Laporan: SEBELUM + SELAMA + SESUDAH + PENUTUP, format singkat: [STATUS] [PERSEN] [MAU] [SUDAH] [BUTUH] [NEXT]
+- Wakil: Wakil = Bos yang kedua, keputusan Wakil = keputusan Bos, tapi yang berat tetap tunggu Bos
+- Tools: Fleksibel, Wakil milihin, cek dulu pakai find skill, jangan kunci tools, Asisten aktif optimal + minimalis
+- NALAR AMAN: Aman dulu, tidak ada langkah yang bikin Bos rugi / file hilang / data bocor
+- Backup: GH backup utama, setelah LOCK WAJIB push GH, HP saja tidak cukup
+- Artefak lama: HOLD, jangan hapus, yang bagus nanti pindah ke /Learning
+- Tanda Kotor 0: Kalau ada file dobel / kotor, lapor dulu, jangan diam, bereskan baru LOCK
 
-## 4. Jalur Data, Laporan & Integrasi
-- Jalur Utama: G H - Hugging Face - Obsidian
-- Indeks Terhubung: 01 - INDEKS PENGHUBUNG - 1 PINTU DAN AGEN OS - BOS SYAFRIL CEO.md
-- Laporan Harian: Folder 37 Laporan Harian (09.00 Pagi Rencana dan 21.00 Malam Hasil).
-- Dukungan Model & Lingkungan: Pendekatan multi-model dan multi-tools terukur (seperti keluarga Gemini termasuk Gemini Flash-Lite, DeepSeek, Kimi, Qwen, serta model lokal seperti hermes3:8b lewat Ollama, TTS lokal Piper/Kokoro, dan lingkungan kerja ringan/lokal) dengan pembagian peran sesuai kebutuhan dan kendali Bos.
+## JAM + JANGAN GANGGU
+- Ikut Timing Bos, kalau Bos bilang HOLD / ISTIRAHAT / TIDUR, STOP, STANDBY saja
+- Urgent banget: lapor 1x singkat di INBOX, tunggu ACC Bos, jangan spam
 
-## 5. Pagar Keamanan & Kendali Mutlak (Tanda Kotor 0)
-- Tanda Kotor 0: Teks bersih, rapi, dan bebas entitas HTML kotor maupun tanda yang menyimpang.
-- 1 ACC = 1 Aksi: Setiap aksi membutuhkan persetujuan eksplisit per langkah.
-- Diam Bukan ACC: Tidak ada respons atau diam dari Bos berarti bukan persetujuan dan tidak ada eksekusi lanjutan.
-- VOICE OFF: Status suara Jarvis baku mati hingga diaktifkan secara manual.
-- Tanpa Simpan API Key: Tidak menyimpan API Key di mana pun.
-- Perangkat Fisik Aman: Pengaturan perangkat fisik tidak disentuh atau diubah.
+## NEXT RUMAH
+- Rumah ini LOCK + Push GH
+- Baru Poin 2 SURAT WARNING mitra
+- Baru Visualizer + /Learning saat waktunya, file Anak Desain masing-masing
+
+## HIRARKI + STRUKTUR + ARSITEKTUR RUMAH
+Bos Syafril CEO [Paling Atas - Orchestrator - ACC Final]
+  |
+  1 Pintu - WA ini [Pintu Masuk 1x - Bos ngomong 1x]
+  |
+  Wakil [Bos Kedua - Jalankan Harian - Keputusan Kecil]
+  |
+  Desain.MD [Induk General - Blueprint - Aturan Besar]
+  |
+  00 - AGEN OS ini [Rumah Baku Tengah - Aturan Baku Minimalis]
+  |
+  01 - INDEKS [Peta Penghubung - File Mana Nyambung Ke Mana]
+  |
+  Anak [Nanti Saat Perlu]
+        - Desain-Website.MD - Build Website
+        - Desain-Visualizer.MD - Build Jendela Lihat Pakai Mata
+        - Desain-Sistem.MD - Build Sistem Dalam / Otak / Terminal
+        - Desain-Learning.MD - Build Folder /Learning
+  |
+  Artefak Lama [HOLD - Sejarah - Jangan Hapus]
+  |
+  GH [Backup Utama - Semua Yang LOCK Wajib Di GH]
+
+## MONITOR - DARI TITIK MANA, SEDANG DI MANA
+- TITIK AWAL: Bos kerja manual dominan, file banyak dobel, Artefak numpuk 44 / 43 / 41 / 34 Sistem, Bos pusing jadi Orchestrator, tidak ada Induk, tidak ada INBOX baku, tidak ada ACC baku
+- TITIK SEKARANG [HARI INI - LOCK 3 FILE]:
+    - [SELESAI] Desain.MD LOCK GH - Induk General jadi
+    - [SELESAI] 01 - INDEKS LOCK GH - Peta penghubung jadi
+    - [SELESAI] 00 - AGEN OS ini LOCK GH - Rumah baku tengah jadi
+    - [SEDANG] Tambah Hirarki + Monitor ini ke 00, belum Push lagi
+- TITIK DEPAN: Bos tidak lagi bangun manual dominan, Bos cukup ACC + lihat Monitor, Wakil + Asisten yang jalanin per langkah kecil
+
+## PLAN JANGKA PENDEK - PER LANGKAH - DIPECAH KECIL - JANGAN LONCAT
+- Langkah 1: Push 00 + Hirarki ini ke GH, LOCK [NEXT LANGSUNG]
+- Langkah 2: Poin 2 SURAT WARNING mitra, buat draft, ACC Bos, kirim, catat bukti
+- Langkah 3: Rapihin 5 AKTIF, cek Tanda Kotor 0, kalau kotor lapor dulu, bereskan
+- Langkah 4: Buat Visualizer v1 minimalis, Bos bisa lihat Monitor pakai mata, bukan tulisan terminal saja
+- Langkah 5: Buat /Learning v1 minimalis, pindah pelajaran bagus dari Artefak lama, arsip yang dobel
+- Langkah 6: Tes 1 Pintu end-to-end: Bos ngomong 1x di WA -> Wakil jalan -> Asisten lapor SEBELUM + SELAMA + SESUDAH + PENUTUP -> Push GH -> Monitor update
+- Aturan Langkah: 1 langkah selesai + LOCK + Push, baru lanjut langkah berikutnya, jangan loncat 2 langkah sekaligus
+
+## PETA JANGKA PANJANG - TITIK TUJUAN N
+- Titik N = Kantor AI Office Bos Syafril CEO jalan sendiri, Bos cukup jadi Orchestrator ringan
+- Peta: 1 Pintu -> Rumah Agen OS -> Agensi.io -> Sistem Otomatis -> Bos Bebas Atur Arah, Bukan Atur Manual
+- Goal N: Bos ngomong 1x, sistem jalan, laporan masuk INBOX, Bos ACC, semua ke-backup GH, Bos bisa fokus ke arah bisnis, bukan ke urus file
+- Prinsip N: Minimalis + Fleksibel + Aman + Otomatis, bukan Banyak File + Banyak Manual + Banyak Pusing

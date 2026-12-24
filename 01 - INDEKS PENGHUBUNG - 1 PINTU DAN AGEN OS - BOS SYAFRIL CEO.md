@@ -1,33 +1,37 @@
----
-title: "01 - INDEKS PENGHUBUNG - 1 PINTU DAN AGEN OS - BOS SYAFRIL CEO"
-versi: "v1.0 - DRAF"
-status: "TERSIMPAN DI GH - SIAP DICEK"
-sinkron: "1 Pintu - Bos Syafril CEO - 5 AKTIF - RINGKASAN 32 - v1.1 - Tanda Kotor 0 + 00 - AGEN OS - TENGAH - BAKU - BOS SYAFRIL CEO - Tanda Kotor 0"
-tag: 0
----
+# 1 Pintu - Bos Syafril CEO - 5 AKTIF - RINGKASAN 32 - v1.1 - Tanda Kotor 0
 
-# INDEKS PENGHUBUNG - 1 PINTU DAN AGEN OS
+# File Acuan Terhubung
 
-Tujuan: Menghubungkan dua file acuan di repo 1-pintu-bos-syafril agar alur kerja satu per satu rapi dan aman sebelum diserahkan ke Bridge.
+## 00 - AGEN OS - TENGAH - BAKU - BOS SYAFRIL CEO - Tanda Kotor 0
+- Status: BELUM DIBUAT, nanti setelah Desain.MD LOCK + Push GH
+- Fungsi 00: Agen OS baku tengah, tempat aturan baku yang minimalis, yang dipakai semua build
+- Aturan 00: Ikut Desain.MD Induk, tidak boleh tabrak Induk
 
-## Daftar File Terhubung di Repo 1-pintu-bos-syafril (Branch main)
+## 01 - INDEKS PENGHUBUNG - 1 PINTU DAN AGEN OS - BOS SYAFRIL CEO
+- Fungsi 01: File ini, penghubung 1 Pintu + Agen OS, biar Bos tahu file mana nyambung ke mana
+- Cara pakai: Bos buka file ini dulu, baru Bos loncat ke file yang Bos mau
 
-1. 1 Pintu - Bos Syafril CEO - 5 AKTIF - RINGKASAN 32 - v1.1 - Tanda Kotor 0
-   - Posisi: LOCK FINAL
-   - Isi: Tampilan 1 Pintu, susunan 5 AKTIF MANUAL 2 HOLD (Total 7 Agen), dan Ringkasan 32 (Hermes Versi 1.0, Jarvis Versi 1.1, Bridge Versi 1.0, Jalur GH, Hugging Face, Obsidian, Folder 37 Laporan Harian, dan 4 Pilihan Approval Bos)
+## DAFTAR FILE YANG TERHUBUNG - 5 AKTIF
+1. Desain.MD = Induk General, Blueprint Kantor AI Office, LOCK garis besar
+2. G L Agen.MD = Aturan Agen, NALAR AMAN, di GH, 46 baris
+3. AGENTS.md lokal = Copy G L Agen.MD, di ~/.config/opencode/AGENTS.md, sinkron 46 baris
+4. 01 - INDEKS PENGHUBUNG ini = Peta penghubung, file yang Bos baca sekarang
+5. 00 - AGEN OS = Nanti, Agen OS baku tengah, belum dibuat, HOLD sampai Desain.MD LOCK
 
-2. 00 - AGEN OS - TENGAH - BAKU - BOS SYAFRIL CEO - Tanda Kotor 0
-   - Posisi: Masuk GH, 2 tag Hermes sudah dibersihkan
-   - Isi: Rumus Pintu 1, Tengah 1, Jalur 3, Kerja 2 (Hermes - Jarvis) serta aturan kendali manual dan keamanan perangkat
+## ARTEFAK LAMA - MASUK, HOLD, JANGAN DIHAPUS
+- Artefak lama HTML: Dashboard Hermes, 1 Pintu Web, Peta Eksekusi, Daftar Sistem, dll
+- Status: MASUK catatan, HOLD, jangan dihapus, itu sejarah Bos
+- Nanti: yang bagus pindah ke /Learning, yang dobel / kadaluarsa diarsip
+- Artefak lama = Anak / Output lama, bukan Induk, tidak boleh ganti Desain.MD
 
-## Benang Merah Alur Kerja (Siap Dibawa ke Bridge)
+## ATURAN HUBUNG
+- Induk tetap Desain.MD, Anak ikut Induk
+- Tools fleksibel, Wakil yang milihin, cek dulu pakai find skill, jangan kunci tools
+- Asisten aktif, optimal + minimalis, tidak downgrade output
+- Semua eksekusi tunggu ACC Bos, lapor lewat INBOX: SEBELUM + SELAMA + SESUDAH + PENUTUP
+- Tanda Kotor 0 = tidak ada file kotor / dobel yang belum dibereskan di file acuan ini, kalau muncul kotor, lapor dulu, jangan diam
 
-- Bos - CEO memegang arah dan ACC Mutlak (1 ACC = 1 Aksi, diam bukan ACC).
-- 1 Pintu Web sebagai pintu tampilan; AGEN OS sebagai pusat tengah; Bridge sebagai Wakil Orchestrator.
-- Hermes dan Jarvis bekerja sesuai batas peran (Hermes riset dan bagi tugas tanpa tulis langsung ke G H; Jarvis bawaan VOICE OFF).
-- Jalur terhubung lewat G H, Hugging Face, dan Obsidian dengan standar Tanda Kotor 0.
-
-## Status
-
-- Status: TERSIMPAN DI GH - MENUNGGU CEK & KEPUTUSAN BOS
-- Catatan: Tidak mengubah atau menghapus isi dua file yang sudah masuk di G H.
+## NEXT
+- Push Desain.MD + file 01 ini ke GH, LOCK
+- Baru buat 00 - AGEN OS baku minimalis
+- Baru Poin 2 SURAT WARNING mitra
